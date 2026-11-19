@@ -1,0 +1,21 @@
+{
+  "vintage": "July 2023 OMB delineations (Bulletin 23-01)",
+  "scope": "2023 Census county equivalents in the 50 states and DC",
+  "sources": {
+    "delineation": {
+      "url": "https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2023/delineation-files/list1_2023.xlsx",
+      "sha256": "952c4b1e78acbb54e6ec9412434b7602fedacbf021736351a63c181bdb753629"
+    },
+    "gazetteer": {
+      "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2023_Gazetteer/2023_Gaz_counties_national.zip",
+      "sha256": "919df59ba90759cce85468c0337e898e4b39c08eaffce86ddd88fa41f1f7f0c8"
+    }
+  },
+  "classification": "Gazetteer counties absent from the delineation are outside CBSAs. Micropolitan and outside-CBSA counties have metro=0.",
+  "county_counts": {
+    "Outside CBSA": 1300,
+    "Metropolitan": 1186,
+    "Micropolitan": 658
+  },
+  "csv_sha256": "167beae0af1945636561beec6008c18b970733ebbee4c35fd736a516f5a6956d"
+}

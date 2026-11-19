@@ -28,33 +28,33 @@
       "id": "q3",
       "number": 3,
       "text": "How is housing affordability associated with net migration, inflows, and outflows, after adjusting for local income?",
-      "status": "planned",
-      "evidence": "#conclusion/section-future-work",
-      "gap": "Income-adjusted affordability measures and comparisons remain planned."
+      "status": "partially addressed",
+      "evidence": "#regression/section-results",
+      "gap": "Rent-to-income and home-value-to-income ratios describe affordability across county markets. Household-level housing burdens and comparisons holding local income separately fixed remain open."
     },
     {
       "id": "q4",
       "number": 4,
       "text": "How do counties' age structure and educational attainment levels relate to net migration, inflows, and outflows?",
       "status": "partially addressed",
-      "evidence": "#data-prep-eda/section-eda-findings",
-      "gap": "Education and age enter the current evidence; broader demographic comparisons remain open."
+      "evidence": "#regression/section-results",
+      "gap": "Logistic regression measures the contribution of median age and bachelor’s attainment to classifying all three outcomes. Age-group shares would distinguish counties with similar median ages."
     },
     {
       "id": "q5",
       "number": 5,
       "text": "How are environmental hazards associated with net migration, inflows, and outflows?",
       "status": "partially addressed",
-      "evidence": "#data-prep-eda/section-eda-findings",
-      "gap": "Declared incidents and annual weather are measured; drought and wider hazard exposure require additional data."
+      "evidence": "#adaboost/section-results",
+      "gap": "AdaBoost measures what FEMA incidents and annual weather add to classification. Drought, disaster severity, and the timing of exposure relative to migration require additional data."
     },
     {
       "id": "q6",
       "number": 6,
       "text": "Does the relationship between housing affordability and each migration outcome differ across metropolitan and non-metropolitan areas?",
-      "status": "planned",
-      "evidence": "#conclusion/section-future-work",
-      "gap": "Metropolitan comparisons of income-adjusted affordability remain planned."
+      "status": "addressed",
+      "evidence": "#regression/section-results",
+      "gap": "Metro interactions estimate separate affordability slopes for metro and nonmetro counties for signed net migration, inflow, and outflow rates in 2023."
     },
     {
       "id": "q7",
@@ -78,15 +78,15 @@
       "text": "How accurately can county characteristics classify counties by migration outcome in terms of net migration, inflows, and outflows?",
       "status": "addressed",
       "evidence": "#conclusion/section-classification",
-      "gap": "Three retrospective classification tasks use a shared 2023 split and target-specific baselines."
+      "gap": "Naive Bayes, decision trees, logistic regression, and AdaBoost are evaluated on matching targets and a shared 2023 split."
     },
     {
       "id": "q10",
       "number": 10,
       "text": "How accurately can county characteristics predict the magnitude of net migration, inflow, and outflow rates, and how much predictive information does each factor group contribute?",
-      "status": "planned",
-      "evidence": "#conclusion/section-future-work",
-      "gap": "Magnitude prediction and factor-group contributions require a fresh publication-aware evaluation design."
+      "status": "partially addressed",
+      "evidence": "#regression/section-results",
+      "gap": "Affordability models predict three continuous rates for held-out 2023 counties. Comparing all predictor groups for magnitude prediction and evaluating transfer to future years and new regions remain open."
     }
   ]
 }

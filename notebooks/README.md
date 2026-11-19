@@ -8,10 +8,12 @@ Notebook names identify topics. Reading order follows the research story; execut
 | [Exploration](exploration.ipynb) | Describe movement and characteristic associations in the validated panel | `exploration` |
 | [Clustering](clustering.ipynb) | Compare independent characteristic and migration groupings in 2023 | `clustering` |
 | [PCA](pca.ipynb) | Summarize characteristic variation and subsequent migration associations | `pca` |
-| [Naive Bayes](naive_bayes.ipynb) | Classify inflow intensity in the shared retrospective 2023 split | `classification/naive-bayes` |
-| [Decision trees](decision_trees.ipynb) | Classify outflow intensity and net direction in that split | `classification/decision-trees` |
+| [Naive Bayes](naive_bayes.ipynb) | Classify inflow intensity, outflow intensity and net direction in the shared 2023 split | `classification/naive-bayes` |
+| [Decision trees](decision_trees.ipynb) | Fit and inspect decision trees for the same three outcomes | `classification/decision-trees` |
+| [Regression](regression.ipynb) | Q4 age and education in migration classification, worked Naive Bayes comparisons for all three outcomes, and Q6 metro and nonmetro affordability slope calculations | `regression` |
+| [AdaBoost](adaboost.ipynb) | Q5 contribution of FEMA incidents and annual weather to migration classification | `adaboost` |
 
-Read in the order shown. After cleaning creates `data/processed/analysis_county_year.parquet`, all five analytical notebooks run independently. Naive Bayes and decision trees each export their own cohort, split, and target evidence; website packaging validates and combines them.
+After cleaning creates `data/processed/analysis_county_year.parquet`, exploration, clustering, PCA, Naive Bayes, and decision trees can run independently. Regression and AdaBoost use saved Part 3 classifications to compare held-out predictions for the same counties. Refresh Naive Bayes and decision trees first when the source data or split changes. Regression also uses the July 2023 county metro delineation.
 
 Reusable implementations live in the Python modules. Notebooks keep the reasoning, parameter choices, estimator fitting, intermediate examples, checks, and measured conclusions visible. Follow the [manual Jupyter workflow](../docs/workflow.md#3-execute-and-inspect-the-notebooks), then [package the affected topic](../docs/workflow.md#incremental-website-export).
 

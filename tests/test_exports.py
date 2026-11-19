@@ -81,7 +81,13 @@ def test_classification_rejects_different_context_and_membership(tmp_path):
 def test_research_question_contract_and_narrative_evidence():
     intro=json.loads((ROOT/'website/data/introduction.json').read_text(encoding='utf-8'))
     assert [q['id'] for q in intro['questions']]==[f'q{i}' for i in range(1,11)]
-    assert [q['number'] for q in intro['questions'] if q['status']=='planned']==[3,6,10]
+    by_number = {q['number']: q for q in intro['questions']}
+    for number in [3, 4, 5, 10]:
+        assert by_number[number]['status'] == 'partially addressed'
+    assert by_number[6]['status'] == 'addressed'
+    for number in [3, 4, 6, 10]:
+        assert by_number[number]['evidence'] == '#regression/section-results'
+    assert by_number[5]['evidence'] == '#adaboost/section-results'
     for q in intro['questions']:
         assert q['text'] and q['gap'] and q['evidence'].startswith('#')
     findings=json.loads((ROOT/'website/data/findings.json').read_text(encoding='utf-8'))
@@ -89,3 +95,15 @@ def test_research_question_contract_and_narrative_evidence():
     for name in ['clustering','pca']:
         result=json.loads((ROOT/f'website/data/{name}/{name}.json').read_text())
         assert findings[name]['conclusions']==result['conclusions']
+    for topic in ['regression', 'adaboost']:
+        result = json.loads((ROOT/f'website/data/{topic}/{topic}.json').read_text(encoding='utf-8'))
+        brief = findings[topic]
+        assert set(brief['tasks']) == {'inflow', 'outflow', 'net'}
+        for outcome, task in brief['tasks'].items():
+            for key in ['accuracy', 'reference', 'reference_accuracy', 'difference_correct', 'test_count', 'cv_gain']:
+                assert task[key] == result['tasks'][outcome][key]
+        if topic == 'regression':
+            assert brief['education_odds'] == result['education_odds']
+            for outcome, rate in brief['linear'].items():
+                for key in ['rmse', 'r2', 'rent_slope', 'rent_interaction']:
+                    assert rate[key] == result['linear'][outcome][key]

@@ -1,0 +1,611 @@
+county_fips,county_name,year,classification_split,actual,predicted,probability_net_inflow,probability_net_outflow,reference_prediction
+01001,"Autauga County, Alabama",2023,test,Net inflow,Net inflow,0.6177917954835553,0.3822082045164446,Net inflow
+01029,"Cleburne County, Alabama",2023,test,Net inflow,Net inflow,0.5816098778805702,0.4183901221194299,Net inflow
+01045,"Dale County, Alabama",2023,test,Net outflow,Net outflow,0.4788453251071795,0.5211546748928205,Net outflow
+01059,"Franklin County, Alabama",2023,test,Net outflow,Net inflow,0.5895700516066678,0.4104299483933323,Net inflow
+01061,"Geneva County, Alabama",2023,test,Net inflow,Net inflow,0.6031402672753088,0.3968597327246912,Net inflow
+01065,"Hale County, Alabama",2023,test,Net inflow,Net inflow,0.5665316264288077,0.4334683735711922,Net inflow
+01087,"Macon County, Alabama",2023,test,Net outflow,Net outflow,0.4542969911862545,0.5457030088137456,Net inflow
+01089,"Madison County, Alabama",2023,test,Net inflow,Net inflow,0.5729808889691486,0.4270191110308514,Net inflow
+01091,"Marengo County, Alabama",2023,test,Net outflow,Net outflow,0.4848982027191319,0.515101797280868,Net inflow
+01103,"Morgan County, Alabama",2023,test,Net inflow,Net inflow,0.6406206601915356,0.3593793398084643,Net inflow
+01105,"Perry County, Alabama",2023,test,Net outflow,Net outflow,0.4249303735335341,0.5750696264664659,Net outflow
+01113,"Russell County, Alabama",2023,test,Net outflow,Net outflow,0.4485500383632768,0.5514499616367233,Net outflow
+01127,"Walker County, Alabama",2023,test,Net inflow,Net inflow,0.6031402672753088,0.3968597327246912,Net inflow
+04001,"Apache County, Arizona",2023,test,Net outflow,Net outflow,0.3541288656276537,0.6458711343723463,Net outflow
+04007,"Gila County, Arizona",2023,test,Net inflow,Net inflow,0.6519879495210962,0.3480120504789039,Net inflow
+04012,"La Paz County, Arizona",2023,test,Net inflow,Net inflow,0.540859919186911,0.459140080813089,Net outflow
+04025,"Yavapai County, Arizona",2023,test,Net inflow,Net inflow,0.6609251779918559,0.3390748220081441,Net inflow
+05011,"Bradley County, Arkansas",2023,test,Net outflow,Net outflow,0.4680236304018481,0.531976369598152,Net inflow
+05013,"Calhoun County, Arkansas",2023,test,Net outflow,Net inflow,0.5155014848026698,0.4844985151973303,Net inflow
+05023,"Cleburne County, Arkansas",2023,test,Net inflow,Net inflow,0.6537321383771798,0.3462678616228202,Net inflow
+05041,"Desha County, Arkansas",2023,test,Net outflow,Net outflow,0.3804739769180897,0.6195260230819103,Net outflow
+05053,"Grant County, Arkansas",2023,test,Net inflow,Net inflow,0.5795621146156851,0.4204378853843148,Net inflow
+05059,"Hot Spring County, Arkansas",2023,test,Net inflow,Net inflow,0.6031402672753088,0.3968597327246912,Net inflow
+05077,"Lee County, Arkansas",2023,test,Net outflow,Net outflow,0.3743243697039903,0.6256756302960096,Net outflow
+05085,"Lonoke County, Arkansas",2023,test,Net inflow,Net inflow,0.5954078688753704,0.4045921311246296,Net inflow
+05105,"Perry County, Arkansas",2023,test,Net inflow,Net inflow,0.5916716002869475,0.4083283997130525,Net inflow
+05107,"Phillips County, Arkansas",2023,test,Net outflow,Net outflow,0.3411552318590319,0.6588447681409679,Net outflow
+05115,"Pope County, Arkansas",2023,test,Net inflow,Net inflow,0.6073701500589423,0.3926298499410575,Net inflow
+05119,"Pulaski County, Arkansas",2023,test,Net outflow,Net inflow,0.5029940679161605,0.4970059320838395,Net inflow
+05125,"Saline County, Arkansas",2023,test,Net inflow,Net inflow,0.6406206601915356,0.3593793398084643,Net inflow
+05135,"Sharp County, Arkansas",2023,test,Net inflow,Net inflow,0.5594412906937335,0.4405587093062665,Net inflow
+05141,"Van Buren County, Arkansas",2023,test,Net inflow,Net inflow,0.6212882222035216,0.3787117777964784,Net inflow
+06011,"Colusa County, California",2023,test,Net outflow,Net outflow,0.4806064540226324,0.5193935459773676,Net inflow
+06023,"Humboldt County, California",2023,test,Net outflow,Net inflow,0.5359621185480139,0.464037881451986,Net inflow
+06027,"Inyo County, California",2023,test,Net inflow,Net inflow,0.6003733308617815,0.3996266691382185,Net inflow
+06033,"Lake County, California",2023,test,Net inflow,Net inflow,0.6462679024246323,0.3537320975753678,Net inflow
+06035,"Lassen County, California",2023,test,Net outflow,Net inflow,0.5016766815663977,0.4983233184336024,Net inflow
+06037,"Los Angeles County, California",2023,test,Net outflow,Net outflow,0.4009749702683049,0.599025029731695,Net outflow
+06041,"Marin County, California",2023,test,Net outflow,Net inflow,0.5475454983357505,0.4524545016642494,Net inflow
+06043,"Mariposa County, California",2023,test,Net inflow,Net inflow,0.6174067717890479,0.382593228210952,Net inflow
+06053,"Monterey County, California",2023,test,Net outflow,Net outflow,0.4169425263302755,0.5830574736697245,Net outflow
+06055,"Napa County, California",2023,test,Net outflow,Net inflow,0.5332052101486836,0.4667947898513163,Net inflow
+06063,"Plumas County, California",2023,test,Net outflow,Net inflow,0.6369118929689287,0.3630881070310713,Net inflow
+06071,"San Bernardino County, California",2023,test,Net outflow,Net outflow,0.4118998414072943,0.5881001585927056,Net inflow
+06075,"San Francisco County, California",2023,test,Net outflow,Net outflow,0.3372878670108069,0.6627121329891932,Net outflow
+06079,"San Luis Obispo County, California",2023,test,Net inflow,Net outflow,0.4523479706719854,0.5476520293280146,Net inflow
+06093,"Siskiyou County, California",2023,test,Net outflow,Net inflow,0.5842437101930271,0.4157562898069729,Net inflow
+06109,"Tuolumne County, California",2023,test,Net outflow,Net inflow,0.6360576560067491,0.3639423439932509,Net inflow
+08007,"Archuleta County, Colorado",2023,test,Net inflow,Net inflow,0.5666328589186086,0.4333671410813914,Net inflow
+08013,"Boulder County, Colorado",2023,test,Net outflow,Net outflow,0.3443021808287959,0.6556978191712042,Net outflow
+08035,"Douglas County, Colorado",2023,test,Net inflow,Net outflow,0.4665839725341166,0.5334160274658833,Net inflow
+08047,"Gilpin County, Colorado",2023,test,Net outflow,Net inflow,0.5563974451050252,0.4436025548949748,Net inflow
+08049,"Grand County, Colorado",2023,test,Net inflow,Net inflow,0.5334753732011318,0.4665246267988682,Net inflow
+08065,"Lake County, Colorado",2023,test,Net outflow,Net outflow,0.450305667708944,0.549694332291056,Net inflow
+08075,"Logan County, Colorado",2023,test,Net outflow,Net inflow,0.5055934384281455,0.4944065615718545,Net inflow
+08083,"Montezuma County, Colorado",2023,test,Net inflow,Net inflow,0.5831732595999745,0.4168267404000255,Net inflow
+08087,"Morgan County, Colorado",2023,test,Net outflow,Net inflow,0.5115823327140729,0.488417667285927,Net inflow
+08089,"Otero County, Colorado",2023,test,Net outflow,Net inflow,0.5124208171228194,0.4875791828771806,Net inflow
+08107,"Routt County, Colorado",2023,test,Net outflow,Net outflow,0.4842262405914113,0.5157737594085886,Net inflow
+08117,"Summit County, Colorado",2023,test,Net outflow,Net outflow,0.4507009627329935,0.5492990372670065,Net inflow
+08121,"Washington County, Colorado",2023,test,Net inflow,Net inflow,0.5196767848228874,0.4803232151771127,Net inflow
+12007,"Bradford County, Florida",2023,test,Net inflow,Net inflow,0.6251218113038324,0.3748781886961677,Net inflow
+12021,"Collier County, Florida",2023,test,Net inflow,Net inflow,0.649876985207662,0.350123014792338,Net inflow
+12027,"DeSoto County, Florida",2023,test,Net inflow,Net inflow,0.5782030224548154,0.4217969775451845,Net inflow
+12037,"Franklin County, Florida",2023,test,Net inflow,Net inflow,0.6729651048474308,0.3270348951525691,Net inflow
+12041,"Gilchrist County, Florida",2023,test,Net inflow,Net inflow,0.6244120067723137,0.3755879932276863,Net inflow
+12043,"Glades County, Florida",2023,test,Net inflow,Net inflow,0.548361381458136,0.4516386185418639,Net inflow
+12063,"Jackson County, Florida",2023,test,Net inflow,Net inflow,0.5679607407277252,0.4320392592722749,Net inflow
+12071,"Lee County, Florida",2023,test,Net inflow,Net inflow,0.6289038087615741,0.3710961912384258,Net inflow
+12073,"Leon County, Florida",2023,test,Net outflow,Net outflow,0.4697743822703686,0.5302256177296314,Net outflow
+12081,"Manatee County, Florida",2023,test,Net inflow,Net inflow,0.6278724589713238,0.372127541028676,Net inflow
+12086,"Miami-Dade County, Florida",2023,test,Net outflow,Net outflow,0.482907481546263,0.5170925184537369,Net outflow
+12087,"Monroe County, Florida",2023,test,Net outflow,Net inflow,0.5436009871060913,0.4563990128939088,Net inflow
+12091,"Okaloosa County, Florida",2023,test,Net outflow,Net inflow,0.6095051301790464,0.3904948698209536,Net inflow
+12093,"Okeechobee County, Florida",2023,test,Net inflow,Net inflow,0.6251218113038324,0.3748781886961677,Net inflow
+12105,"Polk County, Florida",2023,test,Net inflow,Net inflow,0.5812840875102784,0.4187159124897216,Net inflow
+12107,"Putnam County, Florida",2023,test,Net inflow,Net inflow,0.5782030224548154,0.4217969775451845,Net inflow
+12129,"Wakulla County, Florida",2023,test,Net inflow,Net inflow,0.6406206601915356,0.3593793398084643,Net inflow
+13009,"Baldwin County, Georgia",2023,test,Net inflow,Net inflow,0.5531154429789649,0.446884557021035,Net inflow
+13011,"Banks County, Georgia",2023,test,Net inflow,Net inflow,0.6343090619309627,0.3656909380690373,Net inflow
+13017,"Ben Hill County, Georgia",2023,test,Net outflow,Net outflow,0.4007089228714701,0.5992910771285298,Net outflow
+13031,"Bulloch County, Georgia",2023,test,Net inflow,Net outflow,0.4653882182655867,0.5346117817344133,Net outflow
+13043,"Candler County, Georgia",2023,test,Net inflow,Net outflow,0.4921710428190171,0.507828957180983,Net outflow
+13045,"Carroll County, Georgia",2023,test,Net inflow,Net inflow,0.5879985847609511,0.4120014152390488,Net inflow
+13047,"Catoosa County, Georgia",2023,test,Net inflow,Net inflow,0.6406206601915356,0.3593793398084643,Net inflow
+13051,"Chatham County, Georgia",2023,test,Net outflow,Net inflow,0.5060394705348256,0.4939605294651745,Net inflow
+13085,"Dawson County, Georgia",2023,test,Net inflow,Net inflow,0.6530777149966847,0.3469222850033153,Net inflow
+13097,"Douglas County, Georgia",2023,test,Net inflow,Net inflow,0.5879985847609511,0.4120014152390488,Net inflow
+13115,"Floyd County, Georgia",2023,test,Net inflow,Net inflow,0.5264829669536705,0.4735170330463295,Net inflow
+13127,"Glynn County, Georgia",2023,test,Net inflow,Net inflow,0.6271688859317789,0.372831114068221,Net inflow
+13131,"Grady County, Georgia",2023,test,Net inflow,Net inflow,0.5602925778322568,0.4397074221677431,Net inflow
+13133,"Greene County, Georgia",2023,test,Net inflow,Net inflow,0.6814464459775693,0.3185535540224307,Net inflow
+13139,"Hall County, Georgia",2023,test,Net inflow,Net inflow,0.6244752592293502,0.3755247407706499,Net inflow
+13143,"Haralson County, Georgia",2023,test,Net inflow,Net inflow,0.617044241981453,0.382955758018547,Net inflow
+13151,"Henry County, Georgia",2023,test,Net inflow,Net inflow,0.6045723436722927,0.3954276563277074,Net inflow
+13157,"Jackson County, Georgia",2023,test,Net inflow,Net inflow,0.6521324959151316,0.3478675040848684,Net inflow
+13171,"Lamar County, Georgia",2023,test,Net inflow,Net inflow,0.6163285301032344,0.3836714698967655,Net inflow
+13175,"Laurens County, Georgia",2023,test,Net inflow,Net inflow,0.5347398414064422,0.4652601585935578,Net inflow
+13177,"Lee County, Georgia",2023,test,Net inflow,Net inflow,0.6271935083285451,0.3728064916714548,Net inflow
+13183,"Long County, Georgia",2023,test,Net inflow,Net outflow,0.4909462805759985,0.5090537194240016,Net inflow
+13189,"McDuffie County, Georgia",2023,test,Net outflow,Net inflow,0.5485125704062846,0.4514874295937153,Net inflow
+13197,"Marion County, Georgia",2023,test,Net inflow,Net inflow,0.5788734748998637,0.4211265251001361,Net inflow
+13211,"Morgan County, Georgia",2023,test,Net inflow,Net inflow,0.6541016458731641,0.345898354126836,Net inflow
+13213,"Murray County, Georgia",2023,test,Net inflow,Net inflow,0.6105731372308639,0.3894268627691361,Net inflow
+13227,"Pickens County, Georgia",2023,test,Net inflow,Net inflow,0.6918845069829775,0.3081154930170225,Net inflow
+13233,"Polk County, Georgia",2023,test,Net inflow,Net inflow,0.5830065852804082,0.4169934147195918,Net inflow
+13239,"Quitman County, Georgia",2023,test,Net inflow,Net inflow,0.5315249074863179,0.4684750925136822,Net inflow
+13255,"Spalding County, Georgia",2023,test,Net inflow,Net inflow,0.6003890560230652,0.3996109439769347,Net inflow
+13257,"Stephens County, Georgia",2023,test,Net inflow,Net inflow,0.6355275609915394,0.3644724390084606,Net inflow
+13269,"Taylor County, Georgia",2023,test,Net outflow,Net outflow,0.3837531380843076,0.6162468619156922,Net outflow
+13271,"Telfair County, Georgia",2023,test,Net outflow,Net inflow,0.5277124588235144,0.4722875411764856,Net inflow
+13283,"Treutlen County, Georgia",2023,test,Net inflow,Net outflow,0.3881588637007623,0.6118411362992378,Net outflow
+13285,"Troup County, Georgia",2023,test,Net inflow,Net outflow,0.4973534176198934,0.5026465823801065,Net inflow
+13303,"Washington County, Georgia",2023,test,Net outflow,Net inflow,0.5264777632841402,0.4735222367158598,Net inflow
+15003,"Honolulu County, Hawaii",2023,test,Net outflow,Net outflow,0.4523354466094675,0.5476645533905324,Net inflow
+15007,"Kauai County, Hawaii",2023,test,Net outflow,Net inflow,0.5993476765620794,0.4006523234379205,Net inflow
+16005,"Bannock County, Idaho",2023,test,Net outflow,Net inflow,0.5128386494904187,0.4871613505095813,Net inflow
+16025,"Camas County, Idaho",2023,test,Net inflow,Net inflow,0.5073229627871778,0.4926770372128221,Net inflow
+16039,"Elmore County, Idaho",2023,test,Net outflow,Net inflow,0.5128927393112738,0.4871072606887263,Net inflow
+16041,"Franklin County, Idaho",2023,test,Net inflow,Net inflow,0.5304020867225452,0.4695979132774547,Net inflow
+16049,"Idaho County, Idaho",2023,test,Net inflow,Net inflow,0.6123093597060173,0.3876906402939827,Net inflow
+16051,"Jefferson County, Idaho",2023,test,Net inflow,Net inflow,0.5311301712447637,0.4688698287552362,Net inflow
+16055,"Kootenai County, Idaho",2023,test,Net inflow,Net inflow,0.57099448457057,0.42900551542943,Net inflow
+16071,"Oneida County, Idaho",2023,test,Net inflow,Net inflow,0.5247605954302733,0.4752394045697267,Net inflow
+16073,"Owyhee County, Idaho",2023,test,Net inflow,Net inflow,0.5474204981358273,0.4525795018641726,Net inflow
+17005,"Bond County, Illinois",2023,test,Net inflow,Net inflow,0.5337896335513255,0.4662103664486746,Net inflow
+17007,"Boone County, Illinois",2023,test,Net inflow,Net inflow,0.5306838499228473,0.4693161500771526,Net inflow
+17011,"Bureau County, Illinois",2023,test,Net outflow,Net inflow,0.5036328212831024,0.4963671787168975,Net inflow
+17025,"Clay County, Illinois",2023,test,Net inflow,Net outflow,0.4698466509416813,0.5301533490583187,Net outflow
+17027,"Clinton County, Illinois",2023,test,Net outflow,Net inflow,0.5885466734562779,0.4114533265437221,Net inflow
+17031,"Cook County, Illinois",2023,test,Net outflow,Net outflow,0.3715420229009774,0.6284579770990226,Net inflow
+17033,"Crawford County, Illinois",2023,test,Net outflow,Net outflow,0.4851118764710867,0.5148881235289133,Net outflow
+17041,"Douglas County, Illinois",2023,test,Net inflow,Net inflow,0.5072700727829669,0.4927299272170331,Net inflow
+17059,"Gallatin County, Illinois",2023,test,Net inflow,Net outflow,0.4907652295577079,0.509234770442292,Net outflow
+17061,"Greene County, Illinois",2023,test,Net outflow,Net outflow,0.4809839769026211,0.5190160230973788,Net outflow
+17085,"Jo Daviess County, Illinois",2023,test,Net outflow,Net inflow,0.574535492606659,0.4254645073933409,Net inflow
+17093,"Kendall County, Illinois",2023,test,Net inflow,Net inflow,0.5157127843508162,0.4842872156491837,Net inflow
+17095,"Knox County, Illinois",2023,test,Net outflow,Net outflow,0.4336759286144934,0.5663240713855067,Net outflow
+17099,"LaSalle County, Illinois",2023,test,Net inflow,Net outflow,0.4924686705018297,0.5075313294981703,Net inflow
+17101,"Lawrence County, Illinois",2023,test,Net inflow,Net outflow,0.4698466509416813,0.5301533490583187,Net outflow
+17107,"Logan County, Illinois",2023,test,Net outflow,Net inflow,0.5157979925105066,0.4842020074894932,Net inflow
+17117,"Macoupin County, Illinois",2023,test,Net outflow,Net inflow,0.5332378678968418,0.4667621321031582,Net inflow
+17121,"Marion County, Illinois",2023,test,Net inflow,Net outflow,0.4817398619676777,0.5182601380323223,Net outflow
+17139,"Moultrie County, Illinois",2023,test,Net outflow,Net inflow,0.510989867747228,0.489010132252772,Net inflow
+17171,"Scott County, Illinois",2023,test,Net inflow,Net outflow,0.4451643279540539,0.554835672045946,Net outflow
+17181,"Union County, Illinois",2023,test,Net inflow,Net inflow,0.5916716002869475,0.4083283997130525,Net inflow
+17197,"Will County, Illinois",2023,test,Net inflow,Net inflow,0.5091281359815039,0.490871864018496,Net inflow
+17199,"Williamson County, Illinois",2023,test,Net inflow,Net inflow,0.5911358669748744,0.4088641330251255,Net inflow
+18033,"DeKalb County, Indiana",2023,test,Net inflow,Net inflow,0.5238794629259361,0.4761205370740638,Net inflow
+18045,"Fountain County, Indiana",2023,test,Net inflow,Net inflow,0.5041870431424741,0.4958129568575259,Net inflow
+18049,"Fulton County, Indiana",2023,test,Net inflow,Net outflow,0.493022809584814,0.5069771904151861,Net inflow
+18051,"Gibson County, Indiana",2023,test,Net outflow,Net inflow,0.5754333092600403,0.4245666907399597,Net inflow
+18053,"Grant County, Indiana",2023,test,Net inflow,Net outflow,0.4842509484548719,0.5157490515451281,Net outflow
+18057,"Hamilton County, Indiana",2023,test,Net inflow,Net inflow,0.5410179157226342,0.4589820842773657,Net inflow
+18063,"Hendricks County, Indiana",2023,test,Net inflow,Net inflow,0.5615107824090955,0.4384892175909046,Net inflow
+18075,"Jay County, Indiana",2023,test,Net outflow,Net outflow,0.4539654668807604,0.5460345331192397,Net outflow
+18079,"Jennings County, Indiana",2023,test,Net inflow,Net inflow,0.5191828862395604,0.4808171137604396,Net inflow
+18083,"Knox County, Indiana",2023,test,Net outflow,Net outflow,0.4913358704728813,0.5086641295271186,Net inflow
+18103,"Miami County, Indiana",2023,test,Net outflow,Net outflow,0.4687271909106006,0.5312728090893994,Net outflow
+18129,"Posey County, Indiana",2023,test,Net inflow,Net inflow,0.5959034045876973,0.4040965954123027,Net inflow
+18147,"Spencer County, Indiana",2023,test,Net inflow,Net inflow,0.5917099064363689,0.4082900935636311,Net inflow
+18151,"Steuben County, Indiana",2023,test,Net outflow,Net inflow,0.544697466722227,0.455302533277773,Net inflow
+18165,"Vermillion County, Indiana",2023,test,Net inflow,Net outflow,0.4864220060251341,0.5135779939748658,Net outflow
+18175,"Washington County, Indiana",2023,test,Net inflow,Net inflow,0.5662538391525587,0.4337461608474412,Net inflow
+18181,"White County, Indiana",2023,test,Net inflow,Net inflow,0.5379193450161982,0.4620806549838018,Net inflow
+19021,"Buena Vista County, Iowa",2023,test,Net outflow,Net outflow,0.4618520873059125,0.5381479126940875,Net inflow
+19027,"Carroll County, Iowa",2023,test,Net inflow,Net inflow,0.5156918201410695,0.4843081798589306,Net inflow
+19031,"Cedar County, Iowa",2023,test,Net inflow,Net inflow,0.5439464777065853,0.4560535222934146,Net inflow
+19037,"Chickasaw County, Iowa",2023,test,Net outflow,Net inflow,0.5156918201410695,0.4843081798589306,Net inflow
+19039,"Clarke County, Iowa",2023,test,Net outflow,Net outflow,0.4820239909257485,0.5179760090742515,Net inflow
+19053,"Decatur County, Iowa",2023,test,Net outflow,Net outflow,0.3963770046574685,0.6036229953425315,Net outflow
+19087,"Henry County, Iowa",2023,test,Net outflow,Net outflow,0.4813462271491956,0.5186537728508044,Net inflow
+19089,"Howard County, Iowa",2023,test,Net outflow,Net outflow,0.4672896995645326,0.5327103004354673,Net inflow
+19097,"Jackson County, Iowa",2023,test,Net inflow,Net inflow,0.5260469730175504,0.4739530269824496,Net inflow
+19111,"Lee County, Iowa",2023,test,Net inflow,Net inflow,0.5456355765134671,0.4543644234865328,Net inflow
+19119,"Lyon County, Iowa",2023,test,Net outflow,Net inflow,0.5084002602217058,0.4915997397782942,Net inflow
+19123,"Mahaska County, Iowa",2023,test,Net outflow,Net outflow,0.4368057132780199,0.5631942867219801,Net inflow
+19127,"Marshall County, Iowa",2023,test,Net outflow,Net outflow,0.4895397604152844,0.5104602395847155,Net inflow
+19129,"Mills County, Iowa",2023,test,Net inflow,Net inflow,0.5489963434884114,0.4510036565115887,Net inflow
+19133,"Monona County, Iowa",2023,test,Net inflow,Net outflow,0.4938138583084909,0.5061861416915091,Net inflow
+19143,"Osceola County, Iowa",2023,test,Net outflow,Net outflow,0.4785420038866311,0.521457996113369,Net inflow
+19147,"Palo Alto County, Iowa",2023,test,Net outflow,Net outflow,0.4452996115241501,0.5547003884758499,Net outflow
+19167,"Sioux County, Iowa",2023,test,Net outflow,Net inflow,0.5311022393492811,0.4688977606507189,Net inflow
+19171,"Tama County, Iowa",2023,test,Net outflow,Net outflow,0.4805301440173938,0.5194698559826062,Net inflow
+19187,"Webster County, Iowa",2023,test,Net outflow,Net outflow,0.4596663813274096,0.5403336186725902,Net inflow
+19189,"Winnebago County, Iowa",2023,test,Net outflow,Net outflow,0.4938138583084909,0.5061861416915091,Net inflow
+19193,"Woodbury County, Iowa",2023,test,Net outflow,Net outflow,0.4781132513366048,0.5218867486633951,Net inflow
+20001,"Allen County, Kansas",2023,test,Net outflow,Net outflow,0.4916545843614733,0.5083454156385266,Net outflow
+20025,"Clark County, Kansas",2023,test,Net inflow,Net outflow,0.4790915880440597,0.5209084119559404,Net outflow
+20029,"Cloud County, Kansas",2023,test,Net outflow,Net outflow,0.4558049183413871,0.544195081658613,Net outflow
+20035,"Cowley County, Kansas",2023,test,Net outflow,Net inflow,0.5172474687152191,0.482752531284781,Net outflow
+20039,"Decatur County, Kansas",2023,test,Net inflow,Net outflow,0.4522311004618585,0.5477688995381416,Net outflow
+20045,"Douglas County, Kansas",2023,test,Net outflow,Net outflow,0.4328921828270233,0.5671078171729766,Net outflow
+20049,"Elk County, Kansas",2023,test,Net inflow,Net inflow,0.501928954070206,0.498071045929794,Net outflow
+20059,"Franklin County, Kansas",2023,test,Net inflow,Net inflow,0.5430711047016763,0.4569288952983237,Net inflow
+20069,"Gray County, Kansas",2023,test,Net outflow,Net inflow,0.5022353279328019,0.4977646720671981,Net inflow
+20075,"Hamilton County, Kansas",2023,test,Net outflow,Net outflow,0.4333031550503332,0.5666968449496669,Net outflow
+20091,"Johnson County, Kansas",2023,test,Net outflow,Net outflow,0.4964105123407661,0.5035894876592338,Net inflow
+20107,"Linn County, Kansas",2023,test,Net inflow,Net inflow,0.5890834410722351,0.4109165589277649,Net inflow
+20113,"McPherson County, Kansas",2023,test,Net inflow,Net inflow,0.5498110718237531,0.4501889281762468,Net inflow
+20135,"Ness County, Kansas",2023,test,Net outflow,Net outflow,0.4462531852156194,0.5537468147843805,Net outflow
+20165,"Rush County, Kansas",2023,test,Net inflow,Net outflow,0.4689343679282581,0.5310656320717418,Net outflow
+20173,"Sedgwick County, Kansas",2023,test,Net inflow,Net outflow,0.4341897334854123,0.5658102665145877,Net inflow
+20177,"Shawnee County, Kansas",2023,test,Net outflow,Net inflow,0.5235745415056114,0.4764254584943884,Net inflow
+20187,"Stanton County, Kansas",2023,test,Net outflow,Net outflow,0.3870583730434816,0.6129416269565184,Net outflow
+20193,"Thomas County, Kansas",2023,test,Net outflow,Net outflow,0.4614669586506466,0.5385330413493534,Net inflow
+20197,"Wabaunsee County, Kansas",2023,test,Net inflow,Net inflow,0.5424399340499254,0.4575600659500745,Net inflow
+20203,"Wichita County, Kansas",2023,test,Net inflow,Net outflow,0.3917440987260079,0.608255901273992,Net outflow
+20205,"Wilson County, Kansas",2023,test,Net outflow,Net outflow,0.4896377293614778,0.5103622706385222,Net outflow
+21029,"Bullitt County, Kentucky",2023,test,Net inflow,Net inflow,0.6547374218165279,0.345262578183472,Net inflow
+21033,"Caldwell County, Kentucky",2023,test,Net outflow,Net inflow,0.5562234545482618,0.4437765454517381,Net inflow
+21035,"Calloway County, Kentucky",2023,test,Net outflow,Net inflow,0.5085173532648644,0.4914826467351356,Net inflow
+21057,"Cumberland County, Kentucky",2023,test,Net inflow,Net outflow,0.4865832572641794,0.5134167427358206,Net inflow
+21061,"Edmonson County, Kentucky",2023,test,Net inflow,Net inflow,0.5808395713322023,0.4191604286677977,Net inflow
+21063,"Elliott County, Kentucky",2023,test,Net outflow,Net outflow,0.4024325769169211,0.597567423083079,Net outflow
+21085,"Grayson County, Kentucky",2023,test,Net inflow,Net inflow,0.6355275609915394,0.3644724390084606,Net inflow
+21103,"Henry County, Kentucky",2023,test,Net inflow,Net inflow,0.6037087514778576,0.3962912485221423,Net inflow
+21107,"Hopkins County, Kentucky",2023,test,Net outflow,Net inflow,0.5924028895042269,0.4075971104957731,Net inflow
+21111,"Jefferson County, Kentucky",2023,test,Net outflow,Net outflow,0.4858972437749914,0.5141027562250086,Net outflow
+21115,"Johnson County, Kentucky",2023,test,Net inflow,Net outflow,0.4892564869401403,0.5107435130598595,Net inflow
+21139,"Livingston County, Kentucky",2023,test,Net inflow,Net inflow,0.5866148182750021,0.413385181724998,Net inflow
+21159,"Martin County, Kentucky",2023,test,Net outflow,Net outflow,0.3937863088286272,0.6062136911713728,Net outflow
+21163,"Meade County, Kentucky",2023,test,Net inflow,Net inflow,0.6069012459301739,0.3930987540698261,Net inflow
+21173,"Montgomery County, Kentucky",2023,test,Net inflow,Net inflow,0.5366203706713316,0.4633796293286683,Net inflow
+21177,"Muhlenberg County, Kentucky",2023,test,Net inflow,Net inflow,0.6031402672753088,0.3968597327246912,Net inflow
+21179,"Nelson County, Kentucky",2023,test,Net inflow,Net inflow,0.6418839536021484,0.3581160463978515,Net inflow
+21187,"Owen County, Kentucky",2023,test,Net inflow,Net inflow,0.5545065540145534,0.4454934459854466,Net inflow
+21199,"Pulaski County, Kentucky",2023,test,Net inflow,Net inflow,0.553919641082571,0.4460803589174291,Net inflow
+21209,"Scott County, Kentucky",2023,test,Net inflow,Net inflow,0.6065469643644334,0.3934530356355665,Net inflow
+21219,"Todd County, Kentucky",2023,test,Net inflow,Net inflow,0.5624586916300567,0.4375413083699432,Net inflow
+21227,"Warren County, Kentucky",2023,test,Net inflow,Net inflow,0.5294651288233376,0.4705348711766624,Net outflow
+21233,"Webster County, Kentucky",2023,test,Net outflow,Net inflow,0.5145900081229877,0.4854099918770122,Net inflow
+22015,"Bossier Parish, Louisiana",2023,test,Net outflow,Net inflow,0.5729329599904243,0.4270670400095758,Net inflow
+22021,"Caldwell Parish, Louisiana",2023,test,Net outflow,Net outflow,0.4472642922942574,0.5527357077057427,Net outflow
+22033,"East Baton Rouge Parish, Louisiana",2023,test,Net outflow,Net outflow,0.4795901464573783,0.5204098535426217,Net inflow
+22043,"Grant Parish, Louisiana",2023,test,Net outflow,Net inflow,0.5414946986077945,0.4585053013922054,Net inflow
+22047,"Iberville Parish, Louisiana",2023,test,Net outflow,Net inflow,0.6251218113038324,0.3748781886961677,Net inflow
+22053,"Jefferson Davis Parish, Louisiana",2023,test,Net outflow,Net inflow,0.5741573214827768,0.4258426785172232,Net inflow
+22059,"LaSalle Parish, Louisiana",2023,test,Net outflow,Net inflow,0.5179418871191238,0.4820581128808762,Net inflow
+22063,"Livingston Parish, Louisiana",2023,test,Net inflow,Net inflow,0.6126168807775791,0.3873831192224208,Net inflow
+22077,"Pointe Coupee Parish, Louisiana",2023,test,Net outflow,Net inflow,0.613881714459842,0.386118285540158,Net inflow
+22085,"Sabine Parish, Louisiana",2023,test,Net outflow,Net inflow,0.5665316264288077,0.4334683735711922,Net inflow
+22093,"St. James Parish, Louisiana",2023,test,Net outflow,Net inflow,0.619096000710604,0.380903999289396,Net inflow
+22097,"St. Landry Parish, Louisiana",2023,test,Net outflow,Net inflow,0.5189481215004966,0.4810518784995033,Net inflow
+23003,"Aroostook County, Maine",2023,test,Net inflow,Net inflow,0.5724993889043039,0.4275006110956961,Net inflow
+23005,"Cumberland County, Maine",2023,test,Net inflow,Net inflow,0.5766716949832144,0.4233283050167856,Net inflow
+23029,"Washington County, Maine",2023,test,Net inflow,Net inflow,0.5724993889043039,0.4275006110956961,Net inflow
+24003,"Anne Arundel County, Maryland",2023,test,Net outflow,Net inflow,0.5179794268326688,0.4820205731673312,Net inflow
+24009,"Calvert County, Maryland",2023,test,Net outflow,Net inflow,0.6084510855833759,0.391548914416624,Net inflow
+24025,"Harford County, Maryland",2023,test,Net inflow,Net inflow,0.562006688734081,0.437993311265919,Net inflow
+24029,"Kent County, Maryland",2023,test,Net inflow,Net inflow,0.6270106725778541,0.3729893274221459,Net inflow
+25003,"Berkshire County, Massachusetts",2023,test,Net outflow,Net inflow,0.5828135877344486,0.4171864122655514,Net inflow
+25005,"Bristol County, Massachusetts",2023,test,Net inflow,Net outflow,0.4827942166199864,0.5172057833800137,Net outflow
+25011,"Franklin County, Massachusetts",2023,test,Net outflow,Net inflow,0.5828135877344486,0.4171864122655514,Net inflow
+25013,"Hampden County, Massachusetts",2023,test,Net outflow,Net outflow,0.4687336191304967,0.5312663808695033,Net outflow
+25015,"Hampshire County, Massachusetts",2023,test,Net outflow,Net inflow,0.5435774330846033,0.4564225669153967,Net inflow
+26009,"Antrim County, Michigan",2023,test,Net inflow,Net inflow,0.5985545887892398,0.4014454112107601,Net inflow
+26049,"Genesee County, Michigan",2023,test,Net inflow,Net inflow,0.528810206133328,0.471189793866672,Net inflow
+26051,"Gladwin County, Michigan",2023,test,Net inflow,Net inflow,0.5359170235198663,0.4640829764801338,Net inflow
+26055,"Grand Traverse County, Michigan",2023,test,Net inflow,Net inflow,0.5563971019302605,0.4436028980697395,Net inflow
+26061,"Houghton County, Michigan",2023,test,Net outflow,Net outflow,0.4620316185356135,0.5379683814643865,Net inflow
+26069,"Iosco County, Michigan",2023,test,Net inflow,Net inflow,0.5486691399187323,0.4513308600812677,Net inflow
+26073,"Isabella County, Michigan",2023,test,Net outflow,Net outflow,0.3957453760236682,0.6042546239763318,Net inflow
+26081,"Kent County, Michigan",2023,test,Net outflow,Net outflow,0.469132976403775,0.530867023596225,Net inflow
+26097,"Mackinac County, Michigan",2023,test,Net outflow,Net inflow,0.5707828001324307,0.4292171998675694,Net inflow
+26099,"Macomb County, Michigan",2023,test,Net inflow,Net inflow,0.5138888699485183,0.4861111300514816,Net inflow
+26103,"Marquette County, Michigan",2023,test,Net inflow,Net inflow,0.5288029792954337,0.4711970207045662,Net inflow
+26113,"Missaukee County, Michigan",2023,test,Net inflow,Net inflow,0.527354425913267,0.472645574086733,Net inflow
+26117,"Montcalm County, Michigan",2023,test,Net inflow,Net inflow,0.5238794629259361,0.4761205370740638,Net inflow
+26131,"Ontonagon County, Michigan",2023,test,Net inflow,Net outflow,0.4708862162098018,0.5291137837901981,Net outflow
+26135,"Oscoda County, Michigan",2023,test,Net inflow,Net inflow,0.5237018816888,0.4762981183112,Net inflow
+26149,"St. Joseph County, Michigan",2023,test,Net inflow,Net inflow,0.5238794629259361,0.4761205370740638,Net inflow
+26155,"Shiawassee County, Michigan",2023,test,Net outflow,Net inflow,0.5502975741013613,0.4497024258986387,Net inflow
+26165,"Wexford County, Michigan",2023,test,Net outflow,Net inflow,0.5392227342704324,0.4607772657295675,Net inflow
+27019,"Carver County, Minnesota",2023,test,Net inflow,Net inflow,0.5365476653395148,0.4634523346604851,Net inflow
+27029,"Clearwater County, Minnesota",2023,test,Net inflow,Net outflow,0.4905337025550609,0.5094662974449391,Net inflow
+27039,"Dodge County, Minnesota",2023,test,Net outflow,Net inflow,0.5453084008752981,0.454691599124702,Net inflow
+27053,"Hennepin County, Minnesota",2023,test,Net outflow,Net outflow,0.3764438193864446,0.6235561806135554,Net outflow
+27105,"Nobles County, Minnesota",2023,test,Net outflow,Net outflow,0.4745946461199731,0.5254053538800268,Net inflow
+27109,"Olmsted County, Minnesota",2023,test,Net outflow,Net inflow,0.5207623142247211,0.4792376857752789,Net inflow
+27115,"Pine County, Minnesota",2023,test,Net inflow,Net inflow,0.5903175199936332,0.4096824800063668,Net inflow
+27123,"Ramsey County, Minnesota",2023,test,Net outflow,Net outflow,0.3965389166164889,0.603461083383511,Net outflow
+27135,"Roseau County, Minnesota",2023,test,Net outflow,Net inflow,0.5148753127951259,0.485124687204874,Net inflow
+27137,"St. Louis County, Minnesota",2023,test,Net inflow,Net inflow,0.5557491306811937,0.4442508693188063,Net inflow
+27139,"Scott County, Minnesota",2023,test,Net inflow,Net inflow,0.5266793957058447,0.4733206042941553,Net inflow
+27149,"Stevens County, Minnesota",2023,test,Net inflow,Net outflow,0.444838508536457,0.555161491463543,Net inflow
+28001,"Adams County, Mississippi",2023,test,Net outflow,Net outflow,0.4479675353061214,0.5520324646938786,Net inflow
+28011,"Bolivar County, Mississippi",2023,test,Net outflow,Net outflow,0.4212100095309379,0.578789990469062,Net outflow
+28013,"Calhoun County, Mississippi",2023,test,Net outflow,Net outflow,0.470633632056578,0.5293663679434221,Net outflow
+28017,"Chickasaw County, Mississippi",2023,test,Net inflow,Net outflow,0.4811814484956599,0.5188185515043401,Net inflow
+28021,"Claiborne County, Mississippi",2023,test,Net outflow,Net outflow,0.4018239450730432,0.5981760549269567,Net outflow
+28029,"Copiah County, Mississippi",2023,test,Net outflow,Net inflow,0.5118869340336857,0.4881130659663143,Net inflow
+28035,"Forrest County, Mississippi",2023,test,Net outflow,Net outflow,0.4630614059555639,0.5369385940444361,Net outflow
+28037,"Franklin County, Mississippi",2023,test,Net outflow,Net inflow,0.5120422111077909,0.4879577888922091,Net inflow
+28077,"Lawrence County, Mississippi",2023,test,Net outflow,Net inflow,0.5140583977591878,0.4859416022408122,Net inflow
+28081,"Lee County, Mississippi",2023,test,Net inflow,Net inflow,0.5662404492356647,0.4337595507643352,Net inflow
+28089,"Madison County, Mississippi",2023,test,Net inflow,Net inflow,0.622596398363602,0.3774036016363979,Net inflow
+28111,"Perry County, Mississippi",2023,test,Net outflow,Net inflow,0.5808395713322023,0.4191604286677977,Net inflow
+28117,"Prentiss County, Mississippi",2023,test,Net inflow,Net inflow,0.5540769644311742,0.4459230355688258,Net inflow
+28137,"Tate County, Mississippi",2023,test,Net outflow,Net inflow,0.6118194796055797,0.3881805203944203,Net inflow
+28141,"Tishomingo County, Mississippi",2023,test,Net inflow,Net inflow,0.5916716002869475,0.4083283997130525,Net inflow
+28143,"Tunica County, Mississippi",2023,test,Net outflow,Net outflow,0.3929161410510531,0.6070838589489468,Net outflow
+28145,"Union County, Mississippi",2023,test,Net outflow,Net inflow,0.6223714165924008,0.3776285834075992,Net inflow
+28149,"Warren County, Mississippi",2023,test,Net outflow,Net inflow,0.5924028895042269,0.4075971104957731,Net inflow
+28163,"Yazoo County, Mississippi",2023,test,Net outflow,Net outflow,0.464267011519769,0.535732988480231,Net outflow
+29001,"Adair County, Missouri",2023,test,Net outflow,Net outflow,0.4498090014787882,0.5501909985212118,Net inflow
+29011,"Barton County, Missouri",2023,test,Net inflow,Net inflow,0.5110968037942415,0.4889031962057585,Net inflow
+29015,"Benton County, Missouri",2023,test,Net inflow,Net inflow,0.6102399853383003,0.3897600146616998,Net inflow
+29027,"Callaway County, Missouri",2023,test,Net inflow,Net inflow,0.5814871514568233,0.4185128485431767,Net inflow
+29029,"Camden County, Missouri",2023,test,Net inflow,Net inflow,0.6719926944629386,0.3280073055370613,Net inflow
+29033,"Carroll County, Missouri",2023,test,Net outflow,Net outflow,0.4844061618642078,0.5155938381357922,Net outflow
+29037,"Cass County, Missouri",2023,test,Net inflow,Net inflow,0.6071648961697563,0.3928351038302436,Net inflow
+29045,"Clark County, Missouri",2023,test,Net outflow,Net outflow,0.4732618503028098,0.5267381496971902,Net outflow
+29061,"Daviess County, Missouri",2023,test,Net inflow,Net inflow,0.5102838164976786,0.4897161835023214,Net inflow
+29075,"Gentry County, Missouri",2023,test,Net inflow,Net inflow,0.5102838164976786,0.4897161835023214,Net inflow
+29077,"Greene County, Missouri",2023,test,Net inflow,Net inflow,0.5160409336444406,0.4839590663555595,Net outflow
+29079,"Grundy County, Missouri",2023,test,Net outflow,Net outflow,0.4433991682117904,0.5566008317882096,Net outflow
+29087,"Holt County, Missouri",2023,test,Net outflow,Net inflow,0.5412263751347622,0.4587736248652377,Net inflow
+29093,"Iron County, Missouri",2023,test,Net outflow,Net outflow,0.4841122014339699,0.5158877985660301,Net inflow
+29109,"Lawrence County, Missouri",2023,test,Net inflow,Net inflow,0.573850709978183,0.4261492900218169,Net inflow
+29121,"Macon County, Missouri",2023,test,Net inflow,Net inflow,0.5337896335513255,0.4662103664486746,Net inflow
+29139,"Montgomery County, Missouri",2023,test,Net inflow,Net inflow,0.5575705680220404,0.4424294319779596,Net inflow
+29145,"Newton County, Missouri",2023,test,Net inflow,Net inflow,0.5885466734562779,0.4114533265437221,Net inflow
+29147,"Nodaway County, Missouri",2023,test,Net outflow,Net outflow,0.4380378142666373,0.5619621857333627,Net inflow
+29161,"Phelps County, Missouri",2023,test,Net outflow,Net outflow,0.4894743357974678,0.5105256642025322,Net inflow
+29163,"Pike County, Missouri",2023,test,Net outflow,Net inflow,0.5197363024585905,0.4802636975414096,Net inflow
+29177,"Ray County, Missouri",2023,test,Net inflow,Net inflow,0.5452270897066953,0.4547729102933046,Net inflow
+29215,"Texas County, Missouri",2023,test,Net inflow,Net inflow,0.5671977083332027,0.4328022916667972,Net inflow
+30003,"Big Horn County, Montana",2023,test,Net outflow,Net outflow,0.4083590828911274,0.5916409171088727,Net inflow
+30013,"Cascade County, Montana",2023,test,Net outflow,Net inflow,0.5161985296015689,0.4838014703984311,Net inflow
+30029,"Flathead County, Montana",2023,test,Net inflow,Net inflow,0.5691695899576601,0.4308304100423399,Net inflow
+30049,"Lewis and Clark County, Montana",2023,test,Net inflow,Net inflow,0.5154826126949316,0.4845173873050685,Net inflow
+30077,"Powell County, Montana",2023,test,Net inflow,Net inflow,0.5176634057771959,0.482336594222804,Net inflow
+30085,"Roosevelt County, Montana",2023,test,Net outflow,Net outflow,0.3738385913513092,0.6261614086486906,Net outflow
+30087,"Rosebud County, Montana",2023,test,Net inflow,Net outflow,0.443359671588084,0.556640328411916,Net inflow
+30099,"Teton County, Montana",2023,test,Net inflow,Net inflow,0.5247605954302733,0.4752394045697267,Net inflow
+31013,"Box Butte County, Nebraska",2023,test,Net outflow,Net inflow,0.5045059834635152,0.4954940165364847,Net inflow
+31015,"Boyd County, Nebraska",2023,test,Net outflow,Net outflow,0.471674791713166,0.5283252082868339,Net outflow
+31029,"Chase County, Nebraska",2023,test,Net inflow,Net inflow,0.5037996612598962,0.4962003387401038,Net inflow
+31043,"Dakota County, Nebraska",2023,test,Net outflow,Net outflow,0.4662290291319095,0.5337709708680906,Net inflow
+31051,"Dixon County, Nebraska",2023,test,Net outflow,Net outflow,0.468198205498894,0.531801794501106,Net inflow
+31053,"Dodge County, Nebraska",2023,test,Net inflow,Net outflow,0.4827539359227971,0.5172460640772029,Net inflow
+31061,"Franklin County, Nebraska",2023,test,Net inflow,Net outflow,0.4692122956342133,0.5307877043657867,Net outflow
+31065,"Furnas County, Nebraska",2023,test,Net outflow,Net outflow,0.4477997299252253,0.5522002700747747,Net outflow
+31097,"Johnson County, Nebraska",2023,test,Net outflow,Net outflow,0.4369148449054484,0.5630851550945516,Net inflow
+31125,"Nance County, Nebraska",2023,test,Net outflow,Net outflow,0.4673843258938618,0.5326156741061381,Net inflow
+31135,"Perkins County, Nebraska",2023,test,Net inflow,Net outflow,0.4570703070001107,0.5429296929998892,Net inflow
+31139,"Pierce County, Nebraska",2023,test,Net outflow,Net outflow,0.4884220455680133,0.5115779544319866,Net inflow
+31149,"Rock County, Nebraska",2023,test,Net inflow,Net outflow,0.4806408769100072,0.5193591230899928,Net inflow
+31179,"Wayne County, Nebraska",2023,test,Net outflow,Net outflow,0.4841724210146936,0.5158275789853064,Net inflow
+31185,"York County, Nebraska",2023,test,Net outflow,Net outflow,0.4904126294847407,0.5095873705152594,Net inflow
+32023,"Nye County, Nevada",2023,test,Net inflow,Net inflow,0.6039132979925493,0.3960867020074506,Net inflow
+32027,"Pershing County, Nevada",2023,test,Net outflow,Net outflow,0.4905337025550609,0.5094662974449391,Net inflow
+33001,"Belknap County, New Hampshire",2023,test,Net inflow,Net inflow,0.6367899413178232,0.3632100586821767,Net inflow
+33019,"Sullivan County, New Hampshire",2023,test,Net inflow,Net inflow,0.6263483776118194,0.3736516223881806,Net inflow
+34011,"Cumberland County, New Jersey",2023,test,Net inflow,Net inflow,0.5514305878763293,0.4485694121236707,Net inflow
+34013,"Essex County, New Jersey",2023,test,Net outflow,Net outflow,0.4313083354166708,0.5686916645833292,Net outflow
+34015,"Gloucester County, New Jersey",2023,test,Net inflow,Net inflow,0.6099248240950687,0.3900751759049313,Net inflow
+34017,"Hudson County, New Jersey",2023,test,Net outflow,Net outflow,0.3741704196006045,0.6258295803993954,Net outflow
+34021,"Mercer County, New Jersey",2023,test,Net outflow,Net outflow,0.481135275357097,0.518864724642903,Net outflow
+35001,"Bernalillo County, New Mexico",2023,test,Net outflow,Net outflow,0.486417103899087,0.5135828961009129,Net inflow
+35005,"Chaves County, New Mexico",2023,test,Net outflow,Net outflow,0.4707647223060021,0.5292352776939978,Net inflow
+35007,"Colfax County, New Mexico",2023,test,Net outflow,Net inflow,0.5581265967145048,0.4418734032854952,Net inflow
+35029,"Luna County, New Mexico",2023,test,Net outflow,Net outflow,0.4077238237103559,0.592276176289644,Net outflow
+35039,"Rio Arriba County, New Mexico",2023,test,Net inflow,Net inflow,0.572225766005005,0.4277742339949949,Net inflow
+36007,"Broome County, New York",2023,test,Net outflow,Net outflow,0.497924749717769,0.5020752502822309,Net inflow
+36019,"Clinton County, New York",2023,test,Net outflow,Net inflow,0.5449459526389467,0.4550540473610532,Net inflow
+36041,"Hamilton County, New York",2023,test,Net inflow,Net inflow,0.6140529014808971,0.385947098519103,Net inflow
+36045,"Jefferson County, New York",2023,test,Net outflow,Net outflow,0.416767477851984,0.5832325221480161,Net outflow
+36047,"Kings County, New York",2023,test,Net outflow,Net outflow,0.3954917831175452,0.6045082168824548,Net outflow
+36055,"Monroe County, New York",2023,test,Net outflow,Net outflow,0.3718382103569325,0.6281617896430675,Net outflow
+36059,"Nassau County, New York",2023,test,Net outflow,Net inflow,0.5260587307776615,0.4739412692223384,Net inflow
+36089,"St. Lawrence County, New York",2023,test,Net outflow,Net outflow,0.4916274403182891,0.5083725596817108,Net inflow
+36093,"Schenectady County, New York",2023,test,Net inflow,Net inflow,0.5530646909389649,0.446935309061035,Net inflow
+36097,"Schuyler County, New York",2023,test,Net inflow,Net inflow,0.5458118603084978,0.4541881396915021,Net inflow
+36105,"Sullivan County, New York",2023,test,Net inflow,Net inflow,0.5669553518054166,0.4330446481945834,Net inflow
+36115,"Washington County, New York",2023,test,Net inflow,Net inflow,0.5635174774097849,0.4364825225902151,Net inflow
+36117,"Wayne County, New York",2023,test,Net inflow,Net inflow,0.5379193450161982,0.4620806549838018,Net inflow
+36121,"Wyoming County, New York",2023,test,Net outflow,Net inflow,0.5036328212831024,0.4963671787168975,Net inflow
+37003,"Alexander County, North Carolina",2023,test,Net inflow,Net inflow,0.6238919235806271,0.3761080764193729,Net inflow
+37007,"Anson County, North Carolina",2023,test,Net inflow,Net inflow,0.5153329619898418,0.4846670380101582,Net inflow
+37021,"Buncombe County, North Carolina",2023,test,Net inflow,Net inflow,0.5922971852369835,0.4077028147630165,Net inflow
+37029,"Camden County, North Carolina",2023,test,Net inflow,Net inflow,0.6541016458731641,0.345898354126836,Net inflow
+37037,"Chatham County, North Carolina",2023,test,Net inflow,Net inflow,0.6639845114382148,0.3360154885617852,Net inflow
+37041,"Chowan County, North Carolina",2023,test,Net inflow,Net inflow,0.6317933010474187,0.3682066989525813,Net inflow
+37043,"Clay County, North Carolina",2023,test,Net inflow,Net inflow,0.6748687987420953,0.3251312012579047,Net inflow
+37053,"Currituck County, North Carolina",2023,test,Net inflow,Net inflow,0.6648102091507538,0.335189790849246,Net inflow
+37061,"Duplin County, North Carolina",2023,test,Net inflow,Net inflow,0.574131574699871,0.425868425300129,Net inflow
+37083,"Halifax County, North Carolina",2023,test,Net outflow,Net outflow,0.4259821410227808,0.5740178589772192,Net outflow
+37105,"Lee County, North Carolina",2023,test,Net inflow,Net inflow,0.6110541799239749,0.388945820076025,Net inflow
+37107,"Lenoir County, North Carolina",2023,test,Net inflow,Net outflow,0.442301064509234,0.557698935490766,Net outflow
+37109,"Lincoln County, North Carolina",2023,test,Net inflow,Net inflow,0.6648102091507538,0.335189790849246,Net inflow
+37117,"Martin County, North Carolina",2023,test,Net inflow,Net inflow,0.546240181913672,0.453759818086328,Net inflow
+37119,"Mecklenburg County, North Carolina",2023,test,Net inflow,Net outflow,0.4387104555834926,0.5612895444165072,Net outflow
+37145,"Person County, North Carolina",2023,test,Net inflow,Net inflow,0.6406206601915356,0.3593793398084643,Net inflow
+37155,"Robeson County, North Carolina",2023,test,Net inflow,Net outflow,0.4202169290632016,0.5797830709367984,Net outflow
+37181,"Vance County, North Carolina",2023,test,Net inflow,Net outflow,0.4788453251071795,0.5211546748928205,Net outflow
+37189,"Watauga County, North Carolina",2023,test,Net outflow,Net outflow,0.444177831833992,0.5558221681660079,Net inflow
+37199,"Yancey County, North Carolina",2023,test,Net inflow,Net inflow,0.6115340437180133,0.3884659562819867,Net inflow
+38005,"Benson County, North Dakota",2023,test,Net outflow,Net outflow,0.3459663530522843,0.6540336469477157,Net outflow
+38011,"Bowman County, North Dakota",2023,test,Net inflow,Net inflow,0.5016973491129644,0.4983026508870357,Net inflow
+38021,"Dickey County, North Dakota",2023,test,Net outflow,Net inflow,0.5000786815614437,0.4999213184385563,Net inflow
+38043,"Kidder County, North Dakota",2023,test,Net outflow,Net inflow,0.5004752410944855,0.4995247589055145,Net inflow
+38045,"LaMoure County, North Dakota",2023,test,Net outflow,Net outflow,0.4518907966305933,0.5481092033694067,Net outflow
+38047,"Logan County, North Dakota",2023,test,Net outflow,Net outflow,0.4477997299252253,0.5522002700747747,Net outflow
+38065,"Oliver County, North Dakota",2023,test,Net inflow,Net inflow,0.5402609158668533,0.4597390841331468,Net inflow
+38071,"Ramsey County, North Dakota",2023,test,Net inflow,Net outflow,0.4347955332108158,0.5652044667891841,Net inflow
+38079,"Rolette County, North Dakota",2023,test,Net outflow,Net outflow,0.3305937422566328,0.669406257743367,Net outflow
+38095,"Towner County, North Dakota",2023,test,Net outflow,Net inflow,0.5004752410944855,0.4995247589055145,Net inflow
+38097,"Traill County, North Dakota",2023,test,Net inflow,Net inflow,0.5093122767697538,0.4906877232302462,Net inflow
+39001,"Adams County, Ohio",2023,test,Net inflow,Net inflow,0.5211089955789541,0.4788910044210459,Net inflow
+39011,"Auglaize County, Ohio",2023,test,Net inflow,Net inflow,0.527590640797218,0.472409359202782,Net inflow
+39027,"Clinton County, Ohio",2023,test,Net inflow,Net inflow,0.571662526400955,0.428337473599045,Net inflow
+39073,"Hocking County, Ohio",2023,test,Net outflow,Net inflow,0.5794435126096161,0.4205564873903838,Net inflow
+39083,"Knox County, Ohio",2023,test,Net inflow,Net inflow,0.51802922126839,0.4819707787316099,Net inflow
+39087,"Lawrence County, Ohio",2023,test,Net outflow,Net inflow,0.5456355765134671,0.4543644234865328,Net inflow
+39093,"Lorain County, Ohio",2023,test,Net inflow,Net inflow,0.5453952079361731,0.4546047920638267,Net inflow
+39129,"Pickaway County, Ohio",2023,test,Net inflow,Net inflow,0.5861410629472643,0.4138589370527356,Net inflow
+39149,"Shelby County, Ohio",2023,test,Net inflow,Net inflow,0.5238794629259361,0.4761205370740638,Net inflow
+39159,"Union County, Ohio",2023,test,Net inflow,Net inflow,0.5321255493555824,0.4678744506444176,Net inflow
+40037,"Creek County, Oklahoma",2023,test,Net inflow,Net inflow,0.6005757277364544,0.3994242722635456,Net inflow
+40053,"Grant County, Oklahoma",2023,test,Net outflow,Net outflow,0.4709268791961006,0.5290731208038993,Net outflow
+40061,"Haskell County, Oklahoma",2023,test,Net inflow,Net inflow,0.5808395713322023,0.4191604286677977,Net inflow
+40079,"Le Flore County, Oklahoma",2023,test,Net inflow,Net inflow,0.5895700516066678,0.4104299483933323,Net inflow
+40089,"McCurtain County, Oklahoma",2023,test,Net inflow,Net inflow,0.5895700516066678,0.4104299483933323,Net inflow
+40099,"Murray County, Oklahoma",2023,test,Net inflow,Net inflow,0.5451877745847402,0.4548122254152598,Net inflow
+40103,"Noble County, Oklahoma",2023,test,Net inflow,Net inflow,0.5327883097892497,0.4672116902107502,Net inflow
+40121,"Pittsburg County, Oklahoma",2023,test,Net inflow,Net inflow,0.5924028895042269,0.4075971104957731,Net inflow
+40125,"Pottawatomie County, Oklahoma",2023,test,Net inflow,Net outflow,0.4989110117769231,0.5010889882230769,Net inflow
+40131,"Rogers County, Oklahoma",2023,test,Net inflow,Net inflow,0.5923141915806495,0.4076858084193505,Net inflow
+40143,"Tulsa County, Oklahoma",2023,test,Net outflow,Net outflow,0.4201297878271514,0.5798702121728486,Net inflow
+40149,"Washita County, Oklahoma",2023,test,Net outflow,Net inflow,0.5082617080412676,0.4917382919587325,Net outflow
+40153,"Woodward County, Oklahoma",2023,test,Net outflow,Net inflow,0.5474914854902627,0.4525085145097372,Net inflow
+41001,"Baker County, Oregon",2023,test,Net outflow,Net inflow,0.5908283592839976,0.4091716407160025,Net inflow
+41003,"Benton County, Oregon",2023,test,Net outflow,Net outflow,0.4463027527625215,0.5536972472374785,Net outflow
+41035,"Klamath County, Oregon",2023,test,Net inflow,Net inflow,0.5315679987774099,0.46843200122259,Net inflow
+41043,"Linn County, Oregon",2023,test,Net inflow,Net inflow,0.577938240510114,0.422061759489886,Net inflow
+41059,"Umatilla County, Oregon",2023,test,Net outflow,Net outflow,0.4892023896656693,0.5107976103343307,Net inflow
+42003,"Allegheny County, Pennsylvania",2023,test,Net outflow,Net outflow,0.4832601676326443,0.5167398323673558,Net inflow
+42005,"Armstrong County, Pennsylvania",2023,test,Net inflow,Net inflow,0.53361638915469,0.4663836108453099,Net inflow
+42017,"Bucks County, Pennsylvania",2023,test,Net inflow,Net inflow,0.5736219266558714,0.4263780733441286,Net inflow
+42021,"Cambria County, Pennsylvania",2023,test,Net outflow,Net inflow,0.5477748174696487,0.4522251825303512,Net inflow
+42041,"Cumberland County, Pennsylvania",2023,test,Net inflow,Net inflow,0.5745141691595245,0.4254858308404754,Net inflow
+42045,"Delaware County, Pennsylvania",2023,test,Net outflow,Net inflow,0.5428015485269031,0.4571984514730969,Net inflow
+42049,"Erie County, Pennsylvania",2023,test,Net outflow,Net inflow,0.5322393570996408,0.4677606429003592,Net inflow
+42073,"Lawrence County, Pennsylvania",2023,test,Net inflow,Net inflow,0.5049439168718814,0.4950560831281185,Net inflow
+42077,"Lehigh County, Pennsylvania",2023,test,Net outflow,Net inflow,0.5829043927954944,0.4170956072045055,Net inflow
+42101,"Philadelphia County, Pennsylvania",2023,test,Net outflow,Net outflow,0.4309970567926409,0.5690029432073591,Net outflow
+42115,"Susquehanna County, Pennsylvania",2023,test,Net inflow,Net inflow,0.6110072372802351,0.3889927627197649,Net inflow
+42119,"Union County, Pennsylvania",2023,test,Net outflow,Net inflow,0.5818988250758518,0.4181011749241481,Net inflow
+42121,"Venango County, Pennsylvania",2023,test,Net inflow,Net outflow,0.4997212320260965,0.5002787679739035,Net inflow
+42125,"Washington County, Pennsylvania",2023,test,Net inflow,Net inflow,0.5557491306811937,0.4442508693188063,Net inflow
+45033,"Dillon County, South Carolina",2023,test,Net inflow,Net outflow,0.3791952668785486,0.6208047331214513,Net outflow
+45049,"Hampton County, South Carolina",2023,test,Net outflow,Net inflow,0.5286573608806949,0.4713426391193051,Net inflow
+45051,"Horry County, South Carolina",2023,test,Net inflow,Net inflow,0.673096432654386,0.3269035673456139,Net inflow
+45061,"Lee County, South Carolina",2023,test,Net outflow,Net inflow,0.5140583977591878,0.4859416022408122,Net inflow
+45063,"Lexington County, South Carolina",2023,test,Net inflow,Net inflow,0.617708926361669,0.382291073638331,Net inflow
+45065,"McCormick County, South Carolina",2023,test,Net inflow,Net inflow,0.6228680249495498,0.3771319750504501,Net inflow
+45067,"Marion County, South Carolina",2023,test,Net outflow,Net outflow,0.3811879158959843,0.6188120841040157,Net outflow
+45083,"Spartanburg County, South Carolina",2023,test,Net inflow,Net inflow,0.6294222290077848,0.3705777709922153,Net inflow
+46005,"Beadle County, South Dakota",2023,test,Net outflow,Net outflow,0.487051621849762,0.512948378150238,Net inflow
+46007,"Bennett County, South Dakota",2023,test,Net outflow,Net outflow,0.3404973665839987,0.6595026334160011,Net outflow
+46023,"Charles Mix County, South Dakota",2023,test,Net inflow,Net outflow,0.4703804549865562,0.5296195450134438,Net inflow
+46031,"Corson County, South Dakota",2023,test,Net outflow,Net outflow,0.246836023435304,0.7531639765646959,Net outflow
+46035,"Davison County, South Dakota",2023,test,Net outflow,Net outflow,0.4143806074825356,0.5856193925174643,Net inflow
+46051,"Grant County, South Dakota",2023,test,Net outflow,Net inflow,0.5016973491129644,0.4983026508870357,Net inflow
+46061,"Hanson County, South Dakota",2023,test,Net outflow,Net outflow,0.495218848228849,0.5047811517711511,Net inflow
+46067,"Hutchinson County, South Dakota",2023,test,Net outflow,Net inflow,0.5025146055773719,0.4974853944226281,Net inflow
+46083,"Lincoln County, South Dakota",2023,test,Net inflow,Net inflow,0.5051401102241382,0.4948598897758617,Net inflow
+46085,"Lyman County, South Dakota",2023,test,Net outflow,Net outflow,0.4356133505353807,0.5643866494646192,Net inflow
+46097,"Miner County, South Dakota",2023,test,Net outflow,Net outflow,0.4518907966305933,0.5481092033694067,Net outflow
+46125,"Turner County, South Dakota",2023,test,Net inflow,Net inflow,0.5224805354107177,0.4775194645892823,Net inflow
+46129,"Walworth County, South Dakota",2023,test,Net outflow,Net outflow,0.4798248833062452,0.5201751166937547,Net inflow
+46135,"Yankton County, South Dakota",2023,test,Net outflow,Net inflow,0.5336356944723115,0.4663643055276886,Net inflow
+47003,"Bedford County, Tennessee",2023,test,Net inflow,Net inflow,0.6107012403434791,0.3892987596565209,Net inflow
+47005,"Benton County, Tennessee",2023,test,Net inflow,Net inflow,0.6107249492230227,0.3892750507769774,Net inflow
+47021,"Cheatham County, Tennessee",2023,test,Net inflow,Net inflow,0.6183989987973224,0.3816010012026777,Net inflow
+47047,"Fayette County, Tennessee",2023,test,Net inflow,Net inflow,0.6918845069829775,0.3081154930170225,Net inflow
+47059,"Greene County, Tennessee",2023,test,Net inflow,Net inflow,0.6251218113038324,0.3748781886961677,Net inflow
+47083,"Houston County, Tennessee",2023,test,Net inflow,Net inflow,0.5679498540329928,0.4320501459670071,Net inflow
+47101,"Lewis County, Tennessee",2023,test,Net inflow,Net inflow,0.5916716002869475,0.4083283997130525,Net inflow
+47115,"Marion County, Tennessee",2023,test,Net inflow,Net inflow,0.6251218113038324,0.3748781886961677,Net inflow
+47117,"Marshall County, Tennessee",2023,test,Net inflow,Net inflow,0.6418839536021484,0.3581160463978515,Net inflow
+47129,"Morgan County, Tennessee",2023,test,Net inflow,Net inflow,0.5594291680441985,0.4405708319558015,Net inflow
+47135,"Perry County, Tennessee",2023,test,Net inflow,Net inflow,0.5320710139638897,0.4679289860361103,Net inflow
+47137,"Pickett County, Tennessee",2023,test,Net inflow,Net inflow,0.6393629075935604,0.3606370924064396,Net inflow
+47167,"Tipton County, Tennessee",2023,test,Net inflow,Net inflow,0.617044241981453,0.382955758018547,Net inflow
+47171,"Unicoi County, Tennessee",2023,test,Net inflow,Net inflow,0.632993856832606,0.367006143167394,Net inflow
+48001,"Anderson County, Texas",2023,test,Net inflow,Net inflow,0.5466112870565499,0.45338871294345,Net inflow
+48005,"Angelina County, Texas",2023,test,Net inflow,Net outflow,0.4965489598589409,0.5034510401410591,Net inflow
+48011,"Armstrong County, Texas",2023,test,Net outflow,Net inflow,0.5427172337168965,0.4572827662831035,Net inflow
+48013,"Atascosa County, Texas",2023,test,Net inflow,Net inflow,0.5140028622759483,0.4859971377240517,Net inflow
+48015,"Austin County, Texas",2023,test,Net inflow,Net inflow,0.6205278022721303,0.3794721977278696,Net inflow
+48035,"Bosque County, Texas",2023,test,Net inflow,Net inflow,0.6069270588726312,0.3930729411273688,Net inflow
+48047,"Brooks County, Texas",2023,test,Net outflow,Net outflow,0.297522387678056,0.7024776123219441,Net outflow
+48055,"Caldwell County, Texas",2023,test,Net inflow,Net inflow,0.5923141915806495,0.4076858084193505,Net inflow
+48065,"Carson County, Texas",2023,test,Net inflow,Net inflow,0.5084614056064144,0.4915385943935855,Net inflow
+48073,"Cherokee County, Texas",2023,test,Net inflow,Net inflow,0.5761105326107226,0.4238894673892773,Net inflow
+48089,"Colorado County, Texas",2023,test,Net inflow,Net inflow,0.5944113555073304,0.4055886444926695,Net inflow
+48107,"Crosby County, Texas",2023,test,Net outflow,Net outflow,0.4204974069696215,0.5795025930303785,Net outflow
+48109,"Culberson County, Texas",2023,test,Net inflow,Net outflow,0.4803745835409367,0.5196254164590632,Net outflow
+48131,"Duval County, Texas",2023,test,Net outflow,Net outflow,0.4353290099723635,0.5646709900276364,Net outflow
+48139,"Ellis County, Texas",2023,test,Net inflow,Net inflow,0.6027487018461539,0.3972512981538461,Net inflow
+48145,"Falls County, Texas",2023,test,Net inflow,Net outflow,0.4916545843614733,0.5083454156385266,Net outflow
+48147,"Fannin County, Texas",2023,test,Net inflow,Net inflow,0.6406206601915356,0.3593793398084643,Net inflow
+48157,"Fort Bend County, Texas",2023,test,Net inflow,Net inflow,0.5019152811336357,0.4980847188663643,Net inflow
+48167,"Galveston County, Texas",2023,test,Net inflow,Net inflow,0.5680606267731276,0.4319393732268723,Net inflow
+48169,"Garza County, Texas",2023,test,Net outflow,Net outflow,0.4056292398406282,0.5943707601593717,Net outflow
+48173,"Glasscock County, Texas",2023,test,Net outflow,Net inflow,0.5202777235851428,0.4797222764148571,Net inflow
+48181,"Grayson County, Texas",2023,test,Net inflow,Net inflow,0.5782446743763829,0.421755325623617,Net inflow
+48185,"Grimes County, Texas",2023,test,Net inflow,Net inflow,0.6205278022721303,0.3794721977278696,Net inflow
+48201,"Harris County, Texas",2023,test,Net outflow,Net outflow,0.4182536987704978,0.5817463012295022,Net outflow
+48207,"Haskell County, Texas",2023,test,Net inflow,Net outflow,0.4673272157760795,0.5326727842239205,Net outflow
+48231,"Hunt County, Texas",2023,test,Net inflow,Net inflow,0.6019666949673265,0.3980333050326735,Net inflow
+48257,"Kaufman County, Texas",2023,test,Net inflow,Net inflow,0.6027487018461539,0.3972512981538461,Net inflow
+48267,"Kimble County, Texas",2023,test,Net inflow,Net inflow,0.5733240240579938,0.4266759759420063,Net inflow
+48275,"Knox County, Texas",2023,test,Net outflow,Net outflow,0.4606022904371968,0.5393977095628032,Net outflow
+48277,"Lamar County, Texas",2023,test,Net inflow,Net inflow,0.5938217746321214,0.4061782253678787,Net inflow
+48289,"Leon County, Texas",2023,test,Net inflow,Net inflow,0.5890834410722351,0.4109165589277649,Net inflow
+48293,"Limestone County, Texas",2023,test,Net inflow,Net inflow,0.5554559176917786,0.4445440823082213,Net inflow
+48299,"Llano County, Texas",2023,test,Net inflow,Net inflow,0.6501815433276044,0.3498184566723956,Net inflow
+48309,"McLennan County, Texas",2023,test,Net inflow,Net outflow,0.4894743357974678,0.5105256642025322,Net inflow
+48315,"Marion County, Texas",2023,test,Net inflow,Net inflow,0.5757448323257037,0.4242551676742963,Net inflow
+48321,"Matagorda County, Texas",2023,test,Net outflow,Net inflow,0.5308690047112312,0.4691309952887688,Net inflow
+48337,"Montague County, Texas",2023,test,Net inflow,Net inflow,0.5782316964131661,0.4217683035868339,Net inflow
+48343,"Morris County, Texas",2023,test,Net inflow,Net inflow,0.5451739334108108,0.4548260665891893,Net inflow
+48351,"Newton County, Texas",2023,test,Net inflow,Net inflow,0.5071233721107978,0.4928766278892022,Net outflow
+48353,"Nolan County, Texas",2023,test,Net outflow,Net outflow,0.4212314051088316,0.5787685948911685,Net outflow
+48371,"Pecos County, Texas",2023,test,Net outflow,Net outflow,0.4771005379068746,0.5228994620931254,Net inflow
+48377,"Presidio County, Texas",2023,test,Net outflow,Net outflow,0.4470793760834439,0.552920623916556,Net inflow
+48405,"San Augustine County, Texas",2023,test,Net inflow,Net outflow,0.4761555815304006,0.5238444184695993,Net outflow
+48407,"San Jacinto County, Texas",2023,test,Net inflow,Net inflow,0.6251218113038324,0.3748781886961677,Net inflow
+48409,"San Patricio County, Texas",2023,test,Net outflow,Net inflow,0.5183979422699276,0.4816020577300724,Net inflow
+48413,"Schleicher County, Texas",2023,test,Net inflow,Net outflow,0.4685250724851532,0.5314749275148468,Net outflow
+48423,"Smith County, Texas",2023,test,Net inflow,Net inflow,0.5474435570273073,0.4525564429726927,Net inflow
+48429,"Stephens County, Texas",2023,test,Net inflow,Net outflow,0.4804728766437233,0.5195271233562767,Net outflow
+48439,"Tarrant County, Texas",2023,test,Net inflow,Net outflow,0.4573946194194087,0.5426053805805913,Net outflow
+48449,"Titus County, Texas",2023,test,Net outflow,Net inflow,0.5446295884989797,0.4553704115010203,Net inflow
+48461,"Upton County, Texas",2023,test,Net outflow,Net outflow,0.4950541879889312,0.5049458120110688,Net outflow
+48463,"Uvalde County, Texas",2023,test,Net outflow,Net outflow,0.4965228759460334,0.5034771240539666,Net inflow
+48475,"Ward County, Texas",2023,test,Net inflow,Net inflow,0.5020847914814041,0.4979152085185958,Net inflow
+48479,"Webb County, Texas",2023,test,Net outflow,Net inflow,0.5197072304511293,0.4802927695488706,Net inflow
+48489,"Willacy County, Texas",2023,test,Net outflow,Net outflow,0.4179104193394091,0.5820895806605909,Net outflow
+48505,"Zapata County, Texas",2023,test,Net outflow,Net outflow,0.3911133881175239,0.6088866118824761,Net outflow
+49007,"Carbon County, Utah",2023,test,Net inflow,Net outflow,0.4901274430045284,0.5098725569954716,Net inflow
+49043,"Summit County, Utah",2023,test,Net outflow,Net outflow,0.4807260290025196,0.5192739709974804,Net inflow
+49049,"Utah County, Utah",2023,test,Net inflow,Net outflow,0.4394605010809048,0.5605394989190952,Net inflow
+49051,"Wasatch County, Utah",2023,test,Net inflow,Net outflow,0.4655332670173188,0.5344667329826811,Net inflow
+50013,"Grand Isle County, Vermont",2023,test,Net outflow,Net inflow,0.5983069850946454,0.4016930149053546,Net inflow
+50015,"Lamoille County, Vermont",2023,test,Net outflow,Net inflow,0.5925923478516147,0.4074076521483851,Net inflow
+50021,"Rutland County, Vermont",2023,test,Net inflow,Net inflow,0.6215675967001729,0.3784324032998269,Net inflow
+51045,"Craig County, Virginia",2023,test,Net outflow,Net inflow,0.5804869894942525,0.4195130105057474,Net inflow
+51059,"Fairfax County, Virginia",2023,test,Net outflow,Net outflow,0.4522870522276994,0.5477129477723005,Net inflow
+51081,"Greensville County, Virginia",2023,test,Net inflow,Net inflow,0.5713695731033172,0.4286304268966828,Net inflow
+51083,"Halifax County, Virginia",2023,test,Net inflow,Net inflow,0.6324418054543793,0.3675581945456207,Net inflow
+51089,"Henry County, Virginia",2023,test,Net inflow,Net inflow,0.6324418054543793,0.3675581945456207,Net inflow
+51095,"James City County, Virginia",2023,test,Net inflow,Net inflow,0.6639845114382148,0.3360154885617852,Net inflow
+51111,"Lunenburg County, Virginia",2023,test,Net outflow,Net inflow,0.5916716002869475,0.4083283997130525,Net inflow
+51121,"Montgomery County, Virginia",2023,test,Net outflow,Net outflow,0.4185892044721811,0.5814107955278188,Net outflow
+51135,"Nottoway County, Virginia",2023,test,Net inflow,Net inflow,0.5959164740732805,0.4040835259267194,Net inflow
+51143,"Pittsylvania County, Virginia",2023,test,Net inflow,Net inflow,0.6324418054543793,0.3675581945456207,Net inflow
+51159,"Richmond County, Virginia",2023,test,Net inflow,Net inflow,0.6691660591548048,0.3308339408451952,Net inflow
+51165,"Rockingham County, Virginia",2023,test,Net inflow,Net inflow,0.6005590794894422,0.3994409205105577,Net inflow
+51177,"Spotsylvania County, Virginia",2023,test,Net inflow,Net inflow,0.5949405095755057,0.4050594904244944,Net inflow
+51191,"Washington County, Virginia",2023,test,Net inflow,Net inflow,0.6136499974321756,0.3863500025678243,Net inflow
+51199,"York County, Virginia",2023,test,Net inflow,Net inflow,0.5998222783884718,0.4001777216115282,Net inflow
+51530,"Buena Vista city, Virginia",2023,test,Net outflow,Net outflow,0.3683510076075094,0.6316489923924905,Net outflow
+51640,"Galax city, Virginia",2023,test,Net outflow,Net outflow,0.4317808792753976,0.5682191207246023,Net outflow
+51800,"Suffolk city, Virginia",2023,test,Net inflow,Net inflow,0.6521324959151316,0.3478675040848684,Net inflow
+53001,"Adams County, Washington",2023,test,Net outflow,Net outflow,0.4884458309944527,0.5115541690055472,Net inflow
+53003,"Asotin County, Washington",2023,test,Net inflow,Net inflow,0.5482404136824625,0.4517595863175376,Net inflow
+53005,"Benton County, Washington",2023,test,Net inflow,Net inflow,0.5411452238287527,0.4588547761712472,Net inflow
+53015,"Cowlitz County, Washington",2023,test,Net inflow,Net inflow,0.5887921661161538,0.4112078338838462,Net inflow
+53017,"Douglas County, Washington",2023,test,Net inflow,Net inflow,0.5273956461763009,0.4726043538236991,Net inflow
+53019,"Ferry County, Washington",2023,test,Net inflow,Net inflow,0.5905541979052318,0.4094458020947681,Net inflow
+53035,"Kitsap County, Washington",2023,test,Net inflow,Net outflow,0.4911365782419307,0.5088634217580693,Net inflow
+53039,"Klickitat County, Washington",2023,test,Net inflow,Net inflow,0.5896122214540928,0.4103877785459072,Net inflow
+53041,"Lewis County, Washington",2023,test,Net inflow,Net inflow,0.6068651889053496,0.3931348110946503,Net inflow
+53043,"Lincoln County, Washington",2023,test,Net inflow,Net inflow,0.5677869880612036,0.4322130119387963,Net inflow
+53049,"Pacific County, Washington",2023,test,Net inflow,Net inflow,0.6691262198544117,0.3308737801455884,Net inflow
+53067,"Thurston County, Washington",2023,test,Net inflow,Net inflow,0.5281408729148341,0.4718591270851659,Net inflow
+54011,"Cabell County, West Virginia",2023,test,Net outflow,Net outflow,0.4206308110433981,0.5793691889566017,Net outflow
+54019,"Fayette County, West Virginia",2023,test,Net inflow,Net inflow,0.5187579229851982,0.4812420770148017,Net inflow
+54029,"Hancock County, West Virginia",2023,test,Net inflow,Net outflow,0.4997212320260965,0.5002787679739035,Net outflow
+54035,"Jackson County, West Virginia",2023,test,Net inflow,Net inflow,0.5456355765134671,0.4543644234865328,Net inflow
+54045,"Logan County, West Virginia",2023,test,Net inflow,Net outflow,0.4817398619676777,0.5182601380323223,Net outflow
+54061,"Monongalia County, West Virginia",2023,test,Net outflow,Net outflow,0.4221208589882996,0.5778791410117003,Net inflow
+54067,"Nicholas County, West Virginia",2023,test,Net outflow,Net inflow,0.5366901568134506,0.4633098431865494,Net inflow
+54069,"Ohio County, West Virginia",2023,test,Net outflow,Net inflow,0.5093427177816945,0.4906572822183055,Net inflow
+54075,"Pocahontas County, West Virginia",2023,test,Net inflow,Net inflow,0.5108732102952722,0.4891267897047278,Net inflow
+54081,"Raleigh County, West Virginia",2023,test,Net outflow,Net outflow,0.4914683058981856,0.5085316941018145,Net inflow
+54093,"Tucker County, West Virginia",2023,test,Net inflow,Net inflow,0.5604574036199734,0.4395425963800265,Net inflow
+54095,"Tyler County, West Virginia",2023,test,Net outflow,Net inflow,0.5412125148553278,0.4587874851446722,Net inflow
+54097,"Upshur County, West Virginia",2023,test,Net outflow,Net inflow,0.5757508031959798,0.4242491968040202,Net inflow
+54107,"Wood County, West Virginia",2023,test,Net inflow,Net inflow,0.5211089955789541,0.4788910044210459,Net inflow
+55023,"Crawford County, Wisconsin",2023,test,Net outflow,Net inflow,0.5691357403447597,0.4308642596552404,Net inflow
+55053,"Jackson County, Wisconsin",2023,test,Net inflow,Net inflow,0.5149013748316662,0.4850986251683337,Net inflow
+55055,"Jefferson County, Wisconsin",2023,test,Net inflow,Net inflow,0.5709670091797153,0.4290329908202847,Net inflow
+55071,"Manitowoc County, Wisconsin",2023,test,Net inflow,Net inflow,0.527590640797218,0.472409359202782,Net inflow
+55095,"Polk County, Wisconsin",2023,test,Net inflow,Net inflow,0.6010728392948624,0.3989271607051375,Net inflow
+55101,"Racine County, Wisconsin",2023,test,Net inflow,Net inflow,0.5709670091797153,0.4290329908202847,Net inflow
+55107,"Rusk County, Wisconsin",2023,test,Net outflow,Net inflow,0.5351639111062473,0.4648360888937526,Net inflow
+55111,"Sauk County, Wisconsin",2023,test,Net inflow,Net inflow,0.5607738360118304,0.4392261639881696,Net inflow
+55119,"Taylor County, Wisconsin",2023,test,Net outflow,Net inflow,0.5384703664701094,0.4615296335298906,Net inflow
+55123,"Vernon County, Wisconsin",2023,test,Net inflow,Net inflow,0.5557491306811937,0.4442508693188063,Net inflow
+55125,"Vilas County, Wisconsin",2023,test,Net inflow,Net inflow,0.6019578042402787,0.3980421957597214,Net inflow
+56019,"Johnson County, Wyoming",2023,test,Net outflow,Net inflow,0.578847163677741,0.4211528363222589,Net inflow
+56023,"Lincoln County, Wyoming",2023,test,Net inflow,Net inflow,0.5490241145678189,0.4509758854321811,Net inflow
+56029,"Park County, Wyoming",2023,test,Net inflow,Net inflow,0.5717950922970128,0.4282049077029872,Net inflow
+56039,"Teton County, Wyoming",2023,test,Net outflow,Net outflow,0.3776421845593702,0.6223578154406297,Net inflow

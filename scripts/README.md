@@ -12,6 +12,6 @@ Run scripts from the repository root with the project Python environment.
 | `export_website_data.py` | Package all available completed result bundles |
 | `export_website_data.py --topics pca` | Refresh one topic and dependent findings |
 
-Supported topics are `cleaning`, `exploration`, `clustering`, `pca`, and `classification`. Classification packages the independently executed Naive Bayes and tree analyses after checking provenance. These commands package results; notebook execution remains in Jupyter.
+Supported topics are `cleaning`, `exploration`, `clustering`, `pca`, `classification`, `regression`, and `adaboost`. Classification packages the independently executed Naive Bayes and tree analyses after checking provenance. Regression and AdaBoost package their own results, including held-out comparisons. Run the notebooks in Jupyter before packaging.
 
 See the [workflow](../docs/workflow.md) for prerequisites and the [extension guide](../docs/adding-an-analysis.md) for adding a topic.

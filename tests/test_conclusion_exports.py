@@ -17,7 +17,8 @@ def test_published_conclusions_match_authored_markdown(name, topic):
     sections = notebook_conclusions(ROOT, name)
     bundle = json.loads((ROOT/'website/data'/topic/(name.replace('_', '-')+'.json')).read_text(encoding='utf-8'))
     if 'tasks' in bundle:
-        for outcome, section in zip(['inflow'] if name == 'naive_bayes' else ['outflow', 'net'], sections):
+        assert len(sections) == 3
+        for outcome, section in zip(['inflow', 'outflow', 'net'], sections, strict=True):
             assert bundle['tasks'][outcome]['conclusions'] == section['paragraphs']
     else:
         assert bundle['conclusion_sections'] == sections

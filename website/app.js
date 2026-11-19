@@ -1,5 +1,5 @@
 import {Plotly} from './vendor.js';
-import {chapters,datasets} from './chapters/index.js';
+import {chapters,datasets} from './chapters/index.js?v=county-models-3';
 import {esc} from './shared.js';
 
 const main=document.getElementById('main');
@@ -18,17 +18,70 @@ let restoring=false;
 function savePosition(){if(!restoring)history.replaceState({...history.state,scrollY:window.scrollY},'');}
 let sectionFrame;
 window.addEventListener('scroll',()=>{savePosition();if(!sectionFrame)sectionFrame=requestAnimationFrame(()=>{sectionFrame=null;highlightSection();});},{passive:true});
-function highlightSection(){
-  const headings=[...main.querySelectorAll('.section-title')];
-  if(!headings.length)return;
-  const threshold=document.querySelector('.chapter-title').getBoundingClientRect().bottom+24;
-  let current=headings[0];
-  for(const heading of headings)if(heading.getBoundingClientRect().top<=threshold)current=heading;
-  if(window.scrollY>0&&window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-2)current=headings.at(-1);
-  main.querySelectorAll('.section-nav a').forEach(link=>{
-    if(link.hash.split('/')[1]===current.id)link.setAttribute('aria-current','location');
-    else link.removeAttribute('aria-current');
+const outlines = new WeakMap();
+let anchorPosition;
+function buildSectionNav(chapter, headings) {
+  const sidebar = main.querySelector('.section-nav');
+  const makeLink = heading => {
+    const link = document.createElement('a');
+    link.href = '#' + chapter.slug + '/' + heading.id;
+    link.textContent = heading.textContent.trim();
+    return link;
+  };
+  sidebar.innerHTML = '<span>On this page</span>';
+  const outline = headings.map(heading => {
+    const link = makeLink(heading);
+    sidebar.append(link);
+    const group = document.createElement('div');
+    group.className = 'subsection-links';
+    group.setAttribute('role', 'group');
+    group.setAttribute('aria-labelledby', heading.id);
+    group.hidden = true;
+    const children = [];
+    for (const sub of heading.parentElement.querySelectorAll('h3, h4')) {
+      if (sub.closest('figure, .chart-card, .map-card, button, [aria-live]')) continue;
+      if (!sub.id) {
+        const slug = sub.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+        const base = heading.id + '-' + slug;
+        let id = base;
+        for (let n = 2; document.getElementById(id); n++) id = base + '-' + n;
+        sub.id = id;
+      }
+      const subLink = makeLink(sub);
+      group.append(subLink);
+      children.push({heading: sub, link: subLink});
+    }
+    if (children.length) sidebar.append(group);
+    return {heading, link, group, children};
   });
+  outlines.set(sidebar, outline);
+}
+function highlightSection(){
+  const sidebar = main.querySelector('.section-nav');
+  const outline = outlines.get(sidebar);
+  if (!outline?.length) return;
+  const threshold = main.querySelector('.chapter-title').getBoundingClientRect().bottom + 24;
+  const reached = item => item.heading.getClientRects().length && item.heading.getBoundingClientRect().top <= threshold;
+  const atEnd = window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+  if (anchorPosition && window.scrollY !== anchorPosition.y) anchorPosition = null;
+  const anchor = anchorPosition?.target;
+  const anchoredSection = anchor && outline.find(item => item.heading.parentElement.contains(anchor));
+  const section = anchoredSection || (atEnd ? outline.at(-1) : outline.findLast(reached) || outline[0]);
+  const child = section.heading === anchor ? null
+    : section.children.find(item => item.heading === anchor) || section.children.findLast(reached);
+  const current = child?.link || section.link;
+  for (const item of outline) {
+    item.group.hidden = item !== section;
+    item.link.classList.toggle('active-section', item === section);
+  }
+  const previous = sidebar.querySelector('[aria-current]');
+  if (previous !== current) {
+    previous?.removeAttribute('aria-current');
+    current.setAttribute('aria-current', 'location');
+    const box = sidebar.getBoundingClientRect(), target = current.getBoundingClientRect();
+    if (target.top < box.top) sidebar.scrollTop += target.top - box.top;
+    else if (target.bottom > box.bottom) sidebar.scrollTop += target.bottom - box.bottom;
+  }
 }
 document.addEventListener('click',event=>{
   const link=event.target.closest('a[href^="#"]');
@@ -64,7 +117,7 @@ async function render(chapter) {
     if(!heading.id)throw Error('Chapter section needs an explicit stable ID');
     heading.classList.add('section-title');
   });
-  main.querySelector('.section-nav').innerHTML='<span>On this page</span>'+headings.map(h=>`<a href="#${chapter.slug}/${h.id}">${esc(h.textContent)}</a>`).join('');
+  buildSectionNav(chapter, headings);
   linkResearchQuestions();
   main.querySelectorAll('a[href]').forEach(link=>{
     if(!link.getAttribute('href').startsWith('#')){link.target='_blank';link.rel='noopener noreferrer';}
@@ -92,26 +145,25 @@ function linkResearchQuestions(){
   }
 }
 function scrollToSection(){
-  const links=[...main.querySelectorAll('.section-nav a')];
-  const id=location.hash.slice(1).split('/')[1]||links[0]?.hash.split('/')[1];
-  links.forEach((a,i)=>{
-    if(a.hash.split('/')[1]===id)a.setAttribute('aria-current','location');
-    else a.removeAttribute('aria-current');
-  });
+  const id=location.hash.slice(1).split('/')[1]||main.querySelector('.section-title')?.id;
   requestAnimationFrame(()=>{
     updateStickyOffsets();
     const target=document.getElementById(id);
     if(target){const detail=target.parentElement.querySelector(':scope > details.supporting-detail');if(detail)detail.open=true;for(let node=target.parentElement;node&&node!==main;node=node.parentElement)if(node.tagName==='DETAILS')node.open=true;target.scrollIntoView({block:'start'});if(location.hash.includes('/')){target.setAttribute('tabindex','-1');target.focus({preventScroll:true});}}
+    anchorPosition = target && {target, y: window.scrollY};
+    highlightSection();
   });
 }
-const aliases={conclusion:{'section-overview':'section-findings','section-data':'section-limitations','section-code':'section-limitations','section-results':'section-findings'},regression:{'section-data':'section-overview','section-code':'section-overview','section-results':'section-overview'}};
+const plannedAliases={'section-data':'section-overview','section-code':'section-overview','section-results':'section-overview'};
+const aliases={conclusion:{'section-overview':'section-findings','section-data':'section-limitations','section-code':'section-limitations','section-results':'section-findings'},regression:{'section-data':'section-data-prep'},adaboost:{'section-data':'section-data-prep'}};
 async function route(position){
   const version=++routeVersion;
+  anchorPosition = null;
   if(location.hash==='#main')return;
   const slug=location.hash.slice(1).split('/')[0];
   const chapter=chapters.find(c=>c.slug===slug)||chapters[0];
   const requested=location.hash.split('/')[1];
-  const alias=(aliases[chapter.slug]||(chapter.status==='planned'?aliases.regression:{}))[requested];
+  const alias=(aliases[chapter.slug]||(chapter.status==='planned'?plannedAliases:{}))[requested];
   if(alias)history.replaceState(history.state,'','#'+chapter.slug+'/'+alias);
   main.setAttribute('aria-busy','true');
   try{
@@ -120,7 +172,7 @@ async function route(position){
     if(chapter.status==='planned')nav.querySelector('.future-nav').open=true;
     if(chapter!==activeChapter)await render(chapter);
     if(version!==routeVersion)return;
-    if(typeof position==='number')requestAnimationFrame(()=>{updateStickyOffsets();window.scrollTo(0,position);});
+    if(typeof position==='number')requestAnimationFrame(()=>{updateStickyOffsets();window.scrollTo(0,position);highlightSection();});
     else scrollToSection();
   }catch(error){
     if(version!==routeVersion)return;
@@ -132,17 +184,37 @@ async function route(position){
   }finally{if(version===routeVersion)main.removeAttribute('aria-busy');}
 }
 
+function overviewAnswers(slug, bundle){
+  const percent = value => (100 * value).toFixed(1) + '%';
+  const outcomes = ['inflow', 'outflow', 'net'];
+  if(slug === 'naivebayes' || slug === 'dectrees'){
+    const accuracies = outcomes.map(outcome => percent(bundle.tasks[outcome].model.accuracy));
+    const recalls = ['inflow', 'outflow'].map(outcome =>
+      percent(bundle.tasks[outcome].model.classification_report.Medium.recall));
+    return [`On the same ${bundle.tasks.net.test_count} held-out counties, accuracy was ${accuracies[0]} for inflow intensity, ${accuracies[1]} for outflow intensity and ${accuracies[2]} for net direction. The middle intensity class was hardest to identify. The model recognized ${recalls[0]} of medium-inflow counties and ${recalls[1]} of medium-outflow counties.`];
+  }
+  if(slug === 'regression'){
+    const changes = outcomes.map(outcome => Math.abs(bundle.tasks[outcome].cv_gain));
+    return [`Adding median age and bachelor’s attainment to the other predictors changed validation macro-F1 across the three outcomes. The largest absolute change was ${Math.max(...changes).toFixed(3)}. In the affordability model, higher rent relative to income was associated with lower fitted net migration in metro counties and higher fitted net migration in nonmetro counties, holding home value relative to income fixed. The model explained ${percent(bundle.linear.net.r2)} of the variation in held-out net rates.`];
+  }
+  if(slug === 'adaboost'){
+    const gains = outcomes.map(outcome => bundle.tasks[outcome].cv_gain.toFixed(3));
+    return [`Adding FEMA incident counts, annual precipitation and temperature together improved validation macro-F1 by ${gains[0]} for inflow intensity, ${gains[1]} for outflow intensity and ${gains[2]} for net direction. These gains measure the three predictors’ combined contribution to classification in 2023.`];
+  }
+  return bundle.conclusions.slice(0, slug === 'clustering' ? 2 : 1);
+}
+
 function arrangeSections(chapter){
   const content=main.querySelector('.chapter-content');
   const sections=[...content.children];
   const byId=id=>sections.find(s=>s.querySelector(':scope > h2')?.id===id);
   if(chapter.group==='Analyses'){
     const overview=byId('section-overview');
-    const bundle=chapter.slug==='clustering'?data.clusteringResults:chapter.slug==='pca'?data.pcaResults:chapter.slug==='naivebayes'?data.naiveBayesResults:data.decisionTreeResults;
-    const sentences=bundle.conclusions||Object.values(bundle.tasks).map(t=>t.conclusions[0]);
-    const question={clustering:'Can county profiles reveal different migration patterns?',pca:'Which dimensions summarize county characteristics?',naivebayes:'How accurately do characteristics classify inflow intensity?',dectrees:'How accurately do characteristics classify outflow intensity and net direction?'}[chapter.slug];
+    const bundle=data[chapter.datasets[0]];
+    const sentences=overviewAnswers(chapter.slug,bundle);
+    const question={clustering:'Can county profiles reveal different migration patterns?',pca:'Which dimensions summarize county characteristics?',naivebayes:'How accurately does Naive Bayes classify inflow, outflow, and net direction?',dectrees:'How accurately do decision trees classify inflow, outflow, and net direction?',regression:'How do demographics and housing affordability relate to migration?',adaboost:'What do environmental measures add to migration classification?'}[chapter.slug];
     overview.querySelector('.analysis-prose')?.insertAdjacentHTML('beforebegin','<h3>How the method works</h3>');
-    overview.querySelector('h2').insertAdjacentHTML('afterend',`<div class="prose chapter-answer"><p class="study-question">${question}</p>${sentences.slice(0,chapter.slug==='clustering'?2:1).map(t=>`<p>${esc(t)}</p>`).join('')}</div>`);
+    overview.querySelector('h2').insertAdjacentHTML('afterend',`<div class="prose chapter-answer"><p class="study-question">${question}</p>${sentences.map(t=>`<p>${esc(t)}</p>`).join('')}</div>`);
     for(const id of ['section-overview','section-data-prep','section-code','section-results','section-conclusions']){
       const section=byId(id);if(section)content.append(section);
     }

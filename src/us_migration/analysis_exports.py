@@ -123,25 +123,21 @@ def _pca(namespace):
     finish_analysis(ROOT, 'pca', BUNDLE)
 
 
+def _classification(namespace, name, **extra):
+    root, bundle, tasks, context = _inputs(namespace, ['ROOT', 'BUNDLE', 'tasks', 'context'])
+    sections = {s['title']: s['paragraphs'] for s in notebook_conclusions(root, name)}
+    for outcome, title in [('inflow', 'Inflow intensity'), ('outflow', 'Outflow intensity'),
+                           ('net', 'Net migration direction')]:
+        tasks[outcome]['conclusions'] = sections[title]
+    topic = name.replace('_', '-')
+    write_json(Path(bundle)/'data'/f'{topic}.json', dict(context=context, tasks=tasks, **extra))
+    finish_analysis(root, 'classification/'+topic, bundle)
+
+
 def _naive_bayes(namespace):
-    (ROOT, BUNDLE, result, context) = _inputs(
-        namespace, ['ROOT', 'BUNDLE', 'result', 'context'])
-    ROOT, BUNDLE = Path(ROOT), Path(BUNDLE)
-    DOWNLOAD = OUT = BUNDLE/'data'
-    conclusion_sections = notebook_conclusions(ROOT, 'naive_bayes')
-    result['conclusions'] = conclusion_sections[0]['paragraphs']
-    write_json(OUT/'naive-bayes.json', {'context': context, 'tasks': {'inflow': result}})
-    finish_analysis(ROOT, 'classification/naive-bayes', BUNDLE)
+    _classification(namespace, 'naive_bayes')
 
 
 def _decision_trees(namespace):
-    (ROOT, BUNDLE, tasks, context, worked_example) = _inputs(
-        namespace, ['ROOT', 'BUNDLE', 'tasks', 'context', 'worked_example'])
-    ROOT, BUNDLE = Path(ROOT), Path(BUNDLE)
-    DOWNLOAD = OUT = BUNDLE/'data'
-    conclusion_sections = notebook_conclusions(ROOT, 'decision_trees')
-    for outcome, section in zip(['outflow', 'net'], conclusion_sections):
-        tasks[outcome]['conclusions'] = section['paragraphs']
-    write_json(OUT/'decision-trees.json',{'context':context,'tasks':tasks,'worked_example':worked_example})
-
-    finish_analysis(ROOT, 'classification/decision-trees', BUNDLE)
+    worked_example, = _inputs(namespace, ['worked_example'])
+    _classification(namespace, 'decision_trees', worked_example=worked_example)

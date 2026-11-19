@@ -295,7 +295,7 @@ main{padding:0 20px 48px}
 }
 
 /* Compact navigation and map guidance outside the pannable viewport. */
-.chapter-layout{grid-template-columns:126px minmax(0,1fr);gap:18px}
+.chapter-layout{grid-template-columns:clamp(146px,14vw,210px) minmax(0,1fr);gap:18px}
 .section-nav{padding:8px;gap:2px}.section-nav>span{font-size:10px;letter-spacing:.4px;margin-bottom:5px}.section-nav a{font-size:12px;line-height:1.35;padding:6px 4px}
 .map-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:0;align-items:start;min-width:0;margin-bottom:24px}
 .map-layout>.map-card{min-width:0;width:100%;margin:0}
@@ -320,7 +320,7 @@ main{padding:0 20px 48px}
 .scale-legend .color-key{width:100%;height:9px}.scale-legend .scale-ticks{width:100%}
 @media(max-width:1100px){.map-layout{grid-template-columns:minmax(0,1fr)}.map-guide{display:flex;gap:8px;align-items:baseline}.map-guide p{margin:0}.map-guide strong{white-space:nowrap}}
 @media(max-width:700px){
- .chapter-layout{grid-template-columns:72px minmax(0,1fr);gap:8px}.section-nav{padding:5px 3px}.section-nav a{font-size:10px;padding:5px 2px}.section-nav>span{font-size:8px;letter-spacing:0}
+ .chapter-layout{grid-template-columns:clamp(86px,25vw,120px) minmax(0,1fr);gap:8px}.section-nav{padding:5px 3px}.section-nav a{font-size:11px;padding:5px 2px}.section-nav>span{font-size:8px;letter-spacing:0}
  .map-card .map-top{flex-wrap:wrap;gap:5px}.map-card .map-top h3{flex-basis:100%}.map-card .map-controls{max-width:100%}
  .map-guide{display:block;font-size:10px}.map-guide strong{font-size:10px}.map-guide p{margin-top:3px}
  .map-card .map-bottom{grid-template-columns:minmax(0,1fr);gap:6px}.map-card .legend{max-width:190px;justify-self:end}
@@ -403,3 +403,8 @@ main{padding:0 20px 48px}
 /* County maps use the full card width; long state results scroll. */
 .map-card .map-content{grid-template-columns:minmax(0,1fr)}
 .county-suggestions{max-height:280px;overflow-y:auto;overscroll-behavior:contain}
+
+.section-nav .active-section{border-left-color:var(--gold);font-weight:700}
+.subsection-links{margin-left:.4rem;border-left:1px solid var(--line)}
+.section-nav a{overflow-wrap:anywhere;hyphens:auto}
+.subsection-links a{display:block}

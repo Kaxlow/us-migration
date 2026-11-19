@@ -15,7 +15,7 @@ and execution instructions live in the [workflow](workflow.md).
 - [Validation and limitations](#validation-and-limitations)
 - [Reproducibility](#reproducibility)
 - [Supervised classification](#supervised-classification)
-- [Planned supervised analyses](#planned-supervised-analyses)
+- [Regression and AdaBoost](#regression-and-adaboost)
 
 ## Research question and design
 
@@ -26,7 +26,7 @@ outcomes. Counts describe volumes. Net equals inflow minus outflow at the row
 level; medians and quartiles are calculated separately for each outcome.
 Its scope is descriptive and retrospective: cleaned source tables support data
 discovery, a geography-year panel supports exploration, and a single-year county
-cohort supports clustering, PCA and held-out classification.
+cohort supports clustering, PCA, held-out classification, and regression of migration rates on housing affordability.
 
 The panel joins matching numeric year labels. The notebook's lagged comparison
 is exploratory and does not enforce publication dates. Future prediction work
@@ -328,10 +328,11 @@ holdouts must be established for that design.
 ### Implementations and execution
 
 The [workflow](workflow.md) documents environment setup, source acquisition,
-cleaning, and audits. Read the notebooks in this order; after cleaning, analytical notebooks execute independently: [Data cleaning](../notebooks/data_cleaning.ipynb),
+cleaning, and audits. Read the notebooks in this order: [Data cleaning](../notebooks/data_cleaning.ipynb),
 [Exploration findings](../notebooks/exploration.ipynb),
 [Clustering](../notebooks/clustering.ipynb), [PCA](../notebooks/pca.ipynb), [Naive Bayes](../notebooks/naive_bayes.ipynb),
-and [Decision trees](../notebooks/decision_trees.ipynb).
+[Decision trees](../notebooks/decision_trees.ipynb), [Regression](../notebooks/regression.ipynb),
+and [AdaBoost](../notebooks/adaboost.ipynb). Regression and AdaBoost compare predictions with saved Part 3 results.
 Open each notebook in Jupyter, select the project kernel, restart and run all cells,
 inspect outputs and save. Shared unsupervised validation and
 image-export helpers live in [unsupervised.py](../src/us_migration/unsupervised.py).
@@ -371,8 +372,7 @@ counties by migration outcome in terms of net migration, inflows, and outflows?*
 The Naive Bayes and decision-tree notebooks use the same 3,050 eligible 2023 counties and 13 transformed
 characteristics as clustering and PCA. Identifiers, migration measurements/derived categories
 and flags stay outside predictors. Six inherited imputations and 133 outlier flags
-remain. Standardization is specific to PCA/clustering; classification uses the
-log-transformed continuous characteristics, with a learned bin encoder for NB.
+remain. Trees use transformed continuous characteristics, and Naive Bayes learns a quantile-bin encoder. Logistic regression adds training-fold standardization.
 
 Sort counties by FIPS, then split 80/20 using seed 42 before constructing labels:
 2,440 training and 610 testing counties. Inflow/outflow targets use separate training-rate
@@ -399,8 +399,7 @@ Test metrics include accuracy, balanced accuracy, macro-F1 and per-class precisi
 recall, F1 and support, with count/row-normalized confusion matrices. A majority
 classifier fitted on training supplies each task's baseline. Predictions, settings,
 metrics, bin boundaries, split membership, tree structures, diagrams and source
-provenance are exported by notebook execution. Combined question 9 results compare
-target-specific outcomes; this design does not isolate an algorithm effect.
+provenance are exported by notebook execution. The Question 9 table reports both methods for every target. Compare methods within a target on the same labeled counties. Net direction has two classes, while each intensity target has three.
 
 The 2023 cohort was already explored before this split. These scores describe
 retrospective held-out classification under a fixed specification, with spatial
@@ -414,12 +413,17 @@ save. Both consume the existing Parquet and write independent result bundles. We
 fitted pickle files are unnecessary. Changes remain local pending explicit remote
 publication authorization.
 
-## Planned supervised analyses
+## Regression and AdaBoost
 
-Regression and boosting remain planned. Their future forecasting design will
-require publication-date-aware predictors and temporal/geographic evaluation.
-Contemporaneous outcomes and derived migration labels remain excluded from
-predictors. Their design is separate from completed retrospective classification.
+**Age and education (Q4).** Logistic regression uses multinomial probabilities for low, medium, and high inflow or outflow. Binary probabilities classify net inflow versus net outflow. Each outcome uses the same observed county labels as the Part 3 classifiers. Five-fold cross-validation compares models with all 13 characteristics against models omitting median age and bachelor’s attainment. Each specification tunes regularization separately on the training counties. For net direction, orient the coefficients toward net inflow and convert them back to the original predictor units. Exponentiating five times the age or education coefficient gives the odds ratio for five years of median age or five percentage points of bachelor’s attainment, holding the other characteristics fixed.
+
+For each of the three classification targets, multinomial Naive Bayes uses one-hot indicators for up to five quantile bins per predictor. The original five-fold search fits the bin boundaries on each training fold and selects the smoothing parameter by mean validation macro-F1. The regression notebook rebuilds the selected pipeline on all training counties, checks every test prediction against the saved comparator by county FIPS, and reports accuracy and macro-F1 alongside logistic regression.
+
+**Environmental hazards (Q5).** AdaBoost combines weighted depth-one trees. Five-fold validation compares the learning rates and boosting rounds and measures what incident counts, precipitation, and temperature add to the other predictors. Mean validation macro-F1 selects the model, and the accuracy-by-round curve describes learning over time. Held-out comparisons pair predictions county by county. Logistic regression uses the same targets and county holdout as both Part 3 classifiers. AdaBoost compares with the separately tuned decision tree for each outcome using held-out accuracy, macro-F1 and the difference in correctly classified counties.
+
+**Affordability across metro areas (Q6).** Annualized gross rent as a percentage of median household income and median home value as a multiple of median household income describe county housing markets. July 2023 Census delineations identify metropolitan counties. Micropolitan counties and counties outside core-based statistical areas form the nonmetro comparison group. Separate linear regressions estimate signed net migration, inflow, and outflow rates per 1,000 residents. A common-slope specification provides a validation-RMSE comparison. The interaction specification estimates how each affordability slope differs between the two groups. With metro coded 0 for nonmetro and 1 for metro, the nonmetro slope equals the predictor coefficient. The metro slope adds the corresponding interaction coefficient. Rent slopes measure the fitted rate change per percentage point of rent share, and value slopes measure the change per additional multiple of income. To compare their magnitudes, multiply each slope by its predictor’s interquartile range across all training counties. Using the same two ranges in both groups keeps the comparison consistent. Zero net migration remains a valid numeric observation. Held-out RMSE and R² measure rate-prediction performance.
+
+The county holdout assesses retrospective fit in an already explored year. Comparisons across regions and years require geographically separate tests and predictors aligned to the information available on each forecast date. Gradient boosting and XGBoost remain planned.
 
 ### Three-outcome deliverable contract
 

@@ -1,0 +1,11 @@
+class,indicator,relative_log_likelihood
+Net inflow,median_age_4.0,0.33357994840574
+Net inflow,temperature_f_3.0,0.2742850420925782
+Net inflow,homeownership_pct_4.0,0.23407104714381521
+Net inflow,log10_home_value_3.0,0.21787603242203968
+Net inflow,homeownership_pct_3.0,0.19847927543828714
+Net outflow,homeownership_pct_0.0,0.49115275287292093
+Net outflow,log10_home_value_0.0,0.430136054484481
+Net outflow,median_age_0.0,0.40096735385303095
+Net outflow,log10_population_0.0,0.2876503757260416
+Net outflow,precipitation_inches_0.0,0.2876503757260416

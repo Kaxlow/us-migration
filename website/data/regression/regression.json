@@ -1,0 +1,1137 @@
+{
+  "context": {
+    "input": "data/processed/analysis_county_year.parquet",
+    "input_sha256": "5cc5016e0feb246d20ff68625661104efe2d63049d6e209136947cc251e233e2",
+    "year": 2023,
+    "counties": 3050,
+    "features": [
+      "log10_population",
+      "median_age",
+      "log10_income",
+      "log10_home_value",
+      "log10_rent",
+      "poverty_pct",
+      "unemployment_pct",
+      "vacancy_pct",
+      "homeownership_pct",
+      "bachelors_plus_pct",
+      "log1p_incidents",
+      "precipitation_inches",
+      "temperature_f"
+    ],
+    "feature_labels": [
+      "Log population",
+      "Median age",
+      "Log income",
+      "Log home value",
+      "Log rent",
+      "Poverty %",
+      "Unemployment %",
+      "Vacancy %",
+      "Homeownership %",
+      "Bachelor\u2019s+ %",
+      "Log1p incidents",
+      "Precipitation",
+      "Temperature"
+    ],
+    "thresholds": {
+      "inflow": [
+        39.00802297939778,
+        50.44741683035575
+      ],
+      "outflow": [
+        38.995501763696964,
+        47.03068951773615
+      ]
+    },
+    "seed": 42,
+    "test_size": 0.2,
+    "question": "How accurately can county characteristics classify counties by migration outcome in terms of net migration, inflows, and outflows?",
+    "split_counts": {
+      "train": 2440,
+      "test": 610
+    },
+    "balanced_counties": 8,
+    "imputed_counties": 6,
+    "outlier_flagged_counties": 133,
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "sklearn": "1.9.1"
+    },
+    "class_counts": {
+      "inflow": [
+        {
+          "classification_split": "test",
+          "inflow_class": "High",
+          "count": 206
+        },
+        {
+          "classification_split": "test",
+          "inflow_class": "Low",
+          "count": 222
+        },
+        {
+          "classification_split": "test",
+          "inflow_class": "Medium",
+          "count": 182
+        },
+        {
+          "classification_split": "train",
+          "inflow_class": "High",
+          "count": 813
+        },
+        {
+          "classification_split": "train",
+          "inflow_class": "Low",
+          "count": 814
+        },
+        {
+          "classification_split": "train",
+          "inflow_class": "Medium",
+          "count": 813
+        }
+      ],
+      "outflow": [
+        {
+          "classification_split": "test",
+          "outflow_class": "High",
+          "count": 203
+        },
+        {
+          "classification_split": "test",
+          "outflow_class": "Low",
+          "count": 211
+        },
+        {
+          "classification_split": "test",
+          "outflow_class": "Medium",
+          "count": 196
+        },
+        {
+          "classification_split": "train",
+          "outflow_class": "High",
+          "count": 813
+        },
+        {
+          "classification_split": "train",
+          "outflow_class": "Low",
+          "count": 814
+        },
+        {
+          "classification_split": "train",
+          "outflow_class": "Medium",
+          "count": 813
+        }
+      ],
+      "net": [
+        {
+          "classification_split": "test",
+          "net_class": "Net inflow",
+          "count": 352
+        },
+        {
+          "classification_split": "test",
+          "net_class": "Net outflow",
+          "count": 258
+        },
+        {
+          "classification_split": "train",
+          "net_class": "Balanced",
+          "count": 8
+        },
+        {
+          "classification_split": "train",
+          "net_class": "Net inflow",
+          "count": 1466
+        },
+        {
+          "classification_split": "train",
+          "net_class": "Net outflow",
+          "count": 966
+        }
+      ]
+    },
+    "metro_crosswalk_sha256": "167beae0af1945636561beec6008c18b970733ebbee4c35fd736a516f5a6956d",
+    "metro_source": {
+      "vintage": "July 2023 OMB delineations (Bulletin 23-01)",
+      "scope": "2023 Census county equivalents in the 50 states and DC",
+      "sources": {
+        "delineation": {
+          "url": "https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2023/delineation-files/list1_2023.xlsx",
+          "sha256": "952c4b1e78acbb54e6ec9412434b7602fedacbf021736351a63c181bdb753629"
+        },
+        "gazetteer": {
+          "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2023_Gazetteer/2023_Gaz_counties_national.zip",
+          "sha256": "919df59ba90759cce85468c0337e898e4b39c08eaffce86ddd88fa41f1f7f0c8"
+        }
+      },
+      "classification": "Gazetteer counties absent from the delineation are outside CBSAs. Micropolitan and outside-CBSA counties have metro=0.",
+      "county_counts": {
+        "Outside CBSA": 1300,
+        "Metropolitan": 1186,
+        "Micropolitan": 658
+      },
+      "csv_sha256": "167beae0af1945636561beec6008c18b970733ebbee4c35fd736a516f5a6956d"
+    }
+  },
+  "tasks": {
+    "inflow": {
+      "model": {
+        "accuracy": 0.578688524590164,
+        "balanced_accuracy": 0.569340438272477,
+        "macro_f1": 0.5658863019168248,
+        "classes": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion": [
+          [
+            144,
+            41,
+            37
+          ],
+          [
+            61,
+            70,
+            51
+          ],
+          [
+            22,
+            45,
+            139
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.6486486486486487,
+            0.18468468468468469,
+            0.16666666666666666
+          ],
+          [
+            0.33516483516483514,
+            0.38461538461538464,
+            0.2802197802197802
+          ],
+          [
+            0.10679611650485436,
+            0.21844660194174756,
+            0.6747572815533981
+          ]
+        ],
+        "classification_report": {
+          "Low": {
+            "precision": 0.6343612334801763,
+            "recall": 0.6486486486486487,
+            "f1-score": 0.6414253897550112,
+            "support": 222.0
+          },
+          "Medium": {
+            "precision": 0.44871794871794873,
+            "recall": 0.38461538461538464,
+            "f1-score": 0.41420118343195267,
+            "support": 182.0
+          },
+          "High": {
+            "precision": 0.6123348017621145,
+            "recall": 0.6747572815533981,
+            "f1-score": 0.6420323325635104,
+            "support": 206.0
+          },
+          "accuracy": 0.578688524590164,
+          "macro avg": {
+            "precision": 0.5651379946534131,
+            "recall": 0.569340438272477,
+            "f1-score": 0.5658863019168248,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.5715341469873138,
+            "recall": 0.578688524590164,
+            "f1-score": 0.5738355941283787,
+            "support": 610.0
+          }
+        }
+      },
+      "baseline": {
+        "accuracy": 0.3639344262295082,
+        "balanced_accuracy": 0.3333333333333333,
+        "macro_f1": 0.1778846153846154,
+        "classes": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion": [
+          [
+            222,
+            0,
+            0
+          ],
+          [
+            182,
+            0,
+            0
+          ],
+          [
+            206,
+            0,
+            0
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "classification_report": {
+          "Low": {
+            "precision": 0.3639344262295082,
+            "recall": 1.0,
+            "f1-score": 0.5336538461538461,
+            "support": 222.0
+          },
+          "Medium": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 182.0
+          },
+          "High": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 206.0
+          },
+          "accuracy": 0.3639344262295082,
+          "macro avg": {
+            "precision": 0.12131147540983607,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.1778846153846154,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.13244826659500133,
+            "recall": 0.3639344262295082,
+            "f1-score": 0.19421500630517022,
+            "support": 610.0
+          }
+        }
+      },
+      "accuracy": 0.578688524590164,
+      "reference": "Naive Bayes",
+      "reference_accuracy": 0.5081967213114754,
+      "difference_correct": 43,
+      "test_count": 610,
+      "choices": {
+        "full": {
+          "C": 0.1,
+          "macro_f1": 0.5504296816494971,
+          "accuracy": 0.5569672131147542
+        },
+        "reduced": {
+          "C": 1.0,
+          "macro_f1": 0.5598263136594707,
+          "accuracy": 0.5663934426229509
+        }
+      },
+      "cv_gain": -0.009396632009973538
+    },
+    "outflow": {
+      "model": {
+        "accuracy": 0.5459016393442623,
+        "balanced_accuracy": 0.5427474143767655,
+        "macro_f1": 0.5366180923603671,
+        "classes": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion": [
+          [
+            131,
+            44,
+            36
+          ],
+          [
+            67,
+            70,
+            59
+          ],
+          [
+            29,
+            42,
+            132
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.6208530805687204,
+            0.20853080568720378,
+            0.17061611374407584
+          ],
+          [
+            0.34183673469387754,
+            0.35714285714285715,
+            0.3010204081632653
+          ],
+          [
+            0.14285714285714285,
+            0.20689655172413793,
+            0.6502463054187192
+          ]
+        ],
+        "classification_report": {
+          "Low": {
+            "precision": 0.5770925110132159,
+            "recall": 0.6208530805687204,
+            "f1-score": 0.5981735159817352,
+            "support": 211.0
+          },
+          "Medium": {
+            "precision": 0.44871794871794873,
+            "recall": 0.35714285714285715,
+            "f1-score": 0.3977272727272727,
+            "support": 196.0
+          },
+          "High": {
+            "precision": 0.5814977973568282,
+            "recall": 0.6502463054187192,
+            "f1-score": 0.6139534883720931,
+            "support": 203.0
+          },
+          "accuracy": 0.5459016393442623,
+          "macro avg": {
+            "precision": 0.535769419029331,
+            "recall": 0.5427474143767655,
+            "f1-score": 0.5366180923603671,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.5373103125179388,
+            "recall": 0.5459016393442623,
+            "f1-score": 0.5390192056823385,
+            "support": 610.0
+          }
+        }
+      },
+      "baseline": {
+        "accuracy": 0.34590163934426227,
+        "balanced_accuracy": 0.3333333333333333,
+        "macro_f1": 0.17133576938692652,
+        "classes": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion": [
+          [
+            211,
+            0,
+            0
+          ],
+          [
+            196,
+            0,
+            0
+          ],
+          [
+            203,
+            0,
+            0
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "classification_report": {
+          "Low": {
+            "precision": 0.34590163934426227,
+            "recall": 1.0,
+            "f1-score": 0.5140073081607796,
+            "support": 211.0
+          },
+          "Medium": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 196.0
+          },
+          "High": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 203.0
+          },
+          "accuracy": 0.34590163934426227,
+          "macro avg": {
+            "precision": 0.11530054644808742,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.17133576938692652,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.1196479441010481,
+            "recall": 0.34590163934426227,
+            "f1-score": 0.17779597052774507,
+            "support": 610.0
+          }
+        }
+      },
+      "accuracy": 0.5459016393442623,
+      "reference": "Naive Bayes",
+      "reference_accuracy": 0.4934426229508197,
+      "difference_correct": 32,
+      "test_count": 610,
+      "choices": {
+        "full": {
+          "C": 1.0,
+          "macro_f1": 0.5299180852988745,
+          "accuracy": 0.5372950819672131
+        },
+        "reduced": {
+          "C": 0.1,
+          "macro_f1": 0.5266416684926114,
+          "accuracy": 0.5344262295081967
+        }
+      },
+      "cv_gain": 0.003276416806263116
+    },
+    "net": {
+      "model": {
+        "accuracy": 0.7262295081967213,
+        "balanced_accuracy": 0.7032681465821,
+        "macro_f1": 0.7068075786225971,
+        "classes": [
+          "Net outflow",
+          "Net inflow"
+        ],
+        "confusion": [
+          [
+            143,
+            115
+          ],
+          [
+            52,
+            300
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.5542635658914729,
+            0.44573643410852715
+          ],
+          [
+            0.14772727272727273,
+            0.8522727272727273
+          ]
+        ],
+        "classification_report": {
+          "Net outflow": {
+            "precision": 0.7333333333333333,
+            "recall": 0.5542635658914729,
+            "f1-score": 0.6313465783664459,
+            "support": 258.0
+          },
+          "Net inflow": {
+            "precision": 0.7228915662650602,
+            "recall": 0.8522727272727273,
+            "f1-score": 0.7822685788787483,
+            "support": 352.0
+          },
+          "accuracy": 0.7262295081967213,
+          "macro avg": {
+            "precision": 0.7281124497991968,
+            "recall": 0.7032681465821,
+            "f1-score": 0.7068075786225971,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.7273079202054119,
+            "recall": 0.7262295081967213,
+            "f1-score": 0.7184359950555123,
+            "support": 610.0
+          }
+        }
+      },
+      "baseline": {
+        "accuracy": 0.5770491803278689,
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.3659043659043659,
+        "classes": [
+          "Net outflow",
+          "Net inflow"
+        ],
+        "confusion": [
+          [
+            0,
+            258
+          ],
+          [
+            0,
+            352
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "classification_report": {
+          "Net outflow": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 258.0
+          },
+          "Net inflow": {
+            "precision": 0.5770491803278689,
+            "recall": 1.0,
+            "f1-score": 0.7318087318087318,
+            "support": 352.0
+          },
+          "accuracy": 0.5770491803278689,
+          "macro avg": {
+            "precision": 0.28852459016393445,
+            "recall": 0.5,
+            "f1-score": 0.3659043659043659,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.3329857565170653,
+            "recall": 0.5770491803278689,
+            "f1-score": 0.42228962884700594,
+            "support": 610.0
+          }
+        }
+      },
+      "accuracy": 0.7262295081967213,
+      "reference": "Naive Bayes",
+      "reference_accuracy": 0.6770491803278689,
+      "difference_correct": 30,
+      "test_count": 610,
+      "choices": {
+        "full": {
+          "C": 1.0,
+          "macro_f1": 0.6760700023754213,
+          "accuracy": 0.7051858611977251
+        },
+        "reduced": {
+          "C": 1.0,
+          "macro_f1": 0.674205699470052,
+          "accuracy": 0.70518163611935
+        }
+      },
+      "cv_gain": 0.0018643029053692084
+    }
+  },
+  "samples": [
+    {
+      "name": "labeled-source",
+      "columns": [
+        "county_fips",
+        "population",
+        "declarations",
+        "median_age",
+        "bachelors_plus_pct",
+        "classification_split",
+        "inflow_class",
+        "outflow_class",
+        "net_class"
+      ],
+      "images": [
+        "labeled-source-1.png",
+        "labeled-source-2.png"
+      ]
+    },
+    {
+      "name": "train-sample",
+      "columns": [
+        "county_fips",
+        "log10_population",
+        "median_age",
+        "log10_income",
+        "log10_home_value",
+        "log10_rent",
+        "poverty_pct",
+        "unemployment_pct",
+        "vacancy_pct",
+        "homeownership_pct",
+        "bachelors_plus_pct",
+        "log1p_incidents",
+        "precipitation_inches",
+        "temperature_f",
+        "inflow_class",
+        "outflow_class",
+        "net_class",
+        "annual_rent_pct_income",
+        "value_income_multiple",
+        "metro",
+        "metro_rent",
+        "metro_value",
+        "net_individuals_per_1000",
+        "inflow_individuals_per_1000",
+        "outflow_individuals_per_1000"
+      ],
+      "images": [
+        "train-sample-1.png",
+        "train-sample-2.png",
+        "train-sample-3.png",
+        "train-sample-4.png",
+        "train-sample-5.png"
+      ]
+    },
+    {
+      "name": "test-sample",
+      "columns": [
+        "county_fips",
+        "log10_population",
+        "median_age",
+        "log10_income",
+        "log10_home_value",
+        "log10_rent",
+        "poverty_pct",
+        "unemployment_pct",
+        "vacancy_pct",
+        "homeownership_pct",
+        "bachelors_plus_pct",
+        "log1p_incidents",
+        "precipitation_inches",
+        "temperature_f",
+        "inflow_class",
+        "outflow_class",
+        "net_class",
+        "annual_rent_pct_income",
+        "value_income_multiple",
+        "metro",
+        "metro_rent",
+        "metro_value",
+        "net_individuals_per_1000",
+        "inflow_individuals_per_1000",
+        "outflow_individuals_per_1000"
+      ],
+      "images": [
+        "test-sample-1.png",
+        "test-sample-2.png",
+        "test-sample-3.png",
+        "test-sample-4.png",
+        "test-sample-5.png"
+      ]
+    }
+  ],
+  "age_odds": 1.3643420983140877,
+  "education_odds": 0.8533501900419183,
+  "naive_bayes": {
+    "inflow": {
+      "alpha": 1.0,
+      "tuning": [
+        {
+          "alpha": 1.0,
+          "mean_test_score": 0.5005373205513491
+        },
+        {
+          "alpha": 0.1,
+          "mean_test_score": 0.5003750299993037
+        },
+        {
+          "alpha": 10.0,
+          "mean_test_score": 0.4978567597873269
+        }
+      ],
+      "model": {
+        "accuracy": 0.5081967213114754,
+        "balanced_accuracy": 0.500949792211928,
+        "macro_f1": 0.49790626828026835,
+        "classes": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion": [
+          [
+            121,
+            52,
+            49
+          ],
+          [
+            65,
+            63,
+            54
+          ],
+          [
+            37,
+            43,
+            126
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.545045045045045,
+            0.23423423423423423,
+            0.22072072072072071
+          ],
+          [
+            0.35714285714285715,
+            0.34615384615384615,
+            0.2967032967032967
+          ],
+          [
+            0.1796116504854369,
+            0.2087378640776699,
+            0.6116504854368932
+          ]
+        ],
+        "classification_report": {
+          "Low": {
+            "precision": 0.5426008968609866,
+            "recall": 0.545045045045045,
+            "f1-score": 0.5438202247191011,
+            "support": 222.0
+          },
+          "Medium": {
+            "precision": 0.3987341772151899,
+            "recall": 0.34615384615384615,
+            "f1-score": 0.37058823529411766,
+            "support": 182.0
+          },
+          "High": {
+            "precision": 0.5502183406113537,
+            "recall": 0.6116504854368932,
+            "f1-score": 0.5793103448275863,
+            "support": 206.0
+          },
+          "accuracy": 0.5081967213114754,
+          "macro avg": {
+            "precision": 0.49718447156251006,
+            "recall": 0.500949792211928,
+            "f1-score": 0.49790626828026835,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.5022491762659712,
+            "recall": 0.5081967213114754,
+            "f1-score": 0.5041198028617256,
+            "support": 610.0
+          }
+        }
+      }
+    },
+    "outflow": {
+      "alpha": 1.0,
+      "tuning": [
+        {
+          "alpha": 1.0,
+          "mean_test_score": 0.4769208940791202
+        },
+        {
+          "alpha": 0.1,
+          "mean_test_score": 0.4769208940791202
+        },
+        {
+          "alpha": 10.0,
+          "mean_test_score": 0.4739241003595643
+        }
+      ],
+      "model": {
+        "accuracy": 0.4934426229508197,
+        "balanced_accuracy": 0.48945433705431846,
+        "macro_f1": 0.4791485395061051,
+        "classes": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion": [
+          [
+            127,
+            39,
+            45
+          ],
+          [
+            88,
+            53,
+            55
+          ],
+          [
+            38,
+            44,
+            121
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.6018957345971564,
+            0.1848341232227488,
+            0.2132701421800948
+          ],
+          [
+            0.4489795918367347,
+            0.27040816326530615,
+            0.28061224489795916
+          ],
+          [
+            0.18719211822660098,
+            0.21674876847290642,
+            0.5960591133004927
+          ]
+        ],
+        "classification_report": {
+          "Low": {
+            "precision": 0.5019762845849802,
+            "recall": 0.6018957345971564,
+            "f1-score": 0.5474137931034483,
+            "support": 211.0
+          },
+          "Medium": {
+            "precision": 0.3897058823529412,
+            "recall": 0.27040816326530615,
+            "f1-score": 0.3192771084337349,
+            "support": 196.0
+          },
+          "High": {
+            "precision": 0.5475113122171946,
+            "recall": 0.5960591133004927,
+            "f1-score": 0.5707547169811321,
+            "support": 203.0
+          },
+          "accuracy": 0.4934426229508197,
+          "macro avg": {
+            "precision": 0.479731159718372,
+            "recall": 0.48945433705431834,
+            "f1-score": 0.4791485395061051,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.48105597601425876,
+            "recall": 0.4934426229508197,
+            "f1-score": 0.48187841171313034,
+            "support": 610.0
+          }
+        }
+      }
+    },
+    "net": {
+      "alpha": 1.0,
+      "tuning": [
+        {
+          "alpha": 1.0,
+          "mean_test_score": 0.653449142345764
+        },
+        {
+          "alpha": 0.1,
+          "mean_test_score": 0.653449142345764
+        },
+        {
+          "alpha": 10.0,
+          "mean_test_score": 0.6524846194030736
+        }
+      ],
+      "model": {
+        "accuracy": 0.6770491803278689,
+        "balanced_accuracy": 0.6565142706131079,
+        "macro_f1": 0.6582691361605684,
+        "classes": [
+          "Net outflow",
+          "Net inflow"
+        ],
+        "confusion": [
+          [
+            135,
+            123
+          ],
+          [
+            74,
+            278
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.5232558139534884,
+            0.47674418604651164
+          ],
+          [
+            0.21022727272727273,
+            0.7897727272727273
+          ]
+        ],
+        "classification_report": {
+          "Net outflow": {
+            "precision": 0.645933014354067,
+            "recall": 0.5232558139534884,
+            "f1-score": 0.5781584582441114,
+            "support": 258.0
+          },
+          "Net inflow": {
+            "precision": 0.6932668329177057,
+            "recall": 0.7897727272727273,
+            "f1-score": 0.7383798140770252,
+            "support": 352.0
+          },
+          "accuracy": 0.6770491803278689,
+          "macro avg": {
+            "precision": 0.6695999236358864,
+            "recall": 0.6565142706131079,
+            "f1-score": 0.6582691361605684,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.6732469555580028,
+            "recall": 0.6770491803278689,
+            "f1-score": 0.6706140602985141,
+            "support": 610.0
+          }
+        }
+      }
+    }
+  },
+  "linear": {
+    "net": {
+      "rmse": 9.327135844489451,
+      "r2": 0.03933456763691823,
+      "rent_slope": 0.04945064390155154,
+      "rent_interaction": -0.5680322114633576,
+      "value_slope": 1.8975414735251486,
+      "value_interaction": -1.5689715794223362,
+      "coefficients": {
+        "annual_rent_pct_income": 0.04945064390155154,
+        "value_income_multiple": 1.8975414735251486,
+        "metro": 17.330025933835298,
+        "metro_rent": -0.5680322114633576,
+        "metro_value": -1.5689715794223362,
+        "intercept": -4.915498331213054
+      },
+      "validation_rmse": {
+        "common": [
+          9.08981299687342,
+          9.21278761289473,
+          8.877868104817603,
+          8.843370345311175,
+          9.14621488150904
+        ],
+        "interaction": [
+          9.025555187897526,
+          9.159081213437192,
+          8.920759473128147,
+          8.568705418524775,
+          8.940008023951915
+        ]
+      }
+    },
+    "inflow": {
+      "rmse": 15.51979687519535,
+      "r2": 0.11226929130526153,
+      "rent_slope": 0.20254908812021682,
+      "rent_interaction": 0.5697897460313968,
+      "value_slope": 4.694207758945682,
+      "value_interaction": -4.074004767523175,
+      "coefficients": {
+        "annual_rent_pct_income": 0.20254908812021682,
+        "value_income_multiple": 4.694207758945682,
+        "metro": 11.025083271765899,
+        "metro_rent": 0.5697897460313968,
+        "metro_value": -4.074004767523175,
+        "intercept": 26.494192952684166
+      },
+      "validation_rmse": {
+        "common": [
+          14.56868190801929,
+          15.68986044192635,
+          16.055943017664184,
+          14.611920619762225,
+          14.29257277539902
+        ],
+        "interaction": [
+          14.427069228107372,
+          15.512258856360965,
+          16.14903998746113,
+          14.449451893036544,
+          14.10929801594158
+        ]
+      }
+    },
+    "outflow": {
+      "rmse": 11.532267908602885,
+      "r2": 0.11168285480202356,
+      "rent_slope": 0.15309844421866528,
+      "rent_interaction": 1.137821957494754,
+      "value_slope": 2.7966662854205335,
+      "value_interaction": -2.5050331881008407,
+      "coefficients": {
+        "annual_rent_pct_income": 0.15309844421866528,
+        "value_income_multiple": 2.7966662854205335,
+        "metro": -6.304942662069397,
+        "metro_rent": 1.137821957494754,
+        "metro_value": -2.5050331881008407,
+        "intercept": 31.40969128389722
+      },
+      "validation_rmse": {
+        "common": [
+          10.641829225475616,
+          13.62532866579453,
+          13.468881064142794,
+          11.903920817657957,
+          11.702403446264071
+        ],
+        "interaction": [
+          10.530996886485703,
+          13.408025627810018,
+          13.390144959011378,
+          11.851991610853409,
+          11.611804019846145
+        ]
+      }
+    }
+  },
+  "affordability_iqr": {
+    "annual_rent_pct_income": 4.352200872985499,
+    "value_income_multiple": 1.1694676357617197
+  },
+  "conclusion_sections": [
+    {
+      "title": "Age, education and migration class",
+      "paragraphs": [
+        "On the same 610 held-out counties, logistic regression classified 353 inflow intensities, 333 outflow intensities, and 443 net directions correctly. Naive Bayes classified 310, 301, and 413 correctly, respectively. Logistic regression gained 43, 32, and 30 correct classifications. Median age and education together added little predictive value. Across all three outcomes, adding them to the other county characteristics changed mean validation macro-F1 by less than 0.01 in either direction.",
+        "The fitted associations with net direction were still meaningful in size. Holding the other county characteristics fixed, a five-year higher median age was associated with 36% higher fitted odds of net inflow versus net outflow. A five-percentage-point higher share of adults aged 25 or older with at least a bachelor\u2019s degree was associated with 15% lower fitted odds."
+      ]
+    },
+    {
+      "title": "Housing affordability and metro status",
+      "paragraphs": [
+        "In nonmetro counties, home value relative to income had the stronger fitted association with all three migration rates. In metro counties, rent share had the stronger association in absolute terms. To account for the different units, compare a move from the 25th to the 75th percentile of each affordability measure across training counties, holding the other measure fixed. In nonmetro counties that increase in the home-value multiple corresponded to 2.22 more net migrants per 1,000 residents, compared with 0.22 more for rent share. In metro counties the corresponding changes were 0.38 more for the home-value multiple and 2.26 fewer for rent share. Higher metro rent share was associated with both more arrivals and more departures, with departures increasing faster.",
+        "The affordability model explained 3.9% of held-out variation in net rates, with an RMSE of 9.33 individuals per 1,000 residents. These estimates describe county housing markets. Logistic regression assumes linear relationships on the log-odds scale, and each linear rate model assumes constant affordability slopes within metro and nonmetro areas. Those assumptions may fit some ranges of county characteristics poorly. A model that allows nonlinear effects, such as a spline model, might predict better. Comparing its validation and held-out performance on the same outcomes would test that possibility."
+      ]
+    }
+  ]
+}

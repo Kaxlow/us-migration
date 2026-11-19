@@ -1,0 +1,46 @@
+|--- log10_home_value <= 5.202
+|   |--- temperature_f <= 57.337
+|   |   |--- vacancy_pct <= 16.339
+|   |   |   |--- log10_population <= 4.768
+|   |   |   |   |--- class: Low
+|   |   |   |--- log10_population >  4.768
+|   |   |   |   |--- class: Low
+|   |   |--- vacancy_pct >  16.339
+|   |   |   |--- log10_home_value <= 5.140
+|   |   |   |   |--- class: Low
+|   |   |   |--- log10_home_value >  5.140
+|   |   |   |   |--- class: Low
+|   |--- temperature_f >  57.337
+|   |   |--- log10_home_value <= 5.112
+|   |   |   |--- poverty_pct <= 22.554
+|   |   |   |   |--- class: Medium
+|   |   |   |--- poverty_pct >  22.554
+|   |   |   |   |--- class: Low
+|   |   |--- log10_home_value >  5.112
+|   |   |   |--- homeownership_pct <= 76.918
+|   |   |   |   |--- class: Medium
+|   |   |   |--- homeownership_pct >  76.918
+|   |   |   |   |--- class: High
+|--- log10_home_value >  5.202
+|   |--- temperature_f <= 55.604
+|   |   |--- log10_home_value <= 5.375
+|   |   |   |--- log10_population <= 5.053
+|   |   |   |   |--- class: Medium
+|   |   |   |--- log10_population >  5.053
+|   |   |   |   |--- class: Low
+|   |   |--- log10_home_value >  5.375
+|   |   |   |--- precipitation_inches <= 33.920
+|   |   |   |   |--- class: High
+|   |   |   |--- precipitation_inches >  33.920
+|   |   |   |   |--- class: Medium
+|   |--- temperature_f >  55.604
+|   |   |--- homeownership_pct <= 73.628
+|   |   |   |--- precipitation_inches <= 23.715
+|   |   |   |   |--- class: Low
+|   |   |   |--- precipitation_inches >  23.715
+|   |   |   |   |--- class: High
+|   |   |--- homeownership_pct >  73.628
+|   |   |   |--- log10_home_value <= 5.351
+|   |   |   |   |--- class: High
+|   |   |   |--- log10_home_value >  5.351
+|   |   |   |   |--- class: High

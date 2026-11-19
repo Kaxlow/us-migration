@@ -1,0 +1,545 @@
+{
+  "context": {
+    "input": "data/processed/analysis_county_year.parquet",
+    "input_sha256": "5cc5016e0feb246d20ff68625661104efe2d63049d6e209136947cc251e233e2",
+    "year": 2023,
+    "counties": 3050,
+    "features": [
+      "log10_population",
+      "median_age",
+      "log10_income",
+      "log10_home_value",
+      "log10_rent",
+      "poverty_pct",
+      "unemployment_pct",
+      "vacancy_pct",
+      "homeownership_pct",
+      "bachelors_plus_pct",
+      "log1p_incidents",
+      "precipitation_inches",
+      "temperature_f"
+    ],
+    "feature_labels": [
+      "Log population",
+      "Median age",
+      "Log income",
+      "Log home value",
+      "Log rent",
+      "Poverty %",
+      "Unemployment %",
+      "Vacancy %",
+      "Homeownership %",
+      "Bachelor\u2019s+ %",
+      "Log1p incidents",
+      "Precipitation",
+      "Temperature"
+    ],
+    "thresholds": {
+      "inflow": [
+        39.00802297939778,
+        50.44741683035575
+      ],
+      "outflow": [
+        38.995501763696964,
+        47.03068951773615
+      ]
+    },
+    "seed": 42,
+    "test_size": 0.2,
+    "question": "How accurately can county characteristics classify counties by migration outcome in terms of net migration, inflows, and outflows?",
+    "split_counts": {
+      "train": 2440,
+      "test": 610
+    },
+    "balanced_counties": 8,
+    "imputed_counties": 6,
+    "outlier_flagged_counties": 133,
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "sklearn": "1.9.1"
+    },
+    "class_counts": {
+      "inflow": [
+        {
+          "classification_split": "test",
+          "inflow_class": "High",
+          "count": 206
+        },
+        {
+          "classification_split": "test",
+          "inflow_class": "Low",
+          "count": 222
+        },
+        {
+          "classification_split": "test",
+          "inflow_class": "Medium",
+          "count": 182
+        },
+        {
+          "classification_split": "train",
+          "inflow_class": "High",
+          "count": 813
+        },
+        {
+          "classification_split": "train",
+          "inflow_class": "Low",
+          "count": 814
+        },
+        {
+          "classification_split": "train",
+          "inflow_class": "Medium",
+          "count": 813
+        }
+      ],
+      "outflow": [
+        {
+          "classification_split": "test",
+          "outflow_class": "High",
+          "count": 203
+        },
+        {
+          "classification_split": "test",
+          "outflow_class": "Low",
+          "count": 211
+        },
+        {
+          "classification_split": "test",
+          "outflow_class": "Medium",
+          "count": 196
+        },
+        {
+          "classification_split": "train",
+          "outflow_class": "High",
+          "count": 813
+        },
+        {
+          "classification_split": "train",
+          "outflow_class": "Low",
+          "count": 814
+        },
+        {
+          "classification_split": "train",
+          "outflow_class": "Medium",
+          "count": 813
+        }
+      ],
+      "net": [
+        {
+          "classification_split": "test",
+          "net_class": "Net inflow",
+          "count": 352
+        },
+        {
+          "classification_split": "test",
+          "net_class": "Net outflow",
+          "count": 258
+        },
+        {
+          "classification_split": "train",
+          "net_class": "Balanced",
+          "count": 8
+        },
+        {
+          "classification_split": "train",
+          "net_class": "Net inflow",
+          "count": 1466
+        },
+        {
+          "classification_split": "train",
+          "net_class": "Net outflow",
+          "count": 966
+        }
+      ]
+    }
+  },
+  "tasks": {
+    "outflow": {
+      "model": {
+        "accuracy": 0.5524590163934426,
+        "balanced_accuracy": 0.5514150749366588,
+        "macro_f1": 0.5520880208527731,
+        "classes": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion": [
+          [
+            118,
+            66,
+            27
+          ],
+          [
+            54,
+            92,
+            50
+          ],
+          [
+            27,
+            49,
+            127
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.5592417061611374,
+            0.3127962085308057,
+            0.12796208530805686
+          ],
+          [
+            0.2755102040816326,
+            0.46938775510204084,
+            0.25510204081632654
+          ],
+          [
+            0.1330049261083744,
+            0.2413793103448276,
+            0.625615763546798
+          ]
+        ],
+        "classification_report": {
+          "Low": {
+            "precision": 0.592964824120603,
+            "recall": 0.5592417061611374,
+            "f1-score": 0.5756097560975609,
+            "support": 211.0
+          },
+          "Medium": {
+            "precision": 0.4444444444444444,
+            "recall": 0.46938775510204084,
+            "f1-score": 0.456575682382134,
+            "support": 196.0
+          },
+          "High": {
+            "precision": 0.6225490196078431,
+            "recall": 0.625615763546798,
+            "f1-score": 0.6240786240786241,
+            "support": 203.0
+          },
+          "accuracy": 0.5524590163934426,
+          "macro avg": {
+            "precision": 0.5533194293909635,
+            "recall": 0.5514150749366588,
+            "f1-score": 0.5520880208527731,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.555088754067132,
+            "recall": 0.5524590163934426,
+            "f1-score": 0.5534925458548268,
+            "support": 610.0
+          }
+        }
+      },
+      "accuracy": 0.5524590163934426,
+      "reference": "Decision tree",
+      "reference_accuracy": 0.5409836065573771,
+      "reference_macro_f1": 0.5247148424635402,
+      "difference_correct": 7,
+      "test_count": 610,
+      "choices": {
+        "full": {
+          "rate": 1.0,
+          "rounds": 189,
+          "macro_f1": 0.5570695639409864,
+          "accuracy": 0.5573770491803278
+        },
+        "reduced": {
+          "rate": 1.0,
+          "rounds": 164,
+          "macro_f1": 0.5124138040097946,
+          "accuracy": 0.5184426229508197
+        }
+      },
+      "fitted_rounds": 189,
+      "cv_gain": 0.04465575993119175
+    },
+    "net": {
+      "model": {
+        "accuracy": 0.7213114754098361,
+        "balanced_accuracy": 0.7005593727977448,
+        "macro_f1": 0.7038801128510891,
+        "classes": [
+          "Net outflow",
+          "Net inflow"
+        ],
+        "confusion": [
+          [
+            146,
+            112
+          ],
+          [
+            58,
+            294
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.5658914728682171,
+            0.43410852713178294
+          ],
+          [
+            0.16477272727272727,
+            0.8352272727272727
+          ]
+        ],
+        "classification_report": {
+          "Net outflow": {
+            "precision": 0.7156862745098039,
+            "recall": 0.5658914728682171,
+            "f1-score": 0.6320346320346321,
+            "support": 258.0
+          },
+          "Net inflow": {
+            "precision": 0.7241379310344828,
+            "recall": 0.8352272727272727,
+            "f1-score": 0.7757255936675461,
+            "support": 352.0
+          },
+          "accuracy": 0.7213114754098361,
+          "macro avg": {
+            "precision": 0.7199121027721433,
+            "recall": 0.7005593727977448,
+            "f1-score": 0.7038801128510891,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.7205632959797825,
+            "recall": 0.7213114754098361,
+            "f1-score": 0.7149513836654284,
+            "support": 610.0
+          }
+        }
+      },
+      "accuracy": 0.7213114754098361,
+      "reference": "Decision tree",
+      "reference_accuracy": 0.6540983606557377,
+      "reference_macro_f1": 0.5950108712410835,
+      "difference_correct": 41,
+      "test_count": 610,
+      "choices": {
+        "full": {
+          "rate": 1.0,
+          "rounds": 107,
+          "macro_f1": 0.6913430389173923,
+          "accuracy": 0.7146331364446811
+        },
+        "reduced": {
+          "rate": 1.0,
+          "rounds": 52,
+          "macro_f1": 0.6686961808278066,
+          "accuracy": 0.6965514910301586
+        }
+      },
+      "fitted_rounds": 107,
+      "cv_gain": 0.022646858089585775
+    },
+    "inflow": {
+      "model": {
+        "accuracy": 0.5655737704918032,
+        "balanced_accuracy": 0.5637323549944909,
+        "macro_f1": 0.565933493991048,
+        "classes": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion": [
+          [
+            125,
+            71,
+            26
+          ],
+          [
+            50,
+            94,
+            38
+          ],
+          [
+            20,
+            60,
+            126
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.5630630630630631,
+            0.31981981981981983,
+            0.11711711711711711
+          ],
+          [
+            0.27472527472527475,
+            0.5164835164835165,
+            0.2087912087912088
+          ],
+          [
+            0.0970873786407767,
+            0.2912621359223301,
+            0.6116504854368932
+          ]
+        ],
+        "classification_report": {
+          "Low": {
+            "precision": 0.6410256410256411,
+            "recall": 0.5630630630630631,
+            "f1-score": 0.5995203836930456,
+            "support": 222.0
+          },
+          "Medium": {
+            "precision": 0.4177777777777778,
+            "recall": 0.5164835164835165,
+            "f1-score": 0.4619164619164619,
+            "support": 182.0
+          },
+          "High": {
+            "precision": 0.6631578947368421,
+            "recall": 0.6116504854368932,
+            "f1-score": 0.6363636363636364,
+            "support": 206.0
+          },
+          "accuracy": 0.5655737704918032,
+          "macro avg": {
+            "precision": 0.5739871045134203,
+            "recall": 0.5637323549944909,
+            "f1-score": 0.565933493991048,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.581891433080389,
+            "recall": 0.5655737704918032,
+            "f1-score": 0.5709069349828872,
+            "support": 610.0
+          }
+        }
+      },
+      "accuracy": 0.5655737704918032,
+      "reference": "Decision tree",
+      "reference_accuracy": 0.559016393442623,
+      "reference_macro_f1": 0.5566352378506559,
+      "difference_correct": 4,
+      "test_count": 610,
+      "choices": {
+        "full": {
+          "rate": 1.0,
+          "rounds": 175,
+          "macro_f1": 0.5864941609720269,
+          "accuracy": 0.5836065573770493
+        },
+        "reduced": {
+          "rate": 1.0,
+          "rounds": 160,
+          "macro_f1": 0.5356151230551814,
+          "accuracy": 0.5372950819672131
+        }
+      },
+      "fitted_rounds": 175,
+      "cv_gain": 0.05087903791684545
+    }
+  },
+  "samples": [
+    {
+      "name": "labeled-source",
+      "columns": [
+        "county_fips",
+        "population",
+        "declarations",
+        "median_age",
+        "bachelors_plus_pct",
+        "classification_split",
+        "inflow_class",
+        "outflow_class",
+        "net_class"
+      ],
+      "images": [
+        "labeled-source-1.png",
+        "labeled-source-2.png"
+      ]
+    },
+    {
+      "name": "train-sample",
+      "columns": [
+        "county_fips",
+        "log10_population",
+        "median_age",
+        "log10_income",
+        "log10_home_value",
+        "log10_rent",
+        "poverty_pct",
+        "unemployment_pct",
+        "vacancy_pct",
+        "homeownership_pct",
+        "bachelors_plus_pct",
+        "log1p_incidents",
+        "precipitation_inches",
+        "temperature_f",
+        "inflow_class",
+        "outflow_class",
+        "net_class"
+      ],
+      "images": [
+        "train-sample-1.png",
+        "train-sample-2.png",
+        "train-sample-3.png"
+      ]
+    },
+    {
+      "name": "test-sample",
+      "columns": [
+        "county_fips",
+        "log10_population",
+        "median_age",
+        "log10_income",
+        "log10_home_value",
+        "log10_rent",
+        "poverty_pct",
+        "unemployment_pct",
+        "vacancy_pct",
+        "homeownership_pct",
+        "bachelors_plus_pct",
+        "log1p_incidents",
+        "precipitation_inches",
+        "temperature_f",
+        "inflow_class",
+        "outflow_class",
+        "net_class"
+      ],
+      "images": [
+        "test-sample-1.png",
+        "test-sample-2.png",
+        "test-sample-3.png"
+      ]
+    }
+  ],
+  "incident_profile": [
+    {
+      "incidents": 0,
+      "probability": 0.3322264117169336
+    },
+    {
+      "incidents": 1,
+      "probability": 0.33002663965696416
+    },
+    {
+      "incidents": 2,
+      "probability": 0.33002663965696416
+    },
+    {
+      "incidents": 3,
+      "probability": 0.32979838262421035
+    },
+    {
+      "incidents": 4,
+      "probability": 0.32979838262421035
+    }
+  ],
+  "conclusion_sections": [
+    {
+      "title": "Environmental measures and migration",
+      "paragraphs": [
+        "Environmental variables had modest predictive value for county migration in 2023. Adding declared incidents, annual precipitation and temperature increased validation macro-F1 by 0.045 for outflow intensity, 0.051 for inflow intensity and 0.023 for net direction. In the fitted outflow model, changing the incident count alone from zero to four shifted the average probability of high outflow from 33.22% to 32.98%. The validation gains measure what the three variables contributed together. Varying incident count alone produced a small change in the fitted outflow probability.",
+        "AdaBoost classified 337 of 610 outflow intensities correctly, seven more than the decision tree. For net direction it classified 440 correctly, 41 more than the tree. For inflow it classified 345 correctly, four more than the tree (341). The results describe migration among held-out counties in 2023. Annual weather and declarations provide limited information about when hazards occurred relative to individual moves."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "files": {
+    "inflow-confusion.png": "17a513d288ca614dcd652a569357be225d0a98a1518553339c7ae1b3b56f3fba",
+    "inflow-rate-fit.png": "6972a146f2a8510ee6e13ff179cc27222236fc830cf0c8888239afe69ff526e5",
+    "labeled-source-1.png": "59cc912bcb48fa294b1755c5348208b9d9581dd3883fe32784f2edcec02a110d",
+    "labeled-source-2.png": "a800b34fb737b06af2b995ceaecdd433680b8a8650e99a058aad166deaa37e5a",
+    "net-confusion.png": "c4837844d3e365dca333ccb226b0e2cb4edeafc8694497b7d9a2c6104989373f",
+    "net-rate-fit.png": "0a62d928f2dcc932df48d6a6edbfce43628de3e1304b6da30ca712574b85156c",
+    "outflow-confusion.png": "a8dda3e33d9f3646d20e0df872629777cdc55137cb2ae336b6f75198f0151120",
+    "outflow-rate-fit.png": "c877e175129dd70bdaedbdee01e554d5d1af0e5a58123badbba2f9cf342bd2af",
+    "regression-line.png": "d1c8f3f76c9ffe52fba49384a088e171ffbe63693c97a724217a123174165bec",
+    "regression-probabilities.png": "d8a533cb20cf02a354fef6f0a5e8d019f941400d8d492bed9680ee52ba1c93b8",
+    "test-sample-1.png": "c10b5fc3c58cbc0bc049b0316ea56b4dd8fd06879a3cc82a4955b2cd549d4b62",
+    "test-sample-2.png": "3e526b05b4eafa837f8d3fa4daea1b7fff1684bd96256e085e44d6f25e46990b",
+    "test-sample-3.png": "0e754bfac7d9d5e966a9f149367078790894df9e66dfb1eca87bfbb4fd30c1f9",
+    "test-sample-4.png": "5651c0f6248a8522ce28c2ab0c280d89b6789558267719ae82dce0139ace82e8",
+    "test-sample-5.png": "f2d1a9fb2e86fd7086330ee44a07e003b718f65cc3a0bce728feae19ba36792f",
+    "train-sample-1.png": "e6f7ecfca67987804c2d7ae62334b45bfcc11025ca3e93ea95895f9db021bea9",
+    "train-sample-2.png": "b2b158a771e12828efd393269447b6ef05c3ab1a03008e26c0367ae1f06921d7",
+    "train-sample-3.png": "cea293795222725ef8e27dd8c26be106d75de46a59acda125c1a962c701c4ac2",
+    "train-sample-4.png": "02cedc8de286442e6465e7b489eb18ff6be899e0f4af4274c9a53dd2625825e2",
+    "train-sample-5.png": "6914ba7a0c23986045af0f3f8d3b374f4a50dbb45863061eed526545b1c2f2e9"
+  }
+}

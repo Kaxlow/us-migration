@@ -112,7 +112,7 @@ const server=require('node:http').createServer((req,res)=>{
         await page.locator('.section-nav a').filter({hasText:'Code',exact:true}).click();
         await page.waitForTimeout(100);await page.goBack();await page.waitForTimeout(150);
         assert(Math.abs(before-await page.evaluate(()=>window.scrollY))<3,'Same chapter section Back');
-        assert.equal(await page.locator('.section-nav [aria-current]').textContent(),'Conclusion');
+        assert.equal(await page.locator('.section-nav .active-section').textContent(),'Conclusion');
         await page.locator('#navigation a[href="#introduction"]').click();await page.waitForTimeout(150);
         await page.goBack();await page.waitForTimeout(750);
         const after=await page.evaluate(()=>window.scrollY);
@@ -146,7 +146,8 @@ const server=require('node:http').createServer((req,res)=>{
           assert(await page.locator('#chart-'+i).evaluate(el=>el.data.length>0));
         }
       }
-      const search=page.locator('#migration-map input');await search.fill('Alaska');await page.locator('#migration-map .county-suggestions button').first().click();
+      await checkMapColumns(page,'#migration-map');
+      const search=page.locator('#migration-map input');await search.fill('Alaska');await page.locator('#migration-map').getByRole('button',{name:'Alaska (state)',exact:true}).click();
       for(const outcome of ['net','inflow','outflow']){
         const card=page.locator('#chart-4').locator('xpath=ancestor::article');
         await card.locator('.outcome-select').selectOption(outcome);
@@ -158,7 +159,6 @@ const server=require('node:http').createServer((req,res)=>{
           assert.deepEqual(actual,(unit==='rate'?data.rateRankings:data.countRankings).filter(r=>r.outcome===outcome).map(r=>r[field]));
         }
       }
-      await checkMapColumns(page,'#migration-map');
       assert(await page.locator('.migration-unit').evaluate(el=>{const canvas=document.createElement('canvas'),ctx=canvas.getContext('2d');ctx.font=getComputedStyle(el).font;return el.clientWidth>Math.max(...[...el.options].map(o=>ctx.measureText(o.text).width))+25;}),'Both unit options fit');
       await page.locator('#migration-map input').focus();
       assert.equal(await page.locator('#migration-map input').evaluate(el=>getComputedStyle(el).outlineStyle),'none');
@@ -180,7 +180,7 @@ const server=require('node:http').createServer((req,res)=>{
         await page.locator('#'+id).evaluate(el=>el.scrollIntoView({block:'start'}));
         await page.waitForTimeout(120);
         const atEnd=await page.evaluate(()=>scrollY>0&&scrollY+innerHeight>=document.documentElement.scrollHeight-2);
-        assert.equal(await page.locator('.section-nav [aria-current]').getAttribute('href'),'#'+chapter+'/'+(atEnd?ids.at(-1):id));
+        assert.equal(await page.locator('.section-nav .active-section').getAttribute('href'),'#'+chapter+'/'+(atEnd?ids.at(-1):id));
       }
       console.log(`${chapter}: scrolling updates section navigation`);
     }

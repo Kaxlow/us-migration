@@ -1,0 +1,27 @@
+{
+  "files": {
+    "context.json": "072b2773b600a2aebb3b70191163c1278d38f27db2544f9a97545f58909933bd",
+    "county-profiles.csv": "f691aa3af452b766edd74593709783e48b8a6cbcb0e4be687921c4a699ccd2d6",
+    "inflow-coefficients.csv": "c18540f7e52b3e34ab91af2f31ecfa72abb0e13c1792d5fa50cc79c205fa47bf",
+    "inflow-full-folds.csv": "619a0b569d2fc5cc30aa2f62e768f7ef649490769e1fe199adc9535864bfec8f",
+    "inflow-predictions.csv": "76317bb01cc49d90908461043aa647d39f6c8a38f7806dae44b1116560f4c2c2",
+    "inflow-rate-predictions.csv": "a4e4f01f71bd35e512e555e696618f73a86a49a4eabe5fe594aeb2f0121e9166",
+    "inflow-reduced-folds.csv": "cbd62be0dfd1f964a564170da895d7c11d8c2457a5e4a29e6d9219b7677e543b",
+    "labeled-source.csv": "7daa7c0bc298b7c10d1d4fc0952c8ff3d02106c6122fe70065767f9dbcbec37b",
+    "modeling-data.csv": "de7866112c7b0f1fd61a6ab7c392bd81e3dc3c78aeb07c929a88e1a5d632ad46",
+    "net-coefficients.csv": "33d248400aa77b89632fdb679d55dd410588a24d9c731e0bcaf173797f49e97b",
+    "net-full-folds.csv": "9050dc7f3d80ea91605226206ff0b217f559e3d38f1fc02349fcdde52dea26a3",
+    "net-predictions.csv": "ea3eec25aa6885ddec6304e641410519ee48df9f697bd92a865e84278b1c3c7b",
+    "net-rate-predictions.csv": "970bf4f0b6eb18c2329ab3d8887696d49fb01179e3414be0f1403a50a14aa2aa",
+    "net-reduced-folds.csv": "402c1e18860a741384fa66ee7575a2009ef113c24e2242ff586e02d7f9d58262",
+    "outflow-coefficients.csv": "e8e242c6a8a79e04c9562b5b5aad48e092d8a2f31f0ad98e72458db339a086a9",
+    "outflow-full-folds.csv": "f92d5edaeaaefadbc2dabba26dd0db4a76894a72a1ea6b8812eec42d77f82033",
+    "outflow-predictions.csv": "53a1513514ed2ba38ce96f951210c52eb8ad963b87a1365ba42f54e8343bc5b9",
+    "outflow-rate-predictions.csv": "26f6879810a24286af44b4d89fe00fbf2c2c927fdb32df554898d4000cbada43",
+    "outflow-reduced-folds.csv": "91da45ca023d4eeee9d4d84d522f146b2a950c6165cc079240a1cc6210f8140e",
+    "regression.json": "1b4873cf35e8ad396e4628ab4c2092394432921c689d0352c56dbeee126d135c",
+    "regression.py": "96f5d20ff05671d05a8c2f4f3b629cc06ef656b47f25b048126d4f728eea0640",
+    "test-sample.csv": "f61d68d942d4982c6db71dc93f8e9c056217da22ed5c03078375625d391141a5",
+    "train-sample.csv": "f1e59f4f2a4ee935fdaa0d0f3dbd3382cb1262b4cee5b29d06d2a81201e2da00"
+  }
+}

@@ -1,0 +1,3145 @@
+county_fips,area_type,metro
+01001,Metropolitan,1
+01003,Metropolitan,1
+01005,Micropolitan,0
+01007,Metropolitan,1
+01009,Metropolitan,1
+01011,Outside CBSA,0
+01013,Outside CBSA,0
+01015,Metropolitan,1
+01017,Micropolitan,0
+01019,Outside CBSA,0
+01021,Metropolitan,1
+01023,Outside CBSA,0
+01025,Outside CBSA,0
+01027,Outside CBSA,0
+01029,Outside CBSA,0
+01031,Micropolitan,0
+01033,Metropolitan,1
+01035,Outside CBSA,0
+01037,Micropolitan,0
+01039,Outside CBSA,0
+01041,Outside CBSA,0
+01043,Micropolitan,0
+01045,Micropolitan,0
+01047,Micropolitan,0
+01049,Micropolitan,0
+01051,Metropolitan,1
+01053,Outside CBSA,0
+01055,Metropolitan,1
+01057,Outside CBSA,0
+01059,Micropolitan,0
+01061,Metropolitan,1
+01063,Metropolitan,1
+01065,Metropolitan,1
+01067,Metropolitan,1
+01069,Metropolitan,1
+01071,Micropolitan,0
+01073,Metropolitan,1
+01075,Outside CBSA,0
+01077,Metropolitan,1
+01079,Metropolitan,1
+01081,Metropolitan,1
+01083,Metropolitan,1
+01085,Metropolitan,1
+01087,Metropolitan,1
+01089,Metropolitan,1
+01091,Outside CBSA,0
+01093,Outside CBSA,0
+01095,Micropolitan,0
+01097,Metropolitan,1
+01099,Outside CBSA,0
+01101,Metropolitan,1
+01103,Metropolitan,1
+01105,Outside CBSA,0
+01107,Metropolitan,1
+01109,Micropolitan,0
+01111,Outside CBSA,0
+01113,Metropolitan,1
+01115,Metropolitan,1
+01117,Metropolitan,1
+01119,Outside CBSA,0
+01121,Micropolitan,0
+01123,Micropolitan,0
+01125,Metropolitan,1
+01127,Metropolitan,1
+01129,Outside CBSA,0
+01131,Outside CBSA,0
+01133,Outside CBSA,0
+02013,Outside CBSA,0
+02016,Outside CBSA,0
+02020,Metropolitan,1
+02050,Outside CBSA,0
+02060,Outside CBSA,0
+02063,Outside CBSA,0
+02066,Outside CBSA,0
+02068,Outside CBSA,0
+02070,Outside CBSA,0
+02090,Metropolitan,1
+02100,Outside CBSA,0
+02105,Outside CBSA,0
+02110,Micropolitan,0
+02122,Outside CBSA,0
+02130,Micropolitan,0
+02150,Outside CBSA,0
+02158,Outside CBSA,0
+02164,Outside CBSA,0
+02170,Metropolitan,1
+02180,Outside CBSA,0
+02185,Outside CBSA,0
+02188,Outside CBSA,0
+02195,Outside CBSA,0
+02198,Outside CBSA,0
+02220,Outside CBSA,0
+02230,Outside CBSA,0
+02240,Outside CBSA,0
+02275,Outside CBSA,0
+02282,Outside CBSA,0
+02290,Outside CBSA,0
+04001,Outside CBSA,0
+04003,Metropolitan,1
+04005,Metropolitan,1
+04007,Micropolitan,0
+04009,Micropolitan,0
+04011,Outside CBSA,0
+04012,Outside CBSA,0
+04013,Metropolitan,1
+04015,Metropolitan,1
+04017,Micropolitan,0
+04019,Metropolitan,1
+04021,Metropolitan,1
+04023,Micropolitan,0
+04025,Metropolitan,1
+04027,Metropolitan,1
+05001,Outside CBSA,0
+05003,Outside CBSA,0
+05005,Micropolitan,0
+05007,Metropolitan,1
+05009,Micropolitan,0
+05011,Outside CBSA,0
+05013,Micropolitan,0
+05015,Outside CBSA,0
+05017,Outside CBSA,0
+05019,Micropolitan,0
+05021,Outside CBSA,0
+05023,Outside CBSA,0
+05025,Micropolitan,0
+05027,Micropolitan,0
+05029,Outside CBSA,0
+05031,Metropolitan,1
+05033,Metropolitan,1
+05035,Metropolitan,1
+05037,Outside CBSA,0
+05039,Outside CBSA,0
+05041,Outside CBSA,0
+05043,Outside CBSA,0
+05045,Metropolitan,1
+05047,Outside CBSA,0
+05049,Outside CBSA,0
+05051,Metropolitan,1
+05053,Metropolitan,1
+05055,Micropolitan,0
+05057,Outside CBSA,0
+05059,Micropolitan,0
+05061,Outside CBSA,0
+05063,Micropolitan,0
+05065,Outside CBSA,0
+05067,Outside CBSA,0
+05069,Micropolitan,0
+05071,Outside CBSA,0
+05073,Outside CBSA,0
+05075,Outside CBSA,0
+05077,Outside CBSA,0
+05079,Outside CBSA,0
+05081,Metropolitan,1
+05083,Outside CBSA,0
+05085,Metropolitan,1
+05087,Metropolitan,1
+05089,Outside CBSA,0
+05091,Metropolitan,1
+05093,Micropolitan,0
+05095,Outside CBSA,0
+05097,Outside CBSA,0
+05099,Outside CBSA,0
+05101,Micropolitan,0
+05103,Micropolitan,0
+05105,Metropolitan,1
+05107,Outside CBSA,0
+05109,Outside CBSA,0
+05111,Metropolitan,1
+05113,Outside CBSA,0
+05115,Micropolitan,0
+05117,Outside CBSA,0
+05119,Metropolitan,1
+05121,Outside CBSA,0
+05123,Micropolitan,0
+05125,Metropolitan,1
+05127,Outside CBSA,0
+05129,Outside CBSA,0
+05131,Metropolitan,1
+05133,Outside CBSA,0
+05135,Outside CBSA,0
+05137,Outside CBSA,0
+05139,Micropolitan,0
+05141,Outside CBSA,0
+05143,Metropolitan,1
+05145,Micropolitan,0
+05147,Outside CBSA,0
+05149,Micropolitan,0
+06001,Metropolitan,1
+06003,Micropolitan,0
+06005,Outside CBSA,0
+06007,Metropolitan,1
+06009,Outside CBSA,0
+06011,Outside CBSA,0
+06013,Metropolitan,1
+06015,Micropolitan,0
+06017,Metropolitan,1
+06019,Metropolitan,1
+06021,Outside CBSA,0
+06023,Micropolitan,0
+06025,Metropolitan,1
+06027,Micropolitan,0
+06029,Metropolitan,1
+06031,Metropolitan,1
+06033,Micropolitan,0
+06035,Micropolitan,0
+06037,Metropolitan,1
+06039,Metropolitan,1
+06041,Metropolitan,1
+06043,Outside CBSA,0
+06045,Micropolitan,0
+06047,Metropolitan,1
+06049,Outside CBSA,0
+06051,Outside CBSA,0
+06053,Metropolitan,1
+06055,Metropolitan,1
+06057,Micropolitan,0
+06059,Metropolitan,1
+06061,Metropolitan,1
+06063,Outside CBSA,0
+06065,Metropolitan,1
+06067,Metropolitan,1
+06069,Metropolitan,1
+06071,Metropolitan,1
+06073,Metropolitan,1
+06075,Metropolitan,1
+06077,Metropolitan,1
+06079,Metropolitan,1
+06081,Metropolitan,1
+06083,Metropolitan,1
+06085,Metropolitan,1
+06087,Metropolitan,1
+06089,Metropolitan,1
+06091,Outside CBSA,0
+06093,Outside CBSA,0
+06095,Metropolitan,1
+06097,Metropolitan,1
+06099,Metropolitan,1
+06101,Metropolitan,1
+06103,Micropolitan,0
+06105,Outside CBSA,0
+06107,Metropolitan,1
+06109,Micropolitan,0
+06111,Metropolitan,1
+06113,Metropolitan,1
+06115,Metropolitan,1
+08001,Metropolitan,1
+08003,Micropolitan,0
+08005,Metropolitan,1
+08007,Outside CBSA,0
+08009,Outside CBSA,0
+08011,Outside CBSA,0
+08013,Metropolitan,1
+08014,Metropolitan,1
+08015,Outside CBSA,0
+08017,Outside CBSA,0
+08019,Metropolitan,1
+08021,Micropolitan,0
+08023,Micropolitan,0
+08025,Outside CBSA,0
+08027,Outside CBSA,0
+08029,Outside CBSA,0
+08031,Metropolitan,1
+08033,Outside CBSA,0
+08035,Metropolitan,1
+08037,Micropolitan,0
+08039,Metropolitan,1
+08041,Metropolitan,1
+08043,Micropolitan,0
+08045,Micropolitan,0
+08047,Metropolitan,1
+08049,Outside CBSA,0
+08051,Outside CBSA,0
+08053,Outside CBSA,0
+08055,Outside CBSA,0
+08057,Outside CBSA,0
+08059,Metropolitan,1
+08061,Outside CBSA,0
+08063,Outside CBSA,0
+08065,Micropolitan,0
+08067,Micropolitan,0
+08069,Metropolitan,1
+08071,Outside CBSA,0
+08073,Outside CBSA,0
+08075,Micropolitan,0
+08077,Metropolitan,1
+08079,Outside CBSA,0
+08081,Micropolitan,0
+08083,Outside CBSA,0
+08085,Micropolitan,0
+08087,Micropolitan,0
+08089,Outside CBSA,0
+08091,Outside CBSA,0
+08093,Metropolitan,1
+08095,Outside CBSA,0
+08097,Micropolitan,0
+08099,Outside CBSA,0
+08101,Metropolitan,1
+08103,Outside CBSA,0
+08105,Outside CBSA,0
+08107,Micropolitan,0
+08109,Outside CBSA,0
+08111,Outside CBSA,0
+08113,Outside CBSA,0
+08115,Outside CBSA,0
+08117,Micropolitan,0
+08119,Metropolitan,1
+08121,Outside CBSA,0
+08123,Metropolitan,1
+08125,Outside CBSA,0
+09110,Metropolitan,1
+09120,Metropolitan,1
+09130,Metropolitan,1
+09140,Metropolitan,1
+09150,Micropolitan,0
+09160,Micropolitan,0
+09170,Metropolitan,1
+09180,Metropolitan,1
+09190,Metropolitan,1
+10001,Metropolitan,1
+10003,Metropolitan,1
+10005,Micropolitan,0
+11001,Metropolitan,1
+12001,Metropolitan,1
+12003,Metropolitan,1
+12005,Metropolitan,1
+12007,Outside CBSA,0
+12009,Metropolitan,1
+12011,Metropolitan,1
+12013,Outside CBSA,0
+12015,Metropolitan,1
+12017,Metropolitan,1
+12019,Metropolitan,1
+12021,Metropolitan,1
+12023,Micropolitan,0
+12027,Micropolitan,0
+12029,Outside CBSA,0
+12031,Metropolitan,1
+12033,Metropolitan,1
+12035,Metropolitan,1
+12037,Outside CBSA,0
+12039,Metropolitan,1
+12041,Metropolitan,1
+12043,Micropolitan,0
+12045,Outside CBSA,0
+12047,Outside CBSA,0
+12049,Outside CBSA,0
+12051,Micropolitan,0
+12053,Metropolitan,1
+12055,Metropolitan,1
+12057,Metropolitan,1
+12059,Outside CBSA,0
+12061,Metropolitan,1
+12063,Outside CBSA,0
+12065,Metropolitan,1
+12067,Outside CBSA,0
+12069,Metropolitan,1
+12071,Metropolitan,1
+12073,Metropolitan,1
+12075,Metropolitan,1
+12077,Outside CBSA,0
+12079,Outside CBSA,0
+12081,Metropolitan,1
+12083,Metropolitan,1
+12085,Metropolitan,1
+12086,Metropolitan,1
+12087,Micropolitan,0
+12089,Metropolitan,1
+12091,Metropolitan,1
+12093,Micropolitan,0
+12095,Metropolitan,1
+12097,Metropolitan,1
+12099,Metropolitan,1
+12101,Metropolitan,1
+12103,Metropolitan,1
+12105,Metropolitan,1
+12107,Micropolitan,0
+12109,Metropolitan,1
+12111,Metropolitan,1
+12113,Metropolitan,1
+12115,Metropolitan,1
+12117,Metropolitan,1
+12119,Metropolitan,1
+12121,Outside CBSA,0
+12123,Outside CBSA,0
+12125,Outside CBSA,0
+12127,Metropolitan,1
+12129,Metropolitan,1
+12131,Metropolitan,1
+12133,Metropolitan,1
+13001,Outside CBSA,0
+13003,Micropolitan,0
+13005,Outside CBSA,0
+13007,Outside CBSA,0
+13009,Micropolitan,0
+13011,Outside CBSA,0
+13013,Metropolitan,1
+13015,Metropolitan,1
+13017,Micropolitan,0
+13019,Outside CBSA,0
+13021,Metropolitan,1
+13023,Outside CBSA,0
+13025,Metropolitan,1
+13027,Metropolitan,1
+13029,Metropolitan,1
+13031,Micropolitan,0
+13033,Metropolitan,1
+13035,Metropolitan,1
+13037,Outside CBSA,0
+13039,Micropolitan,0
+13043,Outside CBSA,0
+13045,Metropolitan,1
+13047,Metropolitan,1
+13049,Outside CBSA,0
+13051,Metropolitan,1
+13053,Metropolitan,1
+13055,Micropolitan,0
+13057,Metropolitan,1
+13059,Metropolitan,1
+13061,Outside CBSA,0
+13063,Metropolitan,1
+13065,Outside CBSA,0
+13067,Metropolitan,1
+13069,Micropolitan,0
+13071,Micropolitan,0
+13073,Metropolitan,1
+13075,Outside CBSA,0
+13077,Metropolitan,1
+13079,Metropolitan,1
+13081,Micropolitan,0
+13083,Metropolitan,1
+13085,Metropolitan,1
+13087,Micropolitan,0
+13089,Metropolitan,1
+13091,Outside CBSA,0
+13093,Outside CBSA,0
+13095,Metropolitan,1
+13097,Metropolitan,1
+13099,Outside CBSA,0
+13101,Metropolitan,1
+13103,Metropolitan,1
+13105,Outside CBSA,0
+13107,Outside CBSA,0
+13109,Micropolitan,0
+13111,Outside CBSA,0
+13113,Metropolitan,1
+13115,Metropolitan,1
+13117,Metropolitan,1
+13119,Outside CBSA,0
+13121,Metropolitan,1
+13123,Outside CBSA,0
+13125,Outside CBSA,0
+13127,Metropolitan,1
+13129,Micropolitan,0
+13131,Micropolitan,0
+13133,Outside CBSA,0
+13135,Metropolitan,1
+13137,Micropolitan,0
+13139,Metropolitan,1
+13141,Outside CBSA,0
+13143,Metropolitan,1
+13145,Metropolitan,1
+13147,Outside CBSA,0
+13149,Metropolitan,1
+13151,Metropolitan,1
+13153,Metropolitan,1
+13155,Outside CBSA,0
+13157,Micropolitan,0
+13159,Metropolitan,1
+13161,Outside CBSA,0
+13163,Outside CBSA,0
+13165,Outside CBSA,0
+13167,Micropolitan,0
+13169,Metropolitan,1
+13171,Outside CBSA,0
+13173,Metropolitan,1
+13175,Micropolitan,0
+13177,Metropolitan,1
+13179,Metropolitan,1
+13181,Metropolitan,1
+13183,Metropolitan,1
+13185,Metropolitan,1
+13187,Metropolitan,1
+13189,Metropolitan,1
+13191,Metropolitan,1
+13193,Outside CBSA,0
+13195,Metropolitan,1
+13197,Metropolitan,1
+13199,Metropolitan,1
+13201,Outside CBSA,0
+13205,Outside CBSA,0
+13207,Metropolitan,1
+13209,Micropolitan,0
+13211,Metropolitan,1
+13213,Metropolitan,1
+13215,Metropolitan,1
+13217,Metropolitan,1
+13219,Metropolitan,1
+13221,Metropolitan,1
+13223,Metropolitan,1
+13225,Metropolitan,1
+13227,Metropolitan,1
+13229,Micropolitan,0
+13231,Metropolitan,1
+13233,Micropolitan,0
+13235,Outside CBSA,0
+13237,Outside CBSA,0
+13239,Micropolitan,0
+13241,Outside CBSA,0
+13243,Outside CBSA,0
+13245,Metropolitan,1
+13247,Metropolitan,1
+13249,Micropolitan,0
+13251,Outside CBSA,0
+13253,Outside CBSA,0
+13255,Metropolitan,1
+13257,Micropolitan,0
+13259,Metropolitan,1
+13261,Micropolitan,0
+13263,Metropolitan,1
+13265,Outside CBSA,0
+13267,Outside CBSA,0
+13269,Outside CBSA,0
+13271,Outside CBSA,0
+13273,Metropolitan,1
+13275,Micropolitan,0
+13277,Micropolitan,0
+13279,Micropolitan,0
+13281,Outside CBSA,0
+13283,Outside CBSA,0
+13285,Micropolitan,0
+13287,Micropolitan,0
+13289,Metropolitan,1
+13291,Outside CBSA,0
+13293,Micropolitan,0
+13295,Metropolitan,1
+13297,Metropolitan,1
+13299,Micropolitan,0
+13301,Outside CBSA,0
+13303,Outside CBSA,0
+13305,Micropolitan,0
+13307,Outside CBSA,0
+13309,Outside CBSA,0
+13311,Outside CBSA,0
+13313,Metropolitan,1
+13315,Outside CBSA,0
+13317,Outside CBSA,0
+13319,Outside CBSA,0
+13321,Metropolitan,1
+15001,Micropolitan,0
+15003,Metropolitan,1
+15005,Metropolitan,1
+15007,Micropolitan,0
+15009,Metropolitan,1
+16001,Metropolitan,1
+16003,Outside CBSA,0
+16005,Metropolitan,1
+16007,Outside CBSA,0
+16009,Outside CBSA,0
+16011,Micropolitan,0
+16013,Micropolitan,0
+16015,Metropolitan,1
+16017,Micropolitan,0
+16019,Metropolitan,1
+16021,Outside CBSA,0
+16023,Metropolitan,1
+16025,Micropolitan,0
+16027,Metropolitan,1
+16029,Outside CBSA,0
+16031,Micropolitan,0
+16033,Outside CBSA,0
+16035,Outside CBSA,0
+16037,Outside CBSA,0
+16039,Micropolitan,0
+16041,Metropolitan,1
+16043,Micropolitan,0
+16045,Metropolitan,1
+16047,Outside CBSA,0
+16049,Outside CBSA,0
+16051,Metropolitan,1
+16053,Metropolitan,1
+16055,Metropolitan,1
+16057,Micropolitan,0
+16059,Outside CBSA,0
+16061,Outside CBSA,0
+16063,Micropolitan,0
+16065,Micropolitan,0
+16067,Micropolitan,0
+16069,Metropolitan,1
+16071,Micropolitan,0
+16073,Metropolitan,1
+16075,Micropolitan,0
+16077,Outside CBSA,0
+16079,Outside CBSA,0
+16081,Micropolitan,0
+16083,Metropolitan,1
+16085,Outside CBSA,0
+16087,Outside CBSA,0
+17001,Micropolitan,0
+17003,Metropolitan,1
+17005,Metropolitan,1
+17007,Metropolitan,1
+17009,Outside CBSA,0
+17011,Micropolitan,0
+17013,Metropolitan,1
+17015,Outside CBSA,0
+17017,Outside CBSA,0
+17019,Metropolitan,1
+17021,Micropolitan,0
+17023,Outside CBSA,0
+17025,Outside CBSA,0
+17027,Metropolitan,1
+17029,Micropolitan,0
+17031,Metropolitan,1
+17033,Outside CBSA,0
+17035,Micropolitan,0
+17037,Metropolitan,1
+17039,Outside CBSA,0
+17041,Outside CBSA,0
+17043,Metropolitan,1
+17045,Outside CBSA,0
+17047,Outside CBSA,0
+17049,Micropolitan,0
+17051,Outside CBSA,0
+17053,Metropolitan,1
+17055,Outside CBSA,0
+17057,Micropolitan,0
+17059,Outside CBSA,0
+17061,Outside CBSA,0
+17063,Metropolitan,1
+17065,Outside CBSA,0
+17067,Outside CBSA,0
+17069,Outside CBSA,0
+17071,Micropolitan,0
+17073,Metropolitan,1
+17075,Outside CBSA,0
+17077,Micropolitan,0
+17079,Outside CBSA,0
+17081,Micropolitan,0
+17083,Metropolitan,1
+17085,Outside CBSA,0
+17087,Outside CBSA,0
+17089,Metropolitan,1
+17091,Metropolitan,1
+17093,Metropolitan,1
+17095,Micropolitan,0
+17097,Metropolitan,1
+17099,Micropolitan,0
+17101,Outside CBSA,0
+17103,Micropolitan,0
+17105,Micropolitan,0
+17107,Micropolitan,0
+17109,Micropolitan,0
+17111,Metropolitan,1
+17113,Metropolitan,1
+17115,Metropolitan,1
+17117,Metropolitan,1
+17119,Metropolitan,1
+17121,Micropolitan,0
+17123,Metropolitan,1
+17125,Outside CBSA,0
+17127,Metropolitan,1
+17129,Metropolitan,1
+17131,Metropolitan,1
+17133,Metropolitan,1
+17135,Outside CBSA,0
+17137,Micropolitan,0
+17139,Outside CBSA,0
+17141,Micropolitan,0
+17143,Metropolitan,1
+17145,Outside CBSA,0
+17147,Metropolitan,1
+17149,Outside CBSA,0
+17151,Outside CBSA,0
+17153,Outside CBSA,0
+17155,Micropolitan,0
+17157,Outside CBSA,0
+17159,Outside CBSA,0
+17161,Metropolitan,1
+17163,Metropolitan,1
+17165,Outside CBSA,0
+17167,Metropolitan,1
+17169,Outside CBSA,0
+17171,Micropolitan,0
+17173,Outside CBSA,0
+17175,Metropolitan,1
+17177,Micropolitan,0
+17179,Metropolitan,1
+17181,Outside CBSA,0
+17183,Micropolitan,0
+17185,Outside CBSA,0
+17187,Outside CBSA,0
+17189,Outside CBSA,0
+17191,Outside CBSA,0
+17193,Outside CBSA,0
+17195,Micropolitan,0
+17197,Metropolitan,1
+17199,Micropolitan,0
+17201,Metropolitan,1
+17203,Metropolitan,1
+18001,Micropolitan,0
+18003,Metropolitan,1
+18005,Metropolitan,1
+18007,Metropolitan,1
+18009,Outside CBSA,0
+18011,Metropolitan,1
+18013,Metropolitan,1
+18015,Metropolitan,1
+18017,Micropolitan,0
+18019,Metropolitan,1
+18021,Metropolitan,1
+18023,Micropolitan,0
+18025,Outside CBSA,0
+18027,Micropolitan,0
+18029,Metropolitan,1
+18031,Micropolitan,0
+18033,Micropolitan,0
+18035,Metropolitan,1
+18037,Micropolitan,0
+18039,Metropolitan,1
+18041,Micropolitan,0
+18043,Metropolitan,1
+18045,Outside CBSA,0
+18047,Metropolitan,1
+18049,Outside CBSA,0
+18051,Outside CBSA,0
+18053,Micropolitan,0
+18055,Outside CBSA,0
+18057,Metropolitan,1
+18059,Metropolitan,1
+18061,Metropolitan,1
+18063,Metropolitan,1
+18065,Micropolitan,0
+18067,Metropolitan,1
+18069,Micropolitan,0
+18071,Micropolitan,0
+18073,Metropolitan,1
+18075,Outside CBSA,0
+18077,Micropolitan,0
+18079,Outside CBSA,0
+18081,Metropolitan,1
+18083,Micropolitan,0
+18085,Micropolitan,0
+18087,Outside CBSA,0
+18089,Metropolitan,1
+18091,Metropolitan,1
+18093,Micropolitan,0
+18095,Metropolitan,1
+18097,Metropolitan,1
+18099,Micropolitan,0
+18101,Outside CBSA,0
+18103,Micropolitan,0
+18105,Metropolitan,1
+18107,Micropolitan,0
+18109,Metropolitan,1
+18111,Metropolitan,1
+18113,Micropolitan,0
+18115,Metropolitan,1
+18117,Outside CBSA,0
+18119,Metropolitan,1
+18121,Outside CBSA,0
+18123,Outside CBSA,0
+18125,Outside CBSA,0
+18127,Metropolitan,1
+18129,Metropolitan,1
+18131,Outside CBSA,0
+18133,Micropolitan,0
+18135,Outside CBSA,0
+18137,Outside CBSA,0
+18139,Outside CBSA,0
+18141,Metropolitan,1
+18143,Outside CBSA,0
+18145,Metropolitan,1
+18147,Outside CBSA,0
+18149,Outside CBSA,0
+18151,Micropolitan,0
+18153,Metropolitan,1
+18155,Outside CBSA,0
+18157,Metropolitan,1
+18159,Metropolitan,1
+18161,Outside CBSA,0
+18163,Metropolitan,1
+18165,Metropolitan,1
+18167,Metropolitan,1
+18169,Micropolitan,0
+18171,Metropolitan,1
+18173,Metropolitan,1
+18175,Metropolitan,1
+18177,Micropolitan,0
+18179,Metropolitan,1
+18181,Micropolitan,0
+18183,Metropolitan,1
+19001,Outside CBSA,0
+19003,Outside CBSA,0
+19005,Outside CBSA,0
+19007,Outside CBSA,0
+19009,Outside CBSA,0
+19011,Metropolitan,1
+19013,Metropolitan,1
+19015,Metropolitan,1
+19017,Metropolitan,1
+19019,Outside CBSA,0
+19021,Micropolitan,0
+19023,Outside CBSA,0
+19025,Outside CBSA,0
+19027,Micropolitan,0
+19029,Outside CBSA,0
+19031,Outside CBSA,0
+19033,Micropolitan,0
+19035,Outside CBSA,0
+19037,Outside CBSA,0
+19039,Outside CBSA,0
+19041,Micropolitan,0
+19043,Outside CBSA,0
+19045,Micropolitan,0
+19047,Outside CBSA,0
+19049,Metropolitan,1
+19051,Outside CBSA,0
+19053,Outside CBSA,0
+19055,Outside CBSA,0
+19057,Micropolitan,0
+19059,Micropolitan,0
+19061,Metropolitan,1
+19063,Outside CBSA,0
+19065,Outside CBSA,0
+19067,Outside CBSA,0
+19069,Outside CBSA,0
+19071,Outside CBSA,0
+19073,Outside CBSA,0
+19075,Metropolitan,1
+19077,Metropolitan,1
+19079,Outside CBSA,0
+19081,Outside CBSA,0
+19083,Outside CBSA,0
+19085,Metropolitan,1
+19087,Outside CBSA,0
+19089,Outside CBSA,0
+19091,Outside CBSA,0
+19093,Outside CBSA,0
+19095,Outside CBSA,0
+19097,Outside CBSA,0
+19099,Metropolitan,1
+19101,Outside CBSA,0
+19103,Metropolitan,1
+19105,Metropolitan,1
+19107,Outside CBSA,0
+19109,Outside CBSA,0
+19111,Micropolitan,0
+19113,Metropolitan,1
+19115,Outside CBSA,0
+19117,Outside CBSA,0
+19119,Outside CBSA,0
+19121,Metropolitan,1
+19123,Micropolitan,0
+19125,Micropolitan,0
+19127,Micropolitan,0
+19129,Metropolitan,1
+19131,Outside CBSA,0
+19133,Outside CBSA,0
+19135,Outside CBSA,0
+19137,Outside CBSA,0
+19139,Micropolitan,0
+19141,Outside CBSA,0
+19143,Outside CBSA,0
+19145,Outside CBSA,0
+19147,Outside CBSA,0
+19149,Micropolitan,0
+19151,Outside CBSA,0
+19153,Metropolitan,1
+19155,Metropolitan,1
+19157,Outside CBSA,0
+19159,Outside CBSA,0
+19161,Outside CBSA,0
+19163,Metropolitan,1
+19165,Outside CBSA,0
+19167,Outside CBSA,0
+19169,Metropolitan,1
+19171,Outside CBSA,0
+19173,Outside CBSA,0
+19175,Outside CBSA,0
+19177,Outside CBSA,0
+19179,Micropolitan,0
+19181,Metropolitan,1
+19183,Metropolitan,1
+19185,Outside CBSA,0
+19187,Micropolitan,0
+19189,Outside CBSA,0
+19191,Outside CBSA,0
+19193,Metropolitan,1
+19195,Micropolitan,0
+19197,Outside CBSA,0
+20001,Outside CBSA,0
+20003,Outside CBSA,0
+20005,Micropolitan,0
+20007,Outside CBSA,0
+20009,Micropolitan,0
+20011,Outside CBSA,0
+20013,Outside CBSA,0
+20015,Metropolitan,1
+20017,Micropolitan,0
+20019,Outside CBSA,0
+20021,Metropolitan,1
+20023,Outside CBSA,0
+20025,Outside CBSA,0
+20027,Outside CBSA,0
+20029,Outside CBSA,0
+20031,Outside CBSA,0
+20033,Outside CBSA,0
+20035,Micropolitan,0
+20037,Micropolitan,0
+20039,Outside CBSA,0
+20041,Outside CBSA,0
+20043,Metropolitan,1
+20045,Metropolitan,1
+20047,Outside CBSA,0
+20049,Outside CBSA,0
+20051,Micropolitan,0
+20053,Outside CBSA,0
+20055,Micropolitan,0
+20057,Micropolitan,0
+20059,Micropolitan,0
+20061,Metropolitan,1
+20063,Outside CBSA,0
+20065,Outside CBSA,0
+20067,Outside CBSA,0
+20069,Outside CBSA,0
+20071,Outside CBSA,0
+20073,Outside CBSA,0
+20075,Outside CBSA,0
+20077,Outside CBSA,0
+20079,Metropolitan,1
+20081,Outside CBSA,0
+20083,Outside CBSA,0
+20085,Metropolitan,1
+20087,Metropolitan,1
+20089,Outside CBSA,0
+20091,Metropolitan,1
+20093,Outside CBSA,0
+20095,Outside CBSA,0
+20097,Outside CBSA,0
+20099,Outside CBSA,0
+20101,Outside CBSA,0
+20103,Metropolitan,1
+20105,Outside CBSA,0
+20107,Metropolitan,1
+20109,Outside CBSA,0
+20111,Micropolitan,0
+20113,Micropolitan,0
+20115,Outside CBSA,0
+20117,Outside CBSA,0
+20119,Outside CBSA,0
+20121,Metropolitan,1
+20123,Outside CBSA,0
+20125,Outside CBSA,0
+20127,Outside CBSA,0
+20129,Outside CBSA,0
+20131,Outside CBSA,0
+20133,Outside CBSA,0
+20135,Outside CBSA,0
+20137,Outside CBSA,0
+20139,Metropolitan,1
+20141,Outside CBSA,0
+20143,Micropolitan,0
+20145,Outside CBSA,0
+20147,Outside CBSA,0
+20149,Metropolitan,1
+20151,Outside CBSA,0
+20153,Outside CBSA,0
+20155,Micropolitan,0
+20157,Outside CBSA,0
+20159,Outside CBSA,0
+20161,Metropolitan,1
+20163,Outside CBSA,0
+20165,Outside CBSA,0
+20167,Outside CBSA,0
+20169,Micropolitan,0
+20171,Outside CBSA,0
+20173,Metropolitan,1
+20175,Micropolitan,0
+20177,Metropolitan,1
+20179,Outside CBSA,0
+20181,Outside CBSA,0
+20183,Outside CBSA,0
+20185,Outside CBSA,0
+20187,Outside CBSA,0
+20189,Outside CBSA,0
+20191,Metropolitan,1
+20193,Outside CBSA,0
+20195,Outside CBSA,0
+20197,Metropolitan,1
+20199,Outside CBSA,0
+20201,Outside CBSA,0
+20203,Outside CBSA,0
+20205,Outside CBSA,0
+20207,Outside CBSA,0
+20209,Metropolitan,1
+21001,Outside CBSA,0
+21003,Metropolitan,1
+21005,Micropolitan,0
+21007,Metropolitan,1
+21009,Micropolitan,0
+21011,Micropolitan,0
+21013,Micropolitan,0
+21015,Metropolitan,1
+21017,Metropolitan,1
+21019,Metropolitan,1
+21021,Micropolitan,0
+21023,Metropolitan,1
+21025,Outside CBSA,0
+21027,Outside CBSA,0
+21029,Metropolitan,1
+21031,Metropolitan,1
+21033,Outside CBSA,0
+21035,Micropolitan,0
+21037,Metropolitan,1
+21039,Metropolitan,1
+21041,Outside CBSA,0
+21043,Metropolitan,1
+21045,Outside CBSA,0
+21047,Metropolitan,1
+21049,Metropolitan,1
+21051,Micropolitan,0
+21053,Outside CBSA,0
+21055,Outside CBSA,0
+21057,Outside CBSA,0
+21059,Metropolitan,1
+21061,Metropolitan,1
+21063,Outside CBSA,0
+21065,Micropolitan,0
+21067,Metropolitan,1
+21069,Outside CBSA,0
+21071,Micropolitan,0
+21073,Micropolitan,0
+21075,Outside CBSA,0
+21077,Metropolitan,1
+21079,Outside CBSA,0
+21081,Metropolitan,1
+21083,Micropolitan,0
+21085,Outside CBSA,0
+21087,Micropolitan,0
+21089,Metropolitan,1
+21091,Outside CBSA,0
+21093,Metropolitan,1
+21095,Outside CBSA,0
+21097,Outside CBSA,0
+21099,Outside CBSA,0
+21101,Micropolitan,0
+21103,Metropolitan,1
+21105,Outside CBSA,0
+21107,Micropolitan,0
+21109,Outside CBSA,0
+21111,Metropolitan,1
+21113,Metropolitan,1
+21115,Outside CBSA,0
+21117,Metropolitan,1
+21119,Outside CBSA,0
+21121,Micropolitan,0
+21123,Metropolitan,1
+21125,Micropolitan,0
+21127,Metropolitan,1
+21129,Outside CBSA,0
+21131,Outside CBSA,0
+21133,Outside CBSA,0
+21135,Outside CBSA,0
+21137,Micropolitan,0
+21139,Metropolitan,1
+21141,Outside CBSA,0
+21143,Outside CBSA,0
+21145,Metropolitan,1
+21147,Outside CBSA,0
+21149,Metropolitan,1
+21151,Micropolitan,0
+21153,Outside CBSA,0
+21155,Outside CBSA,0
+21157,Outside CBSA,0
+21159,Outside CBSA,0
+21161,Outside CBSA,0
+21163,Metropolitan,1
+21165,Micropolitan,0
+21167,Outside CBSA,0
+21169,Micropolitan,0
+21171,Outside CBSA,0
+21173,Micropolitan,0
+21175,Outside CBSA,0
+21177,Outside CBSA,0
+21179,Metropolitan,1
+21181,Outside CBSA,0
+21183,Outside CBSA,0
+21185,Metropolitan,1
+21187,Outside CBSA,0
+21189,Outside CBSA,0
+21191,Metropolitan,1
+21193,Outside CBSA,0
+21195,Micropolitan,0
+21197,Outside CBSA,0
+21199,Micropolitan,0
+21201,Outside CBSA,0
+21203,Micropolitan,0
+21205,Outside CBSA,0
+21207,Outside CBSA,0
+21209,Metropolitan,1
+21211,Metropolitan,1
+21213,Micropolitan,0
+21215,Metropolitan,1
+21217,Micropolitan,0
+21219,Outside CBSA,0
+21221,Metropolitan,1
+21223,Outside CBSA,0
+21225,Outside CBSA,0
+21227,Metropolitan,1
+21229,Outside CBSA,0
+21231,Outside CBSA,0
+21233,Micropolitan,0
+21235,Micropolitan,0
+21237,Outside CBSA,0
+21239,Metropolitan,1
+22001,Metropolitan,1
+22003,Outside CBSA,0
+22005,Metropolitan,1
+22007,Metropolitan,1
+22009,Outside CBSA,0
+22011,Micropolitan,0
+22013,Outside CBSA,0
+22015,Metropolitan,1
+22017,Metropolitan,1
+22019,Metropolitan,1
+22021,Outside CBSA,0
+22023,Metropolitan,1
+22025,Outside CBSA,0
+22027,Outside CBSA,0
+22029,Micropolitan,0
+22031,Metropolitan,1
+22033,Metropolitan,1
+22035,Outside CBSA,0
+22037,Metropolitan,1
+22039,Outside CBSA,0
+22041,Outside CBSA,0
+22043,Metropolitan,1
+22045,Micropolitan,0
+22047,Metropolitan,1
+22049,Outside CBSA,0
+22051,Metropolitan,1
+22053,Metropolitan,1
+22055,Metropolitan,1
+22057,Metropolitan,1
+22059,Outside CBSA,0
+22061,Micropolitan,0
+22063,Metropolitan,1
+22065,Outside CBSA,0
+22067,Metropolitan,1
+22069,Micropolitan,0
+22071,Metropolitan,1
+22073,Metropolitan,1
+22075,Metropolitan,1
+22077,Metropolitan,1
+22079,Metropolitan,1
+22081,Outside CBSA,0
+22083,Metropolitan,1
+22085,Outside CBSA,0
+22087,Metropolitan,1
+22089,Metropolitan,1
+22091,Metropolitan,1
+22093,Metropolitan,1
+22095,Metropolitan,1
+22097,Micropolitan,0
+22099,Metropolitan,1
+22101,Micropolitan,0
+22103,Metropolitan,1
+22105,Metropolitan,1
+22107,Outside CBSA,0
+22109,Metropolitan,1
+22111,Metropolitan,1
+22113,Metropolitan,1
+22115,Outside CBSA,0
+22117,Micropolitan,0
+22119,Micropolitan,0
+22121,Metropolitan,1
+22123,Outside CBSA,0
+22125,Metropolitan,1
+22127,Outside CBSA,0
+23001,Metropolitan,1
+23003,Outside CBSA,0
+23005,Metropolitan,1
+23007,Outside CBSA,0
+23009,Outside CBSA,0
+23011,Micropolitan,0
+23013,Outside CBSA,0
+23015,Outside CBSA,0
+23017,Outside CBSA,0
+23019,Metropolitan,1
+23021,Outside CBSA,0
+23023,Metropolitan,1
+23025,Outside CBSA,0
+23027,Outside CBSA,0
+23029,Outside CBSA,0
+23031,Metropolitan,1
+24001,Micropolitan,0
+24003,Metropolitan,1
+24005,Metropolitan,1
+24009,Metropolitan,1
+24011,Outside CBSA,0
+24013,Metropolitan,1
+24015,Metropolitan,1
+24017,Metropolitan,1
+24019,Micropolitan,0
+24021,Metropolitan,1
+24023,Outside CBSA,0
+24025,Metropolitan,1
+24027,Metropolitan,1
+24029,Outside CBSA,0
+24031,Metropolitan,1
+24033,Metropolitan,1
+24035,Metropolitan,1
+24037,Metropolitan,1
+24039,Metropolitan,1
+24041,Micropolitan,0
+24043,Metropolitan,1
+24045,Metropolitan,1
+24047,Micropolitan,0
+24510,Metropolitan,1
+25001,Metropolitan,1
+25003,Metropolitan,1
+25005,Metropolitan,1
+25007,Micropolitan,0
+25009,Metropolitan,1
+25011,Micropolitan,0
+25013,Metropolitan,1
+25015,Metropolitan,1
+25017,Metropolitan,1
+25019,Micropolitan,0
+25021,Metropolitan,1
+25023,Metropolitan,1
+25025,Metropolitan,1
+25027,Metropolitan,1
+26001,Outside CBSA,0
+26003,Outside CBSA,0
+26005,Micropolitan,0
+26007,Micropolitan,0
+26009,Outside CBSA,0
+26011,Outside CBSA,0
+26013,Outside CBSA,0
+26015,Metropolitan,1
+26017,Metropolitan,1
+26019,Metropolitan,1
+26021,Metropolitan,1
+26023,Micropolitan,0
+26025,Metropolitan,1
+26027,Metropolitan,1
+26029,Outside CBSA,0
+26031,Outside CBSA,0
+26033,Micropolitan,0
+26035,Outside CBSA,0
+26037,Metropolitan,1
+26039,Outside CBSA,0
+26041,Micropolitan,0
+26043,Micropolitan,0
+26045,Metropolitan,1
+26047,Micropolitan,0
+26049,Metropolitan,1
+26051,Outside CBSA,0
+26053,Outside CBSA,0
+26055,Metropolitan,1
+26057,Micropolitan,0
+26059,Micropolitan,0
+26061,Micropolitan,0
+26063,Outside CBSA,0
+26065,Metropolitan,1
+26067,Metropolitan,1
+26069,Outside CBSA,0
+26071,Outside CBSA,0
+26073,Micropolitan,0
+26075,Metropolitan,1
+26077,Metropolitan,1
+26079,Metropolitan,1
+26081,Metropolitan,1
+26083,Micropolitan,0
+26085,Outside CBSA,0
+26087,Metropolitan,1
+26089,Metropolitan,1
+26091,Micropolitan,0
+26093,Metropolitan,1
+26095,Outside CBSA,0
+26097,Outside CBSA,0
+26099,Metropolitan,1
+26101,Outside CBSA,0
+26103,Micropolitan,0
+26105,Micropolitan,0
+26107,Micropolitan,0
+26109,Micropolitan,0
+26111,Metropolitan,1
+26113,Micropolitan,0
+26115,Metropolitan,1
+26117,Metropolitan,1
+26119,Outside CBSA,0
+26121,Metropolitan,1
+26123,Outside CBSA,0
+26125,Metropolitan,1
+26127,Outside CBSA,0
+26129,Outside CBSA,0
+26131,Outside CBSA,0
+26133,Outside CBSA,0
+26135,Outside CBSA,0
+26137,Outside CBSA,0
+26139,Metropolitan,1
+26141,Outside CBSA,0
+26143,Outside CBSA,0
+26145,Metropolitan,1
+26147,Metropolitan,1
+26149,Micropolitan,0
+26151,Outside CBSA,0
+26153,Outside CBSA,0
+26155,Micropolitan,0
+26157,Outside CBSA,0
+26159,Outside CBSA,0
+26161,Metropolitan,1
+26163,Metropolitan,1
+26165,Micropolitan,0
+27001,Outside CBSA,0
+27003,Metropolitan,1
+27005,Micropolitan,0
+27007,Micropolitan,0
+27009,Metropolitan,1
+27011,Outside CBSA,0
+27013,Metropolitan,1
+27015,Micropolitan,0
+27017,Metropolitan,1
+27019,Metropolitan,1
+27021,Micropolitan,0
+27023,Outside CBSA,0
+27025,Metropolitan,1
+27027,Metropolitan,1
+27029,Outside CBSA,0
+27031,Outside CBSA,0
+27033,Outside CBSA,0
+27035,Micropolitan,0
+27037,Metropolitan,1
+27039,Metropolitan,1
+27041,Micropolitan,0
+27043,Outside CBSA,0
+27045,Metropolitan,1
+27047,Micropolitan,0
+27049,Micropolitan,0
+27051,Outside CBSA,0
+27053,Metropolitan,1
+27055,Metropolitan,1
+27057,Outside CBSA,0
+27059,Metropolitan,1
+27061,Micropolitan,0
+27063,Outside CBSA,0
+27065,Outside CBSA,0
+27067,Micropolitan,0
+27069,Outside CBSA,0
+27071,Outside CBSA,0
+27073,Outside CBSA,0
+27075,Outside CBSA,0
+27077,Outside CBSA,0
+27079,Metropolitan,1
+27081,Outside CBSA,0
+27083,Micropolitan,0
+27085,Micropolitan,0
+27087,Outside CBSA,0
+27089,Outside CBSA,0
+27091,Micropolitan,0
+27093,Outside CBSA,0
+27095,Metropolitan,1
+27097,Outside CBSA,0
+27099,Micropolitan,0
+27101,Outside CBSA,0
+27103,Metropolitan,1
+27105,Micropolitan,0
+27107,Outside CBSA,0
+27109,Metropolitan,1
+27111,Micropolitan,0
+27113,Outside CBSA,0
+27115,Outside CBSA,0
+27117,Outside CBSA,0
+27119,Metropolitan,1
+27121,Outside CBSA,0
+27123,Metropolitan,1
+27125,Outside CBSA,0
+27127,Outside CBSA,0
+27129,Outside CBSA,0
+27131,Micropolitan,0
+27133,Metropolitan,1
+27135,Outside CBSA,0
+27137,Metropolitan,1
+27139,Metropolitan,1
+27141,Metropolitan,1
+27143,Outside CBSA,0
+27145,Metropolitan,1
+27147,Micropolitan,0
+27149,Outside CBSA,0
+27151,Outside CBSA,0
+27153,Outside CBSA,0
+27155,Outside CBSA,0
+27157,Metropolitan,1
+27159,Outside CBSA,0
+27161,Outside CBSA,0
+27163,Metropolitan,1
+27165,Outside CBSA,0
+27167,Micropolitan,0
+27169,Micropolitan,0
+27171,Metropolitan,1
+27173,Outside CBSA,0
+28001,Micropolitan,0
+28003,Micropolitan,0
+28005,Outside CBSA,0
+28007,Outside CBSA,0
+28009,Metropolitan,1
+28011,Micropolitan,0
+28013,Outside CBSA,0
+28015,Micropolitan,0
+28017,Outside CBSA,0
+28019,Outside CBSA,0
+28021,Outside CBSA,0
+28023,Micropolitan,0
+28025,Outside CBSA,0
+28027,Micropolitan,0
+28029,Metropolitan,1
+28031,Outside CBSA,0
+28033,Metropolitan,1
+28035,Metropolitan,1
+28037,Outside CBSA,0
+28039,Outside CBSA,0
+28041,Outside CBSA,0
+28043,Micropolitan,0
+28045,Metropolitan,1
+28047,Metropolitan,1
+28049,Metropolitan,1
+28051,Metropolitan,1
+28053,Outside CBSA,0
+28055,Outside CBSA,0
+28057,Micropolitan,0
+28059,Metropolitan,1
+28061,Micropolitan,0
+28063,Micropolitan,0
+28065,Outside CBSA,0
+28067,Micropolitan,0
+28069,Outside CBSA,0
+28071,Micropolitan,0
+28073,Metropolitan,1
+28075,Micropolitan,0
+28077,Outside CBSA,0
+28079,Outside CBSA,0
+28081,Micropolitan,0
+28083,Micropolitan,0
+28085,Micropolitan,0
+28087,Micropolitan,0
+28089,Metropolitan,1
+28091,Outside CBSA,0
+28093,Metropolitan,1
+28095,Outside CBSA,0
+28097,Micropolitan,0
+28099,Outside CBSA,0
+28101,Outside CBSA,0
+28103,Micropolitan,0
+28105,Micropolitan,0
+28107,Outside CBSA,0
+28109,Micropolitan,0
+28111,Metropolitan,1
+28113,Micropolitan,0
+28115,Outside CBSA,0
+28117,Micropolitan,0
+28119,Outside CBSA,0
+28121,Metropolitan,1
+28123,Metropolitan,1
+28125,Outside CBSA,0
+28127,Metropolitan,1
+28129,Outside CBSA,0
+28131,Metropolitan,1
+28133,Outside CBSA,0
+28135,Outside CBSA,0
+28137,Metropolitan,1
+28139,Outside CBSA,0
+28141,Outside CBSA,0
+28143,Metropolitan,1
+28145,Outside CBSA,0
+28147,Micropolitan,0
+28149,Micropolitan,0
+28151,Micropolitan,0
+28153,Outside CBSA,0
+28155,Micropolitan,0
+28157,Outside CBSA,0
+28159,Outside CBSA,0
+28161,Micropolitan,0
+28163,Metropolitan,1
+29001,Micropolitan,0
+29003,Metropolitan,1
+29005,Outside CBSA,0
+29007,Micropolitan,0
+29009,Outside CBSA,0
+29011,Outside CBSA,0
+29013,Metropolitan,1
+29015,Outside CBSA,0
+29017,Metropolitan,1
+29019,Metropolitan,1
+29021,Metropolitan,1
+29023,Micropolitan,0
+29025,Metropolitan,1
+29027,Metropolitan,1
+29029,Outside CBSA,0
+29031,Metropolitan,1
+29033,Outside CBSA,0
+29035,Outside CBSA,0
+29037,Metropolitan,1
+29039,Outside CBSA,0
+29041,Outside CBSA,0
+29043,Metropolitan,1
+29045,Outside CBSA,0
+29047,Metropolitan,1
+29049,Metropolitan,1
+29051,Metropolitan,1
+29053,Metropolitan,1
+29055,Outside CBSA,0
+29057,Outside CBSA,0
+29059,Metropolitan,1
+29061,Outside CBSA,0
+29063,Metropolitan,1
+29065,Outside CBSA,0
+29067,Outside CBSA,0
+29069,Micropolitan,0
+29071,Metropolitan,1
+29073,Outside CBSA,0
+29075,Outside CBSA,0
+29077,Metropolitan,1
+29079,Outside CBSA,0
+29081,Outside CBSA,0
+29083,Outside CBSA,0
+29085,Outside CBSA,0
+29087,Outside CBSA,0
+29089,Metropolitan,1
+29091,Micropolitan,0
+29093,Outside CBSA,0
+29095,Metropolitan,1
+29097,Metropolitan,1
+29099,Metropolitan,1
+29101,Micropolitan,0
+29103,Outside CBSA,0
+29105,Micropolitan,0
+29107,Metropolitan,1
+29109,Outside CBSA,0
+29111,Micropolitan,0
+29113,Metropolitan,1
+29115,Outside CBSA,0
+29117,Outside CBSA,0
+29119,Outside CBSA,0
+29121,Outside CBSA,0
+29123,Outside CBSA,0
+29125,Outside CBSA,0
+29127,Micropolitan,0
+29129,Outside CBSA,0
+29131,Outside CBSA,0
+29133,Micropolitan,0
+29135,Metropolitan,1
+29137,Outside CBSA,0
+29139,Outside CBSA,0
+29141,Outside CBSA,0
+29143,Outside CBSA,0
+29145,Metropolitan,1
+29147,Micropolitan,0
+29149,Outside CBSA,0
+29151,Metropolitan,1
+29153,Outside CBSA,0
+29155,Outside CBSA,0
+29157,Outside CBSA,0
+29159,Micropolitan,0
+29161,Micropolitan,0
+29163,Outside CBSA,0
+29165,Metropolitan,1
+29167,Metropolitan,1
+29169,Micropolitan,0
+29171,Outside CBSA,0
+29173,Micropolitan,0
+29175,Micropolitan,0
+29177,Metropolitan,1
+29179,Outside CBSA,0
+29181,Outside CBSA,0
+29183,Metropolitan,1
+29185,Outside CBSA,0
+29186,Outside CBSA,0
+29187,Micropolitan,0
+29189,Metropolitan,1
+29195,Micropolitan,0
+29197,Micropolitan,0
+29199,Outside CBSA,0
+29201,Micropolitan,0
+29203,Outside CBSA,0
+29205,Outside CBSA,0
+29207,Outside CBSA,0
+29209,Outside CBSA,0
+29211,Outside CBSA,0
+29213,Micropolitan,0
+29215,Outside CBSA,0
+29217,Outside CBSA,0
+29219,Metropolitan,1
+29221,Outside CBSA,0
+29223,Outside CBSA,0
+29225,Metropolitan,1
+29227,Outside CBSA,0
+29229,Outside CBSA,0
+29510,Metropolitan,1
+30001,Outside CBSA,0
+30003,Outside CBSA,0
+30005,Outside CBSA,0
+30007,Metropolitan,1
+30009,Metropolitan,1
+30011,Outside CBSA,0
+30013,Metropolitan,1
+30015,Outside CBSA,0
+30017,Outside CBSA,0
+30019,Outside CBSA,0
+30021,Outside CBSA,0
+30023,Outside CBSA,0
+30025,Outside CBSA,0
+30027,Outside CBSA,0
+30029,Micropolitan,0
+30031,Metropolitan,1
+30033,Outside CBSA,0
+30035,Outside CBSA,0
+30037,Outside CBSA,0
+30039,Outside CBSA,0
+30041,Outside CBSA,0
+30043,Metropolitan,1
+30045,Outside CBSA,0
+30047,Outside CBSA,0
+30049,Metropolitan,1
+30051,Outside CBSA,0
+30053,Outside CBSA,0
+30055,Outside CBSA,0
+30057,Outside CBSA,0
+30059,Outside CBSA,0
+30061,Metropolitan,1
+30063,Metropolitan,1
+30065,Outside CBSA,0
+30067,Outside CBSA,0
+30069,Outside CBSA,0
+30071,Outside CBSA,0
+30073,Outside CBSA,0
+30075,Outside CBSA,0
+30077,Outside CBSA,0
+30079,Outside CBSA,0
+30081,Outside CBSA,0
+30083,Outside CBSA,0
+30085,Outside CBSA,0
+30087,Outside CBSA,0
+30089,Outside CBSA,0
+30091,Outside CBSA,0
+30093,Micropolitan,0
+30095,Metropolitan,1
+30097,Outside CBSA,0
+30099,Outside CBSA,0
+30101,Outside CBSA,0
+30103,Outside CBSA,0
+30105,Outside CBSA,0
+30107,Outside CBSA,0
+30109,Outside CBSA,0
+30111,Metropolitan,1
+31001,Micropolitan,0
+31003,Outside CBSA,0
+31005,Outside CBSA,0
+31007,Micropolitan,0
+31009,Outside CBSA,0
+31011,Outside CBSA,0
+31013,Outside CBSA,0
+31015,Outside CBSA,0
+31017,Outside CBSA,0
+31019,Micropolitan,0
+31021,Outside CBSA,0
+31023,Outside CBSA,0
+31025,Metropolitan,1
+31027,Outside CBSA,0
+31029,Outside CBSA,0
+31031,Outside CBSA,0
+31033,Outside CBSA,0
+31035,Micropolitan,0
+31037,Micropolitan,0
+31039,Outside CBSA,0
+31041,Outside CBSA,0
+31043,Metropolitan,1
+31045,Outside CBSA,0
+31047,Micropolitan,0
+31049,Outside CBSA,0
+31051,Outside CBSA,0
+31053,Micropolitan,0
+31055,Metropolitan,1
+31057,Outside CBSA,0
+31059,Outside CBSA,0
+31061,Outside CBSA,0
+31063,Outside CBSA,0
+31065,Outside CBSA,0
+31067,Micropolitan,0
+31069,Outside CBSA,0
+31071,Outside CBSA,0
+31073,Micropolitan,0
+31075,Outside CBSA,0
+31077,Outside CBSA,0
+31079,Metropolitan,1
+31081,Outside CBSA,0
+31083,Outside CBSA,0
+31085,Outside CBSA,0
+31087,Outside CBSA,0
+31089,Outside CBSA,0
+31091,Outside CBSA,0
+31093,Metropolitan,1
+31095,Outside CBSA,0
+31097,Outside CBSA,0
+31099,Micropolitan,0
+31101,Outside CBSA,0
+31103,Outside CBSA,0
+31105,Outside CBSA,0
+31107,Outside CBSA,0
+31109,Metropolitan,1
+31111,Micropolitan,0
+31113,Micropolitan,0
+31115,Outside CBSA,0
+31117,Outside CBSA,0
+31119,Micropolitan,0
+31121,Metropolitan,1
+31123,Outside CBSA,0
+31125,Outside CBSA,0
+31127,Outside CBSA,0
+31129,Outside CBSA,0
+31131,Outside CBSA,0
+31133,Outside CBSA,0
+31135,Outside CBSA,0
+31137,Outside CBSA,0
+31139,Micropolitan,0
+31141,Micropolitan,0
+31143,Outside CBSA,0
+31145,Outside CBSA,0
+31147,Outside CBSA,0
+31149,Outside CBSA,0
+31151,Outside CBSA,0
+31153,Metropolitan,1
+31155,Metropolitan,1
+31157,Micropolitan,0
+31159,Metropolitan,1
+31161,Outside CBSA,0
+31163,Outside CBSA,0
+31165,Outside CBSA,0
+31167,Micropolitan,0
+31169,Outside CBSA,0
+31171,Outside CBSA,0
+31173,Outside CBSA,0
+31175,Outside CBSA,0
+31177,Metropolitan,1
+31179,Outside CBSA,0
+31181,Micropolitan,0
+31183,Outside CBSA,0
+31185,Outside CBSA,0
+32001,Micropolitan,0
+32003,Metropolitan,1
+32005,Micropolitan,0
+32007,Micropolitan,0
+32009,Outside CBSA,0
+32011,Micropolitan,0
+32013,Micropolitan,0
+32015,Outside CBSA,0
+32017,Outside CBSA,0
+32019,Metropolitan,1
+32021,Outside CBSA,0
+32023,Micropolitan,0
+32027,Outside CBSA,0
+32029,Metropolitan,1
+32031,Metropolitan,1
+32033,Outside CBSA,0
+32510,Metropolitan,1
+33001,Micropolitan,0
+33003,Outside CBSA,0
+33005,Micropolitan,0
+33007,Outside CBSA,0
+33009,Micropolitan,0
+33011,Metropolitan,1
+33013,Micropolitan,0
+33015,Metropolitan,1
+33017,Metropolitan,1
+33019,Micropolitan,0
+34001,Metropolitan,1
+34003,Metropolitan,1
+34005,Metropolitan,1
+34007,Metropolitan,1
+34009,Metropolitan,1
+34011,Metropolitan,1
+34013,Metropolitan,1
+34015,Metropolitan,1
+34017,Metropolitan,1
+34019,Metropolitan,1
+34021,Metropolitan,1
+34023,Metropolitan,1
+34025,Metropolitan,1
+34027,Metropolitan,1
+34029,Metropolitan,1
+34031,Metropolitan,1
+34033,Metropolitan,1
+34035,Metropolitan,1
+34037,Metropolitan,1
+34039,Metropolitan,1
+34041,Metropolitan,1
+35001,Metropolitan,1
+35003,Outside CBSA,0
+35005,Micropolitan,0
+35006,Outside CBSA,0
+35007,Outside CBSA,0
+35009,Micropolitan,0
+35011,Outside CBSA,0
+35013,Metropolitan,1
+35015,Micropolitan,0
+35017,Micropolitan,0
+35019,Outside CBSA,0
+35021,Outside CBSA,0
+35023,Outside CBSA,0
+35025,Micropolitan,0
+35027,Micropolitan,0
+35028,Micropolitan,0
+35029,Micropolitan,0
+35031,Micropolitan,0
+35033,Micropolitan,0
+35035,Micropolitan,0
+35037,Outside CBSA,0
+35039,Micropolitan,0
+35041,Micropolitan,0
+35043,Metropolitan,1
+35045,Metropolitan,1
+35047,Micropolitan,0
+35049,Metropolitan,1
+35051,Outside CBSA,0
+35053,Outside CBSA,0
+35055,Micropolitan,0
+35057,Metropolitan,1
+35059,Outside CBSA,0
+35061,Metropolitan,1
+36001,Metropolitan,1
+36003,Outside CBSA,0
+36005,Metropolitan,1
+36007,Metropolitan,1
+36009,Micropolitan,0
+36011,Micropolitan,0
+36013,Micropolitan,0
+36015,Metropolitan,1
+36017,Outside CBSA,0
+36019,Micropolitan,0
+36021,Micropolitan,0
+36023,Micropolitan,0
+36025,Outside CBSA,0
+36027,Metropolitan,1
+36029,Metropolitan,1
+36031,Outside CBSA,0
+36033,Outside CBSA,0
+36035,Micropolitan,0
+36037,Micropolitan,0
+36039,Outside CBSA,0
+36041,Outside CBSA,0
+36043,Metropolitan,1
+36045,Metropolitan,1
+36047,Metropolitan,1
+36049,Outside CBSA,0
+36051,Metropolitan,1
+36053,Metropolitan,1
+36055,Metropolitan,1
+36057,Micropolitan,0
+36059,Metropolitan,1
+36061,Metropolitan,1
+36063,Metropolitan,1
+36065,Metropolitan,1
+36067,Metropolitan,1
+36069,Metropolitan,1
+36071,Metropolitan,1
+36073,Metropolitan,1
+36075,Metropolitan,1
+36077,Micropolitan,0
+36079,Metropolitan,1
+36081,Metropolitan,1
+36083,Metropolitan,1
+36085,Metropolitan,1
+36087,Metropolitan,1
+36089,Micropolitan,0
+36091,Metropolitan,1
+36093,Metropolitan,1
+36095,Metropolitan,1
+36097,Outside CBSA,0
+36099,Micropolitan,0
+36101,Micropolitan,0
+36103,Metropolitan,1
+36105,Micropolitan,0
+36107,Metropolitan,1
+36109,Metropolitan,1
+36111,Metropolitan,1
+36113,Metropolitan,1
+36115,Metropolitan,1
+36117,Metropolitan,1
+36119,Metropolitan,1
+36121,Outside CBSA,0
+36123,Outside CBSA,0
+37001,Metropolitan,1
+37003,Metropolitan,1
+37005,Outside CBSA,0
+37007,Metropolitan,1
+37009,Outside CBSA,0
+37011,Outside CBSA,0
+37013,Micropolitan,0
+37015,Outside CBSA,0
+37017,Outside CBSA,0
+37019,Metropolitan,1
+37021,Metropolitan,1
+37023,Metropolitan,1
+37025,Metropolitan,1
+37027,Metropolitan,1
+37029,Metropolitan,1
+37031,Micropolitan,0
+37033,Outside CBSA,0
+37035,Metropolitan,1
+37037,Metropolitan,1
+37039,Outside CBSA,0
+37041,Outside CBSA,0
+37043,Outside CBSA,0
+37045,Micropolitan,0
+37047,Outside CBSA,0
+37049,Micropolitan,0
+37051,Metropolitan,1
+37053,Metropolitan,1
+37055,Micropolitan,0
+37057,Metropolitan,1
+37059,Metropolitan,1
+37061,Outside CBSA,0
+37063,Metropolitan,1
+37065,Metropolitan,1
+37067,Metropolitan,1
+37069,Metropolitan,1
+37071,Metropolitan,1
+37073,Metropolitan,1
+37075,Outside CBSA,0
+37077,Outside CBSA,0
+37079,Outside CBSA,0
+37081,Metropolitan,1
+37083,Micropolitan,0
+37085,Micropolitan,0
+37087,Micropolitan,0
+37089,Metropolitan,1
+37091,Outside CBSA,0
+37093,Metropolitan,1
+37095,Outside CBSA,0
+37097,Metropolitan,1
+37099,Outside CBSA,0
+37101,Metropolitan,1
+37103,Micropolitan,0
+37105,Micropolitan,0
+37107,Micropolitan,0
+37109,Metropolitan,1
+37111,Micropolitan,0
+37113,Outside CBSA,0
+37115,Metropolitan,1
+37117,Outside CBSA,0
+37119,Metropolitan,1
+37121,Outside CBSA,0
+37123,Outside CBSA,0
+37125,Metropolitan,1
+37127,Metropolitan,1
+37129,Metropolitan,1
+37131,Micropolitan,0
+37133,Metropolitan,1
+37135,Metropolitan,1
+37137,Micropolitan,0
+37139,Micropolitan,0
+37141,Metropolitan,1
+37143,Outside CBSA,0
+37145,Metropolitan,1
+37147,Metropolitan,1
+37149,Outside CBSA,0
+37151,Metropolitan,1
+37153,Micropolitan,0
+37155,Micropolitan,0
+37157,Metropolitan,1
+37159,Metropolitan,1
+37161,Micropolitan,0
+37163,Outside CBSA,0
+37165,Micropolitan,0
+37167,Micropolitan,0
+37169,Metropolitan,1
+37171,Micropolitan,0
+37173,Outside CBSA,0
+37175,Micropolitan,0
+37177,Outside CBSA,0
+37179,Metropolitan,1
+37181,Micropolitan,0
+37183,Metropolitan,1
+37185,Outside CBSA,0
+37187,Outside CBSA,0
+37189,Micropolitan,0
+37191,Metropolitan,1
+37193,Micropolitan,0
+37195,Micropolitan,0
+37197,Metropolitan,1
+37199,Outside CBSA,0
+38001,Outside CBSA,0
+38003,Outside CBSA,0
+38005,Outside CBSA,0
+38007,Micropolitan,0
+38009,Outside CBSA,0
+38011,Outside CBSA,0
+38013,Outside CBSA,0
+38015,Metropolitan,1
+38017,Metropolitan,1
+38019,Outside CBSA,0
+38021,Outside CBSA,0
+38023,Outside CBSA,0
+38025,Micropolitan,0
+38027,Outside CBSA,0
+38029,Outside CBSA,0
+38031,Outside CBSA,0
+38033,Outside CBSA,0
+38035,Metropolitan,1
+38037,Outside CBSA,0
+38039,Outside CBSA,0
+38041,Outside CBSA,0
+38043,Outside CBSA,0
+38045,Outside CBSA,0
+38047,Outside CBSA,0
+38049,Metropolitan,1
+38051,Outside CBSA,0
+38053,Outside CBSA,0
+38055,Outside CBSA,0
+38057,Outside CBSA,0
+38059,Metropolitan,1
+38061,Outside CBSA,0
+38063,Outside CBSA,0
+38065,Metropolitan,1
+38067,Outside CBSA,0
+38069,Outside CBSA,0
+38071,Outside CBSA,0
+38073,Outside CBSA,0
+38075,Metropolitan,1
+38077,Micropolitan,0
+38079,Outside CBSA,0
+38081,Outside CBSA,0
+38083,Outside CBSA,0
+38085,Outside CBSA,0
+38087,Outside CBSA,0
+38089,Micropolitan,0
+38091,Outside CBSA,0
+38093,Micropolitan,0
+38095,Outside CBSA,0
+38097,Outside CBSA,0
+38099,Outside CBSA,0
+38101,Metropolitan,1
+38103,Outside CBSA,0
+38105,Micropolitan,0
+39001,Outside CBSA,0
+39003,Metropolitan,1
+39005,Micropolitan,0
+39007,Metropolitan,1
+39009,Micropolitan,0
+39011,Micropolitan,0
+39013,Metropolitan,1
+39015,Metropolitan,1
+39017,Metropolitan,1
+39019,Metropolitan,1
+39021,Micropolitan,0
+39023,Metropolitan,1
+39025,Metropolitan,1
+39027,Micropolitan,0
+39029,Micropolitan,0
+39031,Micropolitan,0
+39033,Micropolitan,0
+39035,Metropolitan,1
+39037,Micropolitan,0
+39039,Micropolitan,0
+39041,Metropolitan,1
+39043,Metropolitan,1
+39045,Metropolitan,1
+39047,Micropolitan,0
+39049,Metropolitan,1
+39051,Metropolitan,1
+39053,Micropolitan,0
+39055,Metropolitan,1
+39057,Metropolitan,1
+39059,Micropolitan,0
+39061,Metropolitan,1
+39063,Micropolitan,0
+39065,Outside CBSA,0
+39067,Outside CBSA,0
+39069,Outside CBSA,0
+39071,Outside CBSA,0
+39073,Metropolitan,1
+39075,Outside CBSA,0
+39077,Micropolitan,0
+39079,Outside CBSA,0
+39081,Metropolitan,1
+39083,Micropolitan,0
+39085,Metropolitan,1
+39087,Metropolitan,1
+39089,Metropolitan,1
+39091,Micropolitan,0
+39093,Metropolitan,1
+39095,Metropolitan,1
+39097,Metropolitan,1
+39099,Metropolitan,1
+39101,Micropolitan,0
+39103,Metropolitan,1
+39105,Outside CBSA,0
+39107,Micropolitan,0
+39109,Metropolitan,1
+39111,Outside CBSA,0
+39113,Metropolitan,1
+39115,Outside CBSA,0
+39117,Metropolitan,1
+39119,Micropolitan,0
+39121,Outside CBSA,0
+39123,Metropolitan,1
+39125,Outside CBSA,0
+39127,Metropolitan,1
+39129,Metropolitan,1
+39131,Outside CBSA,0
+39133,Metropolitan,1
+39135,Outside CBSA,0
+39137,Outside CBSA,0
+39139,Metropolitan,1
+39141,Micropolitan,0
+39143,Micropolitan,0
+39145,Micropolitan,0
+39147,Micropolitan,0
+39149,Micropolitan,0
+39151,Metropolitan,1
+39153,Metropolitan,1
+39155,Metropolitan,1
+39157,Micropolitan,0
+39159,Metropolitan,1
+39161,Micropolitan,0
+39163,Outside CBSA,0
+39165,Metropolitan,1
+39167,Micropolitan,0
+39169,Micropolitan,0
+39171,Outside CBSA,0
+39173,Metropolitan,1
+39175,Outside CBSA,0
+40001,Outside CBSA,0
+40003,Outside CBSA,0
+40005,Outside CBSA,0
+40007,Outside CBSA,0
+40009,Micropolitan,0
+40011,Outside CBSA,0
+40013,Micropolitan,0
+40015,Outside CBSA,0
+40017,Metropolitan,1
+40019,Micropolitan,0
+40021,Micropolitan,0
+40023,Outside CBSA,0
+40025,Outside CBSA,0
+40027,Metropolitan,1
+40029,Outside CBSA,0
+40031,Metropolitan,1
+40033,Metropolitan,1
+40035,Outside CBSA,0
+40037,Metropolitan,1
+40039,Micropolitan,0
+40041,Outside CBSA,0
+40043,Outside CBSA,0
+40045,Outside CBSA,0
+40047,Metropolitan,1
+40049,Outside CBSA,0
+40051,Metropolitan,1
+40053,Outside CBSA,0
+40055,Outside CBSA,0
+40057,Outside CBSA,0
+40059,Outside CBSA,0
+40061,Outside CBSA,0
+40063,Outside CBSA,0
+40065,Micropolitan,0
+40067,Outside CBSA,0
+40069,Outside CBSA,0
+40071,Micropolitan,0
+40073,Outside CBSA,0
+40075,Outside CBSA,0
+40077,Outside CBSA,0
+40079,Outside CBSA,0
+40081,Metropolitan,1
+40083,Metropolitan,1
+40085,Outside CBSA,0
+40087,Metropolitan,1
+40089,Outside CBSA,0
+40091,Outside CBSA,0
+40093,Outside CBSA,0
+40095,Outside CBSA,0
+40097,Outside CBSA,0
+40099,Outside CBSA,0
+40101,Micropolitan,0
+40103,Outside CBSA,0
+40105,Outside CBSA,0
+40107,Outside CBSA,0
+40109,Metropolitan,1
+40111,Metropolitan,1
+40113,Metropolitan,1
+40115,Micropolitan,0
+40117,Metropolitan,1
+40119,Micropolitan,0
+40121,Micropolitan,0
+40123,Micropolitan,0
+40125,Micropolitan,0
+40127,Outside CBSA,0
+40129,Outside CBSA,0
+40131,Metropolitan,1
+40133,Outside CBSA,0
+40135,Metropolitan,1
+40137,Micropolitan,0
+40139,Micropolitan,0
+40141,Outside CBSA,0
+40143,Metropolitan,1
+40145,Metropolitan,1
+40147,Micropolitan,0
+40149,Micropolitan,0
+40151,Outside CBSA,0
+40153,Micropolitan,0
+41001,Micropolitan,0
+41003,Metropolitan,1
+41005,Metropolitan,1
+41007,Micropolitan,0
+41009,Metropolitan,1
+41011,Micropolitan,0
+41013,Metropolitan,1
+41015,Micropolitan,0
+41017,Metropolitan,1
+41019,Micropolitan,0
+41021,Outside CBSA,0
+41023,Outside CBSA,0
+41025,Outside CBSA,0
+41027,Micropolitan,0
+41029,Metropolitan,1
+41031,Metropolitan,1
+41033,Metropolitan,1
+41035,Micropolitan,0
+41037,Outside CBSA,0
+41039,Metropolitan,1
+41041,Micropolitan,0
+41043,Metropolitan,1
+41045,Micropolitan,0
+41047,Metropolitan,1
+41049,Micropolitan,0
+41051,Metropolitan,1
+41053,Metropolitan,1
+41055,Outside CBSA,0
+41057,Outside CBSA,0
+41059,Micropolitan,0
+41061,Micropolitan,0
+41063,Outside CBSA,0
+41065,Micropolitan,0
+41067,Metropolitan,1
+41069,Outside CBSA,0
+41071,Metropolitan,1
+42001,Metropolitan,1
+42003,Metropolitan,1
+42005,Metropolitan,1
+42007,Metropolitan,1
+42009,Outside CBSA,0
+42011,Metropolitan,1
+42013,Metropolitan,1
+42015,Micropolitan,0
+42017,Metropolitan,1
+42019,Metropolitan,1
+42021,Metropolitan,1
+42023,Outside CBSA,0
+42025,Metropolitan,1
+42027,Metropolitan,1
+42029,Metropolitan,1
+42031,Outside CBSA,0
+42033,Micropolitan,0
+42035,Micropolitan,0
+42037,Micropolitan,0
+42039,Micropolitan,0
+42041,Metropolitan,1
+42043,Metropolitan,1
+42045,Metropolitan,1
+42047,Micropolitan,0
+42049,Metropolitan,1
+42051,Metropolitan,1
+42053,Outside CBSA,0
+42055,Metropolitan,1
+42057,Outside CBSA,0
+42059,Outside CBSA,0
+42061,Micropolitan,0
+42063,Micropolitan,0
+42065,Outside CBSA,0
+42067,Outside CBSA,0
+42069,Metropolitan,1
+42071,Metropolitan,1
+42073,Metropolitan,1
+42075,Metropolitan,1
+42077,Metropolitan,1
+42079,Metropolitan,1
+42081,Metropolitan,1
+42083,Micropolitan,0
+42085,Micropolitan,0
+42087,Micropolitan,0
+42089,Micropolitan,0
+42091,Metropolitan,1
+42093,Micropolitan,0
+42095,Metropolitan,1
+42097,Micropolitan,0
+42099,Metropolitan,1
+42101,Metropolitan,1
+42103,Micropolitan,0
+42105,Outside CBSA,0
+42107,Micropolitan,0
+42109,Micropolitan,0
+42111,Micropolitan,0
+42113,Outside CBSA,0
+42115,Outside CBSA,0
+42117,Outside CBSA,0
+42119,Micropolitan,0
+42121,Micropolitan,0
+42123,Micropolitan,0
+42125,Metropolitan,1
+42127,Outside CBSA,0
+42129,Metropolitan,1
+42131,Metropolitan,1
+42133,Metropolitan,1
+44001,Metropolitan,1
+44003,Metropolitan,1
+44005,Metropolitan,1
+44007,Metropolitan,1
+44009,Metropolitan,1
+45001,Micropolitan,0
+45003,Metropolitan,1
+45005,Outside CBSA,0
+45007,Metropolitan,1
+45009,Outside CBSA,0
+45011,Outside CBSA,0
+45013,Metropolitan,1
+45015,Metropolitan,1
+45017,Metropolitan,1
+45019,Metropolitan,1
+45021,Micropolitan,0
+45023,Metropolitan,1
+45025,Outside CBSA,0
+45027,Outside CBSA,0
+45029,Outside CBSA,0
+45031,Metropolitan,1
+45033,Outside CBSA,0
+45035,Metropolitan,1
+45037,Metropolitan,1
+45039,Metropolitan,1
+45041,Metropolitan,1
+45043,Micropolitan,0
+45045,Metropolitan,1
+45047,Micropolitan,0
+45049,Outside CBSA,0
+45051,Metropolitan,1
+45053,Metropolitan,1
+45055,Metropolitan,1
+45057,Metropolitan,1
+45059,Metropolitan,1
+45061,Outside CBSA,0
+45063,Metropolitan,1
+45065,Outside CBSA,0
+45067,Outside CBSA,0
+45069,Outside CBSA,0
+45071,Micropolitan,0
+45073,Micropolitan,0
+45075,Micropolitan,0
+45077,Metropolitan,1
+45079,Metropolitan,1
+45081,Metropolitan,1
+45083,Metropolitan,1
+45085,Metropolitan,1
+45087,Metropolitan,1
+45089,Outside CBSA,0
+45091,Metropolitan,1
+46003,Outside CBSA,0
+46005,Micropolitan,0
+46007,Outside CBSA,0
+46009,Outside CBSA,0
+46011,Micropolitan,0
+46013,Micropolitan,0
+46015,Outside CBSA,0
+46017,Outside CBSA,0
+46019,Outside CBSA,0
+46021,Outside CBSA,0
+46023,Outside CBSA,0
+46025,Outside CBSA,0
+46027,Micropolitan,0
+46029,Micropolitan,0
+46031,Outside CBSA,0
+46033,Metropolitan,1
+46035,Micropolitan,0
+46037,Outside CBSA,0
+46039,Outside CBSA,0
+46041,Outside CBSA,0
+46043,Outside CBSA,0
+46045,Micropolitan,0
+46047,Outside CBSA,0
+46049,Outside CBSA,0
+46051,Outside CBSA,0
+46053,Outside CBSA,0
+46055,Outside CBSA,0
+46057,Outside CBSA,0
+46059,Outside CBSA,0
+46061,Micropolitan,0
+46063,Outside CBSA,0
+46065,Micropolitan,0
+46067,Outside CBSA,0
+46069,Outside CBSA,0
+46071,Outside CBSA,0
+46073,Outside CBSA,0
+46075,Outside CBSA,0
+46077,Outside CBSA,0
+46079,Outside CBSA,0
+46081,Micropolitan,0
+46083,Metropolitan,1
+46085,Outside CBSA,0
+46087,Metropolitan,1
+46089,Outside CBSA,0
+46091,Outside CBSA,0
+46093,Metropolitan,1
+46095,Outside CBSA,0
+46097,Outside CBSA,0
+46099,Metropolitan,1
+46101,Outside CBSA,0
+46102,Outside CBSA,0
+46103,Metropolitan,1
+46105,Outside CBSA,0
+46107,Outside CBSA,0
+46109,Outside CBSA,0
+46111,Micropolitan,0
+46115,Outside CBSA,0
+46117,Micropolitan,0
+46119,Outside CBSA,0
+46121,Outside CBSA,0
+46123,Outside CBSA,0
+46125,Metropolitan,1
+46127,Metropolitan,1
+46129,Outside CBSA,0
+46135,Micropolitan,0
+46137,Outside CBSA,0
+47001,Metropolitan,1
+47003,Micropolitan,0
+47005,Outside CBSA,0
+47007,Outside CBSA,0
+47009,Metropolitan,1
+47011,Metropolitan,1
+47013,Metropolitan,1
+47015,Metropolitan,1
+47017,Outside CBSA,0
+47019,Metropolitan,1
+47021,Metropolitan,1
+47023,Metropolitan,1
+47025,Outside CBSA,0
+47027,Outside CBSA,0
+47029,Micropolitan,0
+47031,Micropolitan,0
+47033,Metropolitan,1
+47035,Micropolitan,0
+47037,Metropolitan,1
+47039,Outside CBSA,0
+47041,Outside CBSA,0
+47043,Metropolitan,1
+47045,Micropolitan,0
+47047,Metropolitan,1
+47049,Outside CBSA,0
+47051,Micropolitan,0
+47053,Metropolitan,1
+47055,Outside CBSA,0
+47057,Metropolitan,1
+47059,Micropolitan,0
+47061,Outside CBSA,0
+47063,Metropolitan,1
+47065,Metropolitan,1
+47067,Outside CBSA,0
+47069,Outside CBSA,0
+47071,Outside CBSA,0
+47073,Metropolitan,1
+47075,Outside CBSA,0
+47077,Outside CBSA,0
+47079,Micropolitan,0
+47081,Metropolitan,1
+47083,Outside CBSA,0
+47085,Outside CBSA,0
+47087,Micropolitan,0
+47089,Metropolitan,1
+47091,Outside CBSA,0
+47093,Metropolitan,1
+47095,Outside CBSA,0
+47097,Outside CBSA,0
+47099,Micropolitan,0
+47101,Outside CBSA,0
+47103,Micropolitan,0
+47105,Metropolitan,1
+47107,Micropolitan,0
+47109,Outside CBSA,0
+47111,Metropolitan,1
+47113,Metropolitan,1
+47115,Metropolitan,1
+47117,Micropolitan,0
+47119,Metropolitan,1
+47121,Micropolitan,0
+47123,Outside CBSA,0
+47125,Metropolitan,1
+47127,Micropolitan,0
+47129,Metropolitan,1
+47131,Micropolitan,0
+47133,Micropolitan,0
+47135,Outside CBSA,0
+47137,Outside CBSA,0
+47139,Metropolitan,1
+47141,Micropolitan,0
+47143,Outside CBSA,0
+47145,Metropolitan,1
+47147,Metropolitan,1
+47149,Metropolitan,1
+47151,Outside CBSA,0
+47153,Metropolitan,1
+47155,Micropolitan,0
+47157,Metropolitan,1
+47159,Metropolitan,1
+47161,Metropolitan,1
+47163,Metropolitan,1
+47165,Metropolitan,1
+47167,Metropolitan,1
+47169,Metropolitan,1
+47171,Metropolitan,1
+47173,Metropolitan,1
+47175,Outside CBSA,0
+47177,Micropolitan,0
+47179,Metropolitan,1
+47181,Outside CBSA,0
+47183,Micropolitan,0
+47185,Micropolitan,0
+47187,Metropolitan,1
+47189,Metropolitan,1
+48001,Micropolitan,0
+48003,Micropolitan,0
+48005,Micropolitan,0
+48007,Metropolitan,1
+48009,Metropolitan,1
+48011,Metropolitan,1
+48013,Metropolitan,1
+48015,Metropolitan,1
+48017,Outside CBSA,0
+48019,Metropolitan,1
+48021,Metropolitan,1
+48023,Outside CBSA,0
+48025,Micropolitan,0
+48027,Metropolitan,1
+48029,Metropolitan,1
+48031,Outside CBSA,0
+48033,Outside CBSA,0
+48035,Metropolitan,1
+48037,Metropolitan,1
+48039,Metropolitan,1
+48041,Metropolitan,1
+48043,Outside CBSA,0
+48045,Outside CBSA,0
+48047,Micropolitan,0
+48049,Micropolitan,0
+48051,Metropolitan,1
+48053,Outside CBSA,0
+48055,Metropolitan,1
+48057,Micropolitan,0
+48059,Metropolitan,1
+48061,Metropolitan,1
+48063,Micropolitan,0
+48065,Metropolitan,1
+48067,Outside CBSA,0
+48069,Outside CBSA,0
+48071,Metropolitan,1
+48073,Micropolitan,0
+48075,Outside CBSA,0
+48077,Metropolitan,1
+48079,Metropolitan,1
+48081,Outside CBSA,0
+48083,Outside CBSA,0
+48085,Metropolitan,1
+48087,Outside CBSA,0
+48089,Outside CBSA,0
+48091,Metropolitan,1
+48093,Outside CBSA,0
+48095,Outside CBSA,0
+48097,Micropolitan,0
+48099,Metropolitan,1
+48101,Outside CBSA,0
+48103,Outside CBSA,0
+48105,Outside CBSA,0
+48107,Metropolitan,1
+48109,Outside CBSA,0
+48111,Outside CBSA,0
+48113,Metropolitan,1
+48115,Outside CBSA,0
+48117,Micropolitan,0
+48119,Outside CBSA,0
+48121,Metropolitan,1
+48123,Outside CBSA,0
+48125,Outside CBSA,0
+48127,Outside CBSA,0
+48129,Outside CBSA,0
+48131,Outside CBSA,0
+48133,Outside CBSA,0
+48135,Metropolitan,1
+48137,Outside CBSA,0
+48139,Metropolitan,1
+48141,Metropolitan,1
+48143,Micropolitan,0
+48145,Metropolitan,1
+48147,Micropolitan,0
+48149,Outside CBSA,0
+48151,Outside CBSA,0
+48153,Micropolitan,0
+48155,Outside CBSA,0
+48157,Metropolitan,1
+48159,Outside CBSA,0
+48161,Outside CBSA,0
+48163,Outside CBSA,0
+48165,Outside CBSA,0
+48167,Metropolitan,1
+48169,Metropolitan,1
+48171,Micropolitan,0
+48173,Outside CBSA,0
+48175,Metropolitan,1
+48177,Outside CBSA,0
+48179,Micropolitan,0
+48181,Metropolitan,1
+48183,Metropolitan,1
+48185,Outside CBSA,0
+48187,Metropolitan,1
+48189,Micropolitan,0
+48191,Outside CBSA,0
+48193,Outside CBSA,0
+48195,Outside CBSA,0
+48197,Outside CBSA,0
+48199,Metropolitan,1
+48201,Metropolitan,1
+48203,Metropolitan,1
+48205,Outside CBSA,0
+48207,Outside CBSA,0
+48209,Metropolitan,1
+48211,Outside CBSA,0
+48213,Micropolitan,0
+48215,Metropolitan,1
+48217,Outside CBSA,0
+48219,Metropolitan,1
+48221,Micropolitan,0
+48223,Micropolitan,0
+48225,Outside CBSA,0
+48227,Micropolitan,0
+48229,Metropolitan,1
+48231,Metropolitan,1
+48233,Micropolitan,0
+48235,Metropolitan,1
+48237,Outside CBSA,0
+48239,Outside CBSA,0
+48241,Outside CBSA,0
+48243,Outside CBSA,0
+48245,Metropolitan,1
+48247,Outside CBSA,0
+48249,Micropolitan,0
+48251,Metropolitan,1
+48253,Metropolitan,1
+48255,Outside CBSA,0
+48257,Metropolitan,1
+48259,Metropolitan,1
+48261,Outside CBSA,0
+48263,Outside CBSA,0
+48265,Micropolitan,0
+48267,Outside CBSA,0
+48269,Outside CBSA,0
+48271,Outside CBSA,0
+48273,Micropolitan,0
+48275,Outside CBSA,0
+48277,Micropolitan,0
+48279,Outside CBSA,0
+48281,Metropolitan,1
+48283,Outside CBSA,0
+48285,Outside CBSA,0
+48287,Outside CBSA,0
+48289,Outside CBSA,0
+48291,Metropolitan,1
+48293,Outside CBSA,0
+48295,Outside CBSA,0
+48297,Outside CBSA,0
+48299,Outside CBSA,0
+48301,Outside CBSA,0
+48303,Metropolitan,1
+48305,Metropolitan,1
+48307,Outside CBSA,0
+48309,Metropolitan,1
+48311,Outside CBSA,0
+48313,Outside CBSA,0
+48315,Outside CBSA,0
+48317,Metropolitan,1
+48319,Outside CBSA,0
+48321,Micropolitan,0
+48323,Metropolitan,1
+48325,Metropolitan,1
+48327,Outside CBSA,0
+48329,Metropolitan,1
+48331,Outside CBSA,0
+48333,Outside CBSA,0
+48335,Outside CBSA,0
+48337,Outside CBSA,0
+48339,Metropolitan,1
+48341,Micropolitan,0
+48343,Micropolitan,0
+48345,Outside CBSA,0
+48347,Micropolitan,0
+48349,Micropolitan,0
+48351,Outside CBSA,0
+48353,Micropolitan,0
+48355,Metropolitan,1
+48357,Outside CBSA,0
+48359,Metropolitan,1
+48361,Metropolitan,1
+48363,Micropolitan,0
+48365,Outside CBSA,0
+48367,Metropolitan,1
+48369,Outside CBSA,0
+48371,Outside CBSA,0
+48373,Outside CBSA,0
+48375,Metropolitan,1
+48377,Outside CBSA,0
+48379,Outside CBSA,0
+48381,Metropolitan,1
+48383,Outside CBSA,0
+48385,Outside CBSA,0
+48387,Micropolitan,0
+48389,Micropolitan,0
+48391,Outside CBSA,0
+48393,Micropolitan,0
+48395,Metropolitan,1
+48397,Metropolitan,1
+48399,Outside CBSA,0
+48401,Metropolitan,1
+48403,Outside CBSA,0
+48405,Outside CBSA,0
+48407,Metropolitan,1
+48409,Metropolitan,1
+48411,Outside CBSA,0
+48413,Outside CBSA,0
+48415,Micropolitan,0
+48417,Outside CBSA,0
+48419,Outside CBSA,0
+48421,Outside CBSA,0
+48423,Metropolitan,1
+48425,Outside CBSA,0
+48427,Micropolitan,0
+48429,Outside CBSA,0
+48431,Outside CBSA,0
+48433,Outside CBSA,0
+48435,Outside CBSA,0
+48437,Outside CBSA,0
+48439,Metropolitan,1
+48441,Metropolitan,1
+48443,Outside CBSA,0
+48445,Outside CBSA,0
+48447,Outside CBSA,0
+48449,Micropolitan,0
+48451,Metropolitan,1
+48453,Metropolitan,1
+48455,Outside CBSA,0
+48457,Outside CBSA,0
+48459,Metropolitan,1
+48461,Outside CBSA,0
+48463,Micropolitan,0
+48465,Micropolitan,0
+48467,Outside CBSA,0
+48469,Metropolitan,1
+48471,Micropolitan,0
+48473,Metropolitan,1
+48475,Outside CBSA,0
+48477,Micropolitan,0
+48479,Metropolitan,1
+48481,Micropolitan,0
+48483,Outside CBSA,0
+48485,Metropolitan,1
+48487,Micropolitan,0
+48489,Micropolitan,0
+48491,Metropolitan,1
+48493,Metropolitan,1
+48495,Outside CBSA,0
+48497,Metropolitan,1
+48499,Outside CBSA,0
+48501,Outside CBSA,0
+48503,Outside CBSA,0
+48505,Micropolitan,0
+48507,Outside CBSA,0
+49001,Outside CBSA,0
+49003,Micropolitan,0
+49005,Metropolitan,1
+49007,Micropolitan,0
+49009,Outside CBSA,0
+49011,Metropolitan,1
+49013,Outside CBSA,0
+49015,Outside CBSA,0
+49017,Outside CBSA,0
+49019,Outside CBSA,0
+49021,Micropolitan,0
+49023,Metropolitan,1
+49025,Outside CBSA,0
+49027,Outside CBSA,0
+49029,Metropolitan,1
+49031,Outside CBSA,0
+49033,Micropolitan,0
+49035,Metropolitan,1
+49037,Outside CBSA,0
+49039,Outside CBSA,0
+49041,Outside CBSA,0
+49043,Micropolitan,0
+49045,Metropolitan,1
+49047,Micropolitan,0
+49049,Metropolitan,1
+49051,Micropolitan,0
+49053,Metropolitan,1
+49055,Outside CBSA,0
+49057,Metropolitan,1
+50001,Outside CBSA,0
+50003,Micropolitan,0
+50005,Outside CBSA,0
+50007,Metropolitan,1
+50009,Outside CBSA,0
+50011,Metropolitan,1
+50013,Metropolitan,1
+50015,Outside CBSA,0
+50017,Micropolitan,0
+50019,Outside CBSA,0
+50021,Micropolitan,0
+50023,Micropolitan,0
+50025,Micropolitan,0
+50027,Micropolitan,0
+51001,Outside CBSA,0
+51003,Metropolitan,1
+51005,Outside CBSA,0
+51007,Metropolitan,1
+51009,Metropolitan,1
+51011,Metropolitan,1
+51013,Metropolitan,1
+51015,Metropolitan,1
+51017,Outside CBSA,0
+51019,Metropolitan,1
+51021,Outside CBSA,0
+51023,Metropolitan,1
+51025,Outside CBSA,0
+51027,Outside CBSA,0
+51029,Outside CBSA,0
+51031,Metropolitan,1
+51033,Outside CBSA,0
+51035,Outside CBSA,0
+51036,Metropolitan,1
+51037,Outside CBSA,0
+51041,Metropolitan,1
+51043,Metropolitan,1
+51045,Metropolitan,1
+51047,Metropolitan,1
+51049,Outside CBSA,0
+51051,Outside CBSA,0
+51053,Metropolitan,1
+51057,Outside CBSA,0
+51059,Metropolitan,1
+51061,Metropolitan,1
+51063,Metropolitan,1
+51065,Metropolitan,1
+51067,Metropolitan,1
+51069,Metropolitan,1
+51071,Metropolitan,1
+51073,Metropolitan,1
+51075,Metropolitan,1
+51077,Outside CBSA,0
+51079,Metropolitan,1
+51081,Outside CBSA,0
+51083,Outside CBSA,0
+51085,Metropolitan,1
+51087,Metropolitan,1
+51089,Micropolitan,0
+51091,Outside CBSA,0
+51093,Metropolitan,1
+51095,Metropolitan,1
+51097,Metropolitan,1
+51099,Outside CBSA,0
+51101,Metropolitan,1
+51103,Outside CBSA,0
+51105,Outside CBSA,0
+51107,Metropolitan,1
+51109,Outside CBSA,0
+51111,Outside CBSA,0
+51113,Outside CBSA,0
+51115,Metropolitan,1
+51117,Outside CBSA,0
+51119,Outside CBSA,0
+51121,Metropolitan,1
+51125,Metropolitan,1
+51127,Metropolitan,1
+51131,Outside CBSA,0
+51133,Outside CBSA,0
+51135,Outside CBSA,0
+51137,Micropolitan,0
+51139,Outside CBSA,0
+51141,Outside CBSA,0
+51143,Micropolitan,0
+51145,Metropolitan,1
+51147,Outside CBSA,0
+51149,Metropolitan,1
+51153,Metropolitan,1
+51155,Metropolitan,1
+51157,Metropolitan,1
+51159,Outside CBSA,0
+51161,Metropolitan,1
+51163,Outside CBSA,0
+51165,Metropolitan,1
+51167,Outside CBSA,0
+51169,Metropolitan,1
+51171,Outside CBSA,0
+51173,Outside CBSA,0
+51175,Outside CBSA,0
+51177,Metropolitan,1
+51179,Metropolitan,1
+51181,Metropolitan,1
+51183,Metropolitan,1
+51185,Micropolitan,0
+51187,Metropolitan,1
+51191,Metropolitan,1
+51193,Outside CBSA,0
+51195,Outside CBSA,0
+51197,Outside CBSA,0
+51199,Metropolitan,1
+51510,Metropolitan,1
+51520,Metropolitan,1
+51530,Outside CBSA,0
+51540,Metropolitan,1
+51550,Metropolitan,1
+51570,Metropolitan,1
+51580,Outside CBSA,0
+51590,Micropolitan,0
+51595,Outside CBSA,0
+51600,Metropolitan,1
+51610,Metropolitan,1
+51620,Outside CBSA,0
+51630,Metropolitan,1
+51640,Outside CBSA,0
+51650,Metropolitan,1
+51660,Metropolitan,1
+51670,Metropolitan,1
+51678,Outside CBSA,0
+51680,Metropolitan,1
+51683,Metropolitan,1
+51685,Metropolitan,1
+51690,Micropolitan,0
+51700,Metropolitan,1
+51710,Metropolitan,1
+51720,Outside CBSA,0
+51730,Metropolitan,1
+51735,Metropolitan,1
+51740,Metropolitan,1
+51750,Metropolitan,1
+51760,Metropolitan,1
+51770,Metropolitan,1
+51775,Metropolitan,1
+51790,Metropolitan,1
+51800,Metropolitan,1
+51810,Metropolitan,1
+51820,Metropolitan,1
+51830,Metropolitan,1
+51840,Metropolitan,1
+53001,Micropolitan,0
+53003,Metropolitan,1
+53005,Metropolitan,1
+53007,Metropolitan,1
+53009,Micropolitan,0
+53011,Metropolitan,1
+53013,Outside CBSA,0
+53015,Metropolitan,1
+53017,Metropolitan,1
+53019,Outside CBSA,0
+53021,Metropolitan,1
+53023,Outside CBSA,0
+53025,Micropolitan,0
+53027,Micropolitan,0
+53029,Micropolitan,0
+53031,Micropolitan,0
+53033,Metropolitan,1
+53035,Metropolitan,1
+53037,Micropolitan,0
+53039,Outside CBSA,0
+53041,Micropolitan,0
+53043,Outside CBSA,0
+53045,Micropolitan,0
+53047,Outside CBSA,0
+53049,Outside CBSA,0
+53051,Outside CBSA,0
+53053,Metropolitan,1
+53055,Outside CBSA,0
+53057,Metropolitan,1
+53059,Metropolitan,1
+53061,Metropolitan,1
+53063,Metropolitan,1
+53065,Metropolitan,1
+53067,Metropolitan,1
+53069,Outside CBSA,0
+53071,Metropolitan,1
+53073,Metropolitan,1
+53075,Micropolitan,0
+53077,Metropolitan,1
+54001,Outside CBSA,0
+54003,Metropolitan,1
+54005,Metropolitan,1
+54007,Outside CBSA,0
+54009,Metropolitan,1
+54011,Metropolitan,1
+54013,Outside CBSA,0
+54015,Metropolitan,1
+54017,Micropolitan,0
+54019,Metropolitan,1
+54021,Outside CBSA,0
+54023,Outside CBSA,0
+54025,Outside CBSA,0
+54027,Metropolitan,1
+54029,Metropolitan,1
+54031,Outside CBSA,0
+54033,Micropolitan,0
+54035,Outside CBSA,0
+54037,Metropolitan,1
+54039,Metropolitan,1
+54041,Outside CBSA,0
+54043,Outside CBSA,0
+54045,Outside CBSA,0
+54047,Outside CBSA,0
+54049,Micropolitan,0
+54051,Metropolitan,1
+54053,Outside CBSA,0
+54055,Micropolitan,0
+54057,Micropolitan,0
+54059,Outside CBSA,0
+54061,Metropolitan,1
+54063,Outside CBSA,0
+54065,Metropolitan,1
+54067,Outside CBSA,0
+54069,Metropolitan,1
+54071,Outside CBSA,0
+54073,Outside CBSA,0
+54075,Outside CBSA,0
+54077,Metropolitan,1
+54079,Metropolitan,1
+54081,Metropolitan,1
+54083,Micropolitan,0
+54085,Outside CBSA,0
+54087,Outside CBSA,0
+54089,Outside CBSA,0
+54091,Micropolitan,0
+54093,Outside CBSA,0
+54095,Outside CBSA,0
+54097,Outside CBSA,0
+54099,Metropolitan,1
+54101,Outside CBSA,0
+54103,Outside CBSA,0
+54105,Metropolitan,1
+54107,Metropolitan,1
+54109,Outside CBSA,0
+55001,Outside CBSA,0
+55003,Outside CBSA,0
+55005,Micropolitan,0
+55007,Outside CBSA,0
+55009,Metropolitan,1
+55011,Outside CBSA,0
+55013,Outside CBSA,0
+55015,Metropolitan,1
+55017,Metropolitan,1
+55019,Outside CBSA,0
+55021,Metropolitan,1
+55023,Outside CBSA,0
+55025,Metropolitan,1
+55027,Micropolitan,0
+55029,Outside CBSA,0
+55031,Metropolitan,1
+55033,Micropolitan,0
+55035,Metropolitan,1
+55037,Micropolitan,0
+55039,Metropolitan,1
+55041,Outside CBSA,0
+55043,Micropolitan,0
+55045,Metropolitan,1
+55047,Outside CBSA,0
+55049,Metropolitan,1
+55051,Outside CBSA,0
+55053,Outside CBSA,0
+55055,Micropolitan,0
+55057,Outside CBSA,0
+55059,Metropolitan,1
+55061,Metropolitan,1
+55063,Metropolitan,1
+55065,Outside CBSA,0
+55067,Outside CBSA,0
+55069,Outside CBSA,0
+55071,Micropolitan,0
+55073,Metropolitan,1
+55075,Micropolitan,0
+55077,Outside CBSA,0
+55078,Micropolitan,0
+55079,Metropolitan,1
+55081,Micropolitan,0
+55083,Metropolitan,1
+55085,Outside CBSA,0
+55087,Metropolitan,1
+55089,Metropolitan,1
+55091,Outside CBSA,0
+55093,Metropolitan,1
+55095,Outside CBSA,0
+55097,Micropolitan,0
+55099,Outside CBSA,0
+55101,Metropolitan,1
+55103,Outside CBSA,0
+55105,Metropolitan,1
+55107,Outside CBSA,0
+55109,Metropolitan,1
+55111,Micropolitan,0
+55113,Outside CBSA,0
+55115,Micropolitan,0
+55117,Metropolitan,1
+55119,Outside CBSA,0
+55121,Outside CBSA,0
+55123,Metropolitan,1
+55125,Outside CBSA,0
+55127,Micropolitan,0
+55129,Outside CBSA,0
+55131,Metropolitan,1
+55133,Metropolitan,1
+55135,Outside CBSA,0
+55137,Outside CBSA,0
+55139,Metropolitan,1
+55141,Micropolitan,0
+56001,Micropolitan,0
+56003,Outside CBSA,0
+56005,Micropolitan,0
+56007,Outside CBSA,0
+56009,Outside CBSA,0
+56011,Outside CBSA,0
+56013,Micropolitan,0
+56015,Outside CBSA,0
+56017,Outside CBSA,0
+56019,Outside CBSA,0
+56021,Metropolitan,1
+56023,Outside CBSA,0
+56025,Metropolitan,1
+56027,Outside CBSA,0
+56029,Micropolitan,0
+56031,Outside CBSA,0
+56033,Micropolitan,0
+56035,Outside CBSA,0
+56037,Micropolitan,0
+56039,Micropolitan,0
+56041,Micropolitan,0
+56043,Outside CBSA,0
+56045,Outside CBSA,0

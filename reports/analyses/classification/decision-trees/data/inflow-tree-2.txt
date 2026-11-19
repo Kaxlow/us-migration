@@ -1,0 +1,10 @@
+|--- log10_home_value <= 5.202
+|   |--- temperature_f <= 57.337
+|   |   |--- class: Low
+|   |--- temperature_f >  57.337
+|   |   |--- class: Medium
+|--- log10_home_value >  5.202
+|   |--- temperature_f <= 55.604
+|   |   |--- class: Medium
+|   |--- temperature_f >  55.604
+|   |   |--- class: High

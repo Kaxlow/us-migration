@@ -1,0 +1,136 @@
+|--- log10_home_value <= 5.201
+|   |--- temperature_f <= 57.112
+|   |   |--- log10_home_value <= 5.110
+|   |   |   |--- vacancy_pct <= 16.239
+|   |   |   |   |--- poverty_pct <= 12.644
+|   |   |   |   |   |--- class: Low
+|   |   |   |   |--- poverty_pct >  12.644
+|   |   |   |   |   |--- temperature_f <= 53.183
+|   |   |   |   |   |   |--- class: Low
+|   |   |   |   |   |--- temperature_f >  53.183
+|   |   |   |   |   |   |--- class: Low
+|   |   |   |--- vacancy_pct >  16.239
+|   |   |   |   |--- log10_population <= 3.515
+|   |   |   |   |   |--- class: Low
+|   |   |   |   |--- log10_population >  3.515
+|   |   |   |   |   |--- unemployment_pct <= 3.183
+|   |   |   |   |   |   |--- class: Low
+|   |   |   |   |   |--- unemployment_pct >  3.183
+|   |   |   |   |   |   |--- class: Low
+|   |   |--- log10_home_value >  5.110
+|   |   |   |--- log10_population <= 4.757
+|   |   |   |   |--- temperature_f <= 55.113
+|   |   |   |   |   |--- log10_population <= 3.738
+|   |   |   |   |   |   |--- class: Low
+|   |   |   |   |   |--- log10_population >  3.738
+|   |   |   |   |   |   |--- class: Low
+|   |   |   |   |--- temperature_f >  55.113
+|   |   |   |   |   |--- class: Medium
+|   |   |   |--- log10_population >  4.757
+|   |   |   |   |--- class: Low
+|   |--- temperature_f >  57.112
+|   |   |--- log10_income <= 4.648
+|   |   |   |--- unemployment_pct <= 8.821
+|   |   |   |   |--- temperature_f <= 65.013
+|   |   |   |   |   |--- class: Low
+|   |   |   |   |--- temperature_f >  65.013
+|   |   |   |   |   |--- class: Low
+|   |   |   |--- unemployment_pct >  8.821
+|   |   |   |   |--- class: Low
+|   |   |--- log10_income >  4.648
+|   |   |   |--- log10_home_value <= 5.112
+|   |   |   |   |--- temperature_f <= 60.817
+|   |   |   |   |   |--- log10_home_value <= 5.028
+|   |   |   |   |   |   |--- class: Low
+|   |   |   |   |   |--- log10_home_value >  5.028
+|   |   |   |   |   |   |--- class: Low
+|   |   |   |   |--- temperature_f >  60.817
+|   |   |   |   |   |--- homeownership_pct <= 69.930
+|   |   |   |   |   |   |--- class: Low
+|   |   |   |   |   |--- homeownership_pct >  69.930
+|   |   |   |   |   |   |--- class: Medium
+|   |   |   |--- log10_home_value >  5.112
+|   |   |   |   |--- homeownership_pct <= 76.918
+|   |   |   |   |   |--- log10_rent <= 2.933
+|   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |--- log10_rent >  2.933
+|   |   |   |   |   |   |--- class: High
+|   |   |   |   |--- homeownership_pct >  76.918
+|   |   |   |   |   |--- temperature_f <= 62.758
+|   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |--- temperature_f >  62.758
+|   |   |   |   |   |   |--- class: High
+|--- log10_home_value >  5.201
+|   |--- temperature_f <= 55.604
+|   |   |--- log10_home_value <= 5.375
+|   |   |   |--- log10_population <= 5.053
+|   |   |   |   |--- log10_population <= 3.654
+|   |   |   |   |   |--- class: Low
+|   |   |   |   |--- log10_population >  3.654
+|   |   |   |   |   |--- log10_home_value <= 5.328
+|   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |--- log10_home_value >  5.328
+|   |   |   |   |   |   |--- class: Medium
+|   |   |   |--- log10_population >  5.053
+|   |   |   |   |--- bachelors_plus_pct <= 30.363
+|   |   |   |   |   |--- class: Low
+|   |   |   |   |--- bachelors_plus_pct >  30.363
+|   |   |   |   |   |--- class: Low
+|   |   |--- log10_home_value >  5.375
+|   |   |   |--- precipitation_inches <= 32.240
+|   |   |   |   |--- log10_home_value <= 5.502
+|   |   |   |   |   |--- homeownership_pct <= 79.486
+|   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |--- homeownership_pct >  79.486
+|   |   |   |   |   |   |--- class: High
+|   |   |   |   |--- log10_home_value >  5.502
+|   |   |   |   |   |--- poverty_pct <= 10.463
+|   |   |   |   |   |   |--- class: High
+|   |   |   |   |   |--- poverty_pct >  10.463
+|   |   |   |   |   |   |--- class: High
+|   |   |   |--- precipitation_inches >  32.240
+|   |   |   |   |--- log10_population <= 4.725
+|   |   |   |   |   |--- class: High
+|   |   |   |   |--- log10_population >  4.725
+|   |   |   |   |   |--- temperature_f <= 50.525
+|   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |--- temperature_f >  50.525
+|   |   |   |   |   |   |--- class: Medium
+|   |--- temperature_f >  55.604
+|   |   |--- homeownership_pct <= 70.874
+|   |   |   |--- log10_rent <= 2.952
+|   |   |   |   |--- class: Medium
+|   |   |   |--- log10_rent >  2.952
+|   |   |   |   |--- log10_population <= 5.547
+|   |   |   |   |   |--- bachelors_plus_pct <= 20.778
+|   |   |   |   |   |   |--- class: High
+|   |   |   |   |   |--- bachelors_plus_pct >  20.778
+|   |   |   |   |   |   |--- class: High
+|   |   |   |   |--- log10_population >  5.547
+|   |   |   |   |   |--- bachelors_plus_pct <= 37.060
+|   |   |   |   |   |   |--- class: Low
+|   |   |   |   |   |--- bachelors_plus_pct >  37.060
+|   |   |   |   |   |   |--- class: High
+|   |   |--- homeownership_pct >  70.874
+|   |   |   |--- log10_home_value <= 5.351
+|   |   |   |   |--- log1p_incidents <= 0.347
+|   |   |   |   |   |--- temperature_f <= 58.612
+|   |   |   |   |   |   |--- class: High
+|   |   |   |   |   |--- temperature_f >  58.612
+|   |   |   |   |   |   |--- class: High
+|   |   |   |   |--- log1p_incidents >  0.347
+|   |   |   |   |   |--- unemployment_pct <= 4.794
+|   |   |   |   |   |   |--- class: High
+|   |   |   |   |   |--- unemployment_pct >  4.794
+|   |   |   |   |   |   |--- class: High
+|   |   |   |--- log10_home_value >  5.351
+|   |   |   |   |--- temperature_f <= 58.587
+|   |   |   |   |   |--- unemployment_pct <= 3.652
+|   |   |   |   |   |   |--- class: High
+|   |   |   |   |   |--- unemployment_pct >  3.652
+|   |   |   |   |   |   |--- class: High
+|   |   |   |   |--- temperature_f >  58.587
+|   |   |   |   |   |--- homeownership_pct <= 82.622
+|   |   |   |   |   |   |--- class: High
+|   |   |   |   |   |--- homeownership_pct >  82.622
+|   |   |   |   |   |   |--- class: High

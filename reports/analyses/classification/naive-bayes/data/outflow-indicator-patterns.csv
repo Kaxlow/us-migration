@@ -1,0 +1,16 @@
+class,indicator,relative_log_likelihood
+High,log10_rent_4.0,0.7920181089605212
+High,log10_home_value_4.0,0.7351263070279836
+High,log10_income_4.0,0.6888263328322841
+High,bachelors_plus_pct_4.0,0.6666680038668371
+High,median_age_0.0,0.5515314595223897
+Low,log10_rent_0.0,0.5626007489989471
+Low,log10_home_value_0.0,0.45568695425291406
+Low,log10_home_value_1.0,0.40492461581933714
+Low,temperature_f_1.0,0.37011283484616264
+Low,median_age_3.0,0.34469931030569523
+Medium,log10_income_0.0,0.18533651791646566
+Medium,log10_rent_2.0,0.18129610714354083
+Medium,bachelors_plus_pct_0.0,0.16155616124967498
+Medium,precipitation_inches_4.0,0.1459165972861065
+Medium,log10_home_value_2.0,0.14306223436748855

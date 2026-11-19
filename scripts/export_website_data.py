@@ -8,7 +8,7 @@ from us_migration.exports import export_topics
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--topics', nargs='+', choices=['cleaning','exploration','clustering','pca','classification'])
+    parser.add_argument('--topics', nargs='+', choices=['cleaning','exploration','clustering','pca','classification','regression','adaboost'])
     args = parser.parse_args()
     print('Exported: ' + ', '.join(export_topics(ROOT,args.topics)))
 

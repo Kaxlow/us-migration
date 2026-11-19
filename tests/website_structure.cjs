@@ -19,10 +19,57 @@ const server=require('node:http').createServer((req,res)=>{
     await page.goto(url+'#introduction');await page.waitForSelector('#q10');
     assert(!requests.some(r=>/data\/(exploration|clustering|pca|classification)\//.test(r)),'Overview requests only its own datasets and compact findings');
     assert.deepEqual(await page.locator('.nav-group-label').allTextContents(),['Overview','Data & Methods','Analyses','Findings']);
+    assert.deepEqual(await page.locator('.future-nav a').allTextContents(),['Gradient boosting','XGBoost']);
     assert.equal(await page.locator('.question-status').count(),10);
     assert(!/\[object Object\]|undefined/.test(await page.locator('main').innerText()));
     for(const width of [1440,768,390]){
       await page.setViewportSize({width,height:950});
+      for(const slug of ['regression','adaboost']){
+        await page.goto(url+'#'+slug+'/section-results');
+        await page.waitForSelector('#section-results');
+        if(slug==='regression'){
+          const model=JSON.parse(fs.readFileSync(path.join(root,'data/regression/regression.json')));
+          const table=page.locator('table').filter({has:page.getByRole('columnheader',{name:'Naive Bayes correct',exact:true})});
+          const rows=await table.locator('tbody tr').allTextContents();
+          assert.equal(rows.length,3);
+          for(const [i,outcome] of ['inflow','outflow','net'].entries()){
+            const cells=await table.locator('tbody tr').nth(i).locator('td').allTextContents();
+            const correct=m=>m.confusion.reduce((sum,row,j)=>sum+row[j],0);
+            assert.equal(Number(cells[2]),correct(model.naive_bayes[outcome].model));
+            assert.equal(Number(cells[3]),correct(model.tasks[outcome].model));
+          }
+        }else{
+          const table=page.locator('table').filter({has:page.getByRole('columnheader',{name:'Tree correct',exact:true})});
+          const counts=await table.locator('tbody tr').evaluateAll(rows=>rows.map(row=>[...row.cells].slice(2,5).map(c=>Number(c.textContent))));
+          assert.deepEqual(counts,[[341,345,4],[330,337,7],[399,440,41]]);
+          const comparison=page.locator('.subsection-links a[href="#adaboost/section-results-decision-trees"]');
+          await comparison.click();
+          await page.waitForFunction(()=>document.activeElement.id==='section-results-decision-trees');
+          assert.equal(await comparison.getAttribute('aria-current'),'location');
+          await page.reload();
+          await page.waitForFunction(()=>document.activeElement.id==='section-results-decision-trees');
+          assert(await comparison.isVisible());
+          await page.locator('#section-data-prep-training-set').evaluate(h=>h.scrollIntoView({block:'start'}));
+          const currentSample=page.locator('.subsection-links a[aria-current="location"][href$="/section-data-prep-training-set"]');
+          await currentSample.waitFor();
+          assert(!await comparison.isVisible());
+        }
+        await page.waitForSelector('.section-nav[aria-label="'+(slug==='regression'?'Regression':'AdaBoost')+' sections"]');
+        assert.equal(await page.locator('.chapter-answer .study-question').count(),1);
+        assert(!/undefined|\[object Object\]/.test(await page.locator('main').innerText()));
+        assert.deepEqual(await page.locator('.section-title').allTextContents(),['Overview','Data Prep','Code','Results','Conclusion']);
+        assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)),slug+' overflows at '+width);
+        await page.locator('.section-nav a[href="#'+slug+'/section-code"]').focus();
+        await page.keyboard.press('Enter');
+        const download=page.locator('a[download][href$=".py"]');
+        const [code]=await Promise.all([page.waitForEvent('download'),download.click()]);
+        assert.equal(code.suggestedFilename(),slug+'.py');
+        await page.locator('#navigation a[href="#conclusion"]').click();
+        await page.waitForSelector('#section-future-work');
+        await page.goBack();
+        await page.waitForSelector('#section-code');
+        assert.equal(new URL(page.url()).hash,'#'+slug+'/section-code');
+      }
       for(const slug of ['introduction','conclusion']){
         await page.goto(url+'#'+slug);await page.waitForSelector('.section-title');
         await page.evaluate(()=>document.fonts.ready);
@@ -47,6 +94,9 @@ const server=require('node:http').createServer((req,res)=>{
       await page.waitForFunction(()=>!document.querySelector('main').hasAttribute('aria-busy'));
       const ids=await page.locator('.section-title').evaluateAll(els=>els.map(e=>e.id));
       assert.equal(new Set(ids).size,ids.length);assert(ids.every(Boolean));
+      const sublinks=page.locator('.subsection-links a');
+      assert(await sublinks.count()>0,slug+' has subsection links');
+      assert(await sublinks.evaluateAll(links=>links.every(a=>document.getElementById(a.hash.split('/')[1]))));
       const local=await page.locator('a[href^="data/"],a[href^="assets/"],img').evaluateAll(els=>[...new Set(els.map(e=>e.getAttribute('href')||e.getAttribute('src')))]);
       for(const target of local)assert(fs.existsSync(path.join(root,target)),`${slug}: ${target}`);
       const notebooks=await page.locator('a[href*="/notebooks/"]').evaluateAll(els=>els.map(e=>e.href));
@@ -60,12 +110,16 @@ const server=require('node:http').createServer((req,res)=>{
       for(const id of ids){
         await page.locator(`.section-nav a[href="#${slug}/${id}"]`).click();
         assert.equal(new URL(page.url()).hash,`#${slug}/${id}`);
+        await page.waitForFunction(id=>document.querySelector('.section-nav .active-section')?.hash.endsWith('/'+id),id);
+        const visible=page.locator('.subsection-links:visible');
+        assert.equal(await visible.count(),await page.locator('.active-section + .subsection-links').count());
+        if(await visible.count()) assert(await visible.evaluate(group=>group.previousElementSibling.classList.contains('active-section')));
       }
     }
     await page.goto(url+'#conclusion/section-results');await page.waitForSelector('#section-findings');
     assert.equal(new URL(page.url()).hash,'#conclusion/section-findings');
     await page.goto(url+'#regression/section-code');await page.waitForSelector('#section-overview');
-    assert.equal(new URL(page.url()).hash,'#regression/section-overview');
+    assert.equal(new URL(page.url()).hash,'#regression/section-code');
     assert.deepEqual(errors,[]);
     console.log('Story, responsive layouts, lazy loading, caching, failure/retry, references and aliases passed');
   }finally{await browser?.close();server.close();}

@@ -1,12 +1,12 @@
 import {Plotly,d3} from '../vendor.js';
 const layout={paper_bgcolor:'#ffffff',plot_bgcolor:'#ffffff',font:{family:'Noto Sans, sans-serif',color:'#293d36',size:11},margin:{l:90,r:15,t:20,b:75},height:360};
 const config={responsive:true,displayModeBar:false};
-export function initSupervised(data){
+export function initSupervised(tasks){
  const plots=[];
  const observer=new ResizeObserver(entries=>{for(const {target} of entries){if(target.data&&target.clientWidth>0)Plotly.relayout(target,{width:target.clientWidth});}});
  for(const article of document.querySelectorAll('.supervised-task')){
   const outcome=article.dataset.outcome;
-  const t=outcome==='inflow'?data.naiveBayesResults.tasks[outcome]:data.decisionTreeResults.tasks[outcome];
+  const t=tasks[outcome];
   const mode=article.querySelector('.confusion-mode');
   const confusion=document.getElementById(outcome+'-confusion');
   const draw=()=>{const normalized=mode.value==='normalized',z=normalized?t.model.confusion_normalized:t.model.confusion;
@@ -25,7 +25,7 @@ export function initSupervised(data){
  const target=document.getElementById('tree-target'),depth=document.getElementById('tree-depth');
  if(target){
   function drawTree(){
-   const outcome=target.value,tree=data.decisionTreeResults.tasks[outcome].trees.find(t=>t.depth===Number(depth.value));
+   const outcome=target.value,tree=tasks[outcome].trees.find(t=>t.depth===Number(depth.value));
    const root=d3.hierarchy(tree.root);
    d3.tree().nodeSize([68,270])(root);
    const [low,high]=d3.extent(root.descendants(),d=>d.x);

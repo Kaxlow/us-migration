@@ -130,13 +130,16 @@ def sample(frame, root, name):
 
 
 def evaluate(model, baseline, x_test, y_test, classes, counties, root, outcome):
-    predicted, base = model.predict(x_test), baseline.predict(x_test)
+    predicted = model.predict(x_test)
     rows = counties.loc[x_test.index, ['county_fips','county_name','year','classification_split']].copy()
-    rows['actual'], rows['predicted'], rows['baseline'] = y_test, predicted, base
+    rows['actual'], rows['predicted'] = y_test, predicted
+    result = {'model': metrics(y_test, predicted, classes)}
+    if baseline is not None:
+        rows['baseline'] = baseline.predict(x_test)
+        result['baseline'] = metrics(y_test, rows['baseline'], classes)
     for i, label in enumerate(model.classes_):
         rows['probability_'+label.lower().replace(' ', '_')] = model.predict_proba(x_test)[:, i]
     rows.to_csv(root/'data'/f'{outcome}-predictions.csv', index=False)
-    result = {'model': metrics(y_test, predicted, classes), 'baseline': metrics(y_test, base, classes)}
     fig, axes = plt.subplots(1, 2, figsize=(11, 4))
     for ax, key, title in zip(axes, ['confusion', 'confusion_normalized'], ['County counts', 'Share of actual class']):
         matrix = np.asarray(result['model'][key])

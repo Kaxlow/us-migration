@@ -39,7 +39,7 @@ def write_json(path, value):
 
 def begin_analysis(root, topic):
     """Write a run in isolation; a failed notebook leaves the last result intact."""
-    if topic not in {'exploration', 'clustering', 'pca', 'classification/naive-bayes', 'classification/decision-trees'}:
+    if topic not in {'exploration', 'clustering', 'pca', 'classification/naive-bayes', 'classification/decision-trees', 'regression', 'adaboost'}:
         raise ValueError('Unknown analysis topic')
     parent = Path(root)/'data/interim/analysis-runs'
     parent.mkdir(parents=True, exist_ok=True)
@@ -102,16 +102,26 @@ def classification_files(root):
     if nb['context'] != dt['context']:
         raise ValueError('Classification provenance differs; refresh both analyses on the same input and specification')
     merged = {}
-    for files in bundles:
-        for name, content in files.items():
+    rows = []
+    for method, bundle, files in zip(['naive-bayes', 'decision-trees'], [nb, dt], bundles):
+        # Retain the original three public URLs. New results with the same
+        # filename live under the method directory in the combined bundle.
+        renamed = {}
+        for outcome, task in bundle['tasks'].items():
+            original = (method == 'naive-bayes') == (outcome == 'inflow')
+            prefix = outcome if original else f'{method}/{outcome}'
+            task['result_prefix'] = prefix
+            for folder, suffix in [('data', 'predictions.csv'), ('data', 'tuning.csv'),
+                                   ('figures', 'comparison.png'), ('figures', 'confusion.png')]:
+                renamed[f'{folder}/{outcome}-{suffix}'] = f'{folder}/{prefix}-{suffix}'
+            rows.append({'outcome': outcome, 'model': 'Multinomial NB' if method == 'naive-bayes' else 'Decision tree',
+                         'test_count': task['test_count'], **{key: task['model'][key] for key in ['accuracy', 'balanced_accuracy', 'macro_f1']},
+                         'baseline_accuracy': task['baseline']['accuracy'], 'baseline_macro_f1': task['baseline']['macro_f1']})
+        for key, content in files.items():
+            name = renamed.get(key, key)
             if name in merged and merged[name] != content:
                 raise ValueError(f'Classification shared artifact differs: {name}')
             merged[name] = content
-    rows = []
-    for outcome, task in {**nb['tasks'], **dt['tasks']}.items():
-        rows.append({'outcome': outcome, 'model': 'Multinomial NB' if outcome == 'inflow' else 'Decision tree',
-                     'test_count': task['test_count'], **{key: task['model'][key] for key in ['accuracy', 'balanced_accuracy', 'macro_f1']},
-                     'baseline_accuracy': task['baseline']['accuracy'], 'baseline_macro_f1': task['baseline']['macro_f1']})
     stream = io.StringIO(newline='')
     writer = csv.DictWriter(stream, fieldnames=list(rows[0])); writer.writeheader(); writer.writerows(rows)
     merged['data/question-9-results.csv'] = stream.getvalue().encode()
@@ -151,7 +161,7 @@ def website_bundle(root, topic, files):
 
 def export_topics(root, topics=None):
     root = Path(root)
-    available = [t for t in ['cleaning','exploration','clustering','pca'] if (root/'reports/analyses'/t/'manifest.json').exists()]
+    available = [t for t in ['cleaning','exploration','clustering','pca','regression','adaboost'] if (root/'reports/analyses'/t/'manifest.json').exists()]
     if all((root/'reports/analyses/classification'/t/'manifest.json').exists() for t in ['naive-bayes','decision-trees']):
         available.append('classification')
     selected = available if topics is None else list(dict.fromkeys(topics))
@@ -170,6 +180,7 @@ def refresh_findings(root):
     data = Path(root)/'website/data'
     sources = {'exploration':'exploration/analysis.json','clustering':'clustering/clustering.json',
                'pca':'pca/pca.json','naive-bayes':'classification/naive-bayes.json','decision-trees':'classification/decision-trees.json'}
+    sources.update({topic: f'{topic}/{topic}.json' for topic in ['regression', 'adaboost']})
     result = {}
     hashes = {}
     for topic, relative in sources.items():
@@ -182,9 +193,15 @@ def refresh_findings(root):
             result[topic] = {'year':value['latest'], 'counties':value['counties'], 'captions':value['captions'], 'associations':value['associations']}
         elif topic in ['clustering','pca']:
             result[topic] = {key:value[key] for key in ['year','counties','conclusions']}
+        elif topic in ['regression', 'adaboost']:
+            keys = ['accuracy', 'reference_accuracy', 'reference', 'difference_correct', 'test_count', 'cv_gain']
+            result[topic] = {'tasks': {o: {k: t[k] for k in keys} for o, t in value['tasks'].items()}}
+            if topic == 'regression':
+                result[topic].update(linear=value['linear'], age_odds=value['age_odds'],
+                                     education_odds=value['education_odds'])
         else:
             for outcome, task in value['tasks'].items():
-                result.setdefault('classification',{})[outcome] = {'model':task['model'], 'baseline':task['baseline'], 'test_count':task['test_count'], 'conclusions':task['conclusions']}
+                result.setdefault('classification',{}).setdefault(topic,{})[outcome] = {'model':task['model'], 'baseline':task['baseline'], 'test_count':task['test_count'], 'conclusions':task['conclusions']}
     result['inputHashes'] = hashes
     result['consistentInput'] = len(set(hashes.values())) <= 1
     write_json(data/'findings.json',result)

@@ -24,7 +24,7 @@ def read(name): return json.loads((OUT/name).read_text(encoding='utf-8'))
 def bundle():
     nb,dt=read('naive-bayes.json'),read('decision-trees.json')
     assert nb['context']==dt['context']==read('context.json')
-    return nb['context'], {**nb['tasks'],**dt['tasks']}
+    return nb['context'], {'Multinomial NB': nb['tasks'], 'Decision tree': dt['tasks']}
 
 @pytest.fixture(scope='module')
 def panel():
@@ -65,13 +65,13 @@ def test_shared_split_and_training_derived_labels(panel,bundle):
 
 def notebook_nb_pipeline():
     book=nbformat.read(ROOT/'notebooks/naive_bayes.ipynb',as_version=4)
-    cell=next(c.source for c in book.cells if c.cell_type=='code' and 'pipeline = Pipeline(' in c.source)
-    tree=ast.parse(cell)
-    # Instantiate the actual notebook specification without running its workflow.
+    # Instantiate the shared Data Prep binner and the model search in notebook order.
     nodes=[]
-    for node in tree.body:
-        if isinstance(node,ast.Expr): break
-        nodes.append(node)
+    for marker in ('binner = KBinsDiscretizer(', 'pipeline = Pipeline('):
+        cell=next(c.source for c in book.cells if c.cell_type=='code' and marker in c.source)
+        for node in ast.parse(cell).body:
+            if isinstance(node,ast.For): break
+            nodes.append(node)
     from sklearn.model_selection import GridSearchCV
     scope={'GridSearchCV':GridSearchCV,'cv':StratifiedKFold(5,shuffle=True,random_state=42)}
     exec(compile(ast.Module(body=nodes,type_ignores=[]),'notebook-pipeline','exec'),scope)
@@ -112,9 +112,11 @@ def test_nb_preprocessing_fold_isolation_and_extremes(monkeypatch):
         start+=bins
 
 @pytest.mark.parametrize('outcome',['inflow','outflow','net'])
-def test_predictions_metrics_baseline_and_selection(outcome,bundle):
-    context,tasks=bundle;t=tasks[outcome]
-    rows=pd.read_csv(OUT/f'{outcome}-predictions.csv',dtype={'county_fips':str})
+@pytest.mark.parametrize('method', ['Multinomial NB','Decision tree'])
+def test_predictions_metrics_baseline_and_selection(outcome,method,bundle):
+    t=bundle[1][method][outcome]
+    prefix=t['result_prefix']
+    rows=pd.read_csv(OUT/f'{prefix}-predictions.csv',dtype={'county_fips':str})
     profiles=pd.read_csv(OUT/'county-profiles.csv',dtype={'county_fips':str}).set_index('county_fips')
     assert len(rows)==rows.county_fips.nunique()==t['test_count']==610
     assert (rows.classification_split=='test').all()
@@ -131,8 +133,8 @@ def test_predictions_metrics_baseline_and_selection(outcome,bundle):
     assert rows.baseline.nunique()==1 and rows.baseline.iloc[0] in counts[counts==counts.max()].index
     probabilities=rows.filter(like='probability_').to_numpy()
     assert ((probabilities>=0)&(probabilities<=1)).all() and np.allclose(probabilities.sum(axis=1),1)
-    tuning=pd.read_csv(OUT/f'{outcome}-tuning.csv')
-    if outcome=='inflow':
+    tuning=pd.read_csv(OUT/f'{prefix}-tuning.csv')
+    if method=='Multinomial NB':
         expected=tuning.sort_values(['mean_test_score','alpha'],ascending=[False,False]).iloc[0]
         assert len(tuning)==3 and t['selected']['alpha']==expected.alpha
     else:
@@ -144,8 +146,8 @@ def test_predictions_metrics_baseline_and_selection(outcome,bundle):
 
 def test_tree_structure_and_predictions(panel,bundle):
     counties,x,_=prepare_classification(panel)
-    for outcome in ['outflow','net']:
-        t=bundle[1][outcome]
+    for outcome,t in bundle[1]['Decision tree'].items():
+        prefix=t['result_prefix']
         assert [tree['depth'] for tree in t['trees']]==[2,4,6]
         for tree in t['trees']:
             nodes=[]
@@ -167,7 +169,7 @@ def test_tree_structure_and_predictions(panel,bundle):
             if 'children' not in node:return node['prediction']
             return predict(row,node['children'][int(np.float32(row[node['feature']])>node['threshold'])])
         xt=task_rows(counties,x,outcome)[1]
-        saved=pd.read_csv(OUT/f'{outcome}-predictions.csv')
+        saved=pd.read_csv(OUT/f'{prefix}-predictions.csv')
         assert [predict(row,selected['root']) for _,row in xt.iterrows()]==saved.predicted.tolist()
 
 def test_saved_notebooks_and_assets(bundle):
@@ -179,15 +181,17 @@ def test_saved_notebooks_and_assets(bundle):
         assert not any(o.output_type=='error' for c in cells for o in c.outputs)
         assert sum('image/png' in o.get('data',{}) for c in cells for o in c.outputs)>=8
         for cell in cells:compile(cell.source,name,'exec')
-    for task in bundle[1].values():
+    for task in (t for tasks in bundle[1].values() for t in tasks.values()):
         for sample in task['samples']:
             frame=pd.read_csv(OUT/(sample['name']+'.csv'))
             assert len(frame)==20 and list(frame)==sample['columns']
             for image in sample['images']:assert (ROOT/'website/assets/classification'/image).exists()
-    summary=pd.read_csv(OUT/'question-9-results.csv').set_index('outcome')
-    for outcome,task in bundle[1].items():
-        for metric in ['accuracy','balanced_accuracy','macro_f1']:
-            assert summary.loc[outcome,metric]==pytest.approx(task['model'][metric])
+    summary=pd.read_csv(OUT/'question-9-results.csv').set_index(['model','outcome'])
+    assert summary.index.is_unique and len(summary)==6
+    for method,tasks in bundle[1].items():
+        for outcome,task in tasks.items():
+            for metric in ['accuracy','balanced_accuracy','macro_f1']:
+                assert summary.loc[(method,outcome),metric]==pytest.approx(task['model'][metric])
     assert json.loads((ROOT/'website/data/introduction.json').read_text(encoding='utf-8'))['questions'][8]['text']==QUESTION
 
 def test_source_provenance_when_available(bundle):

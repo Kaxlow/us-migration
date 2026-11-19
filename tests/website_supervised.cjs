@@ -10,7 +10,7 @@ const server=require('node:http').createServer((req,res)=>{
 (async()=>{
  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
  const url=`http://127.0.0.1:${server.address().port}/`;
- const data={...JSON.parse(fs.readFileSync(path.join(root,'data/classification/naive-bayes.json'))).tasks,...JSON.parse(fs.readFileSync(path.join(root,'data/classification/decision-trees.json'))).tasks};
+ const bundles=Object.fromEntries([['naivebayes','naive-bayes'],['dectrees','decision-trees']].map(([chapter,file])=>[chapter,JSON.parse(fs.readFileSync(path.join(root,'data/classification/'+file+'.json'))).tasks]));
  let browser;
  try{
   browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_EXECUTABLE?{executablePath:process.env.CHROMIUM_EXECUTABLE}:{})});
@@ -24,7 +24,7 @@ const server=require('node:http').createServer((req,res)=>{
     await page.waitForSelector('.confusion-plot .main-svg');
     await page.evaluate(()=>document.fonts.ready);
     assert.deepEqual(await page.locator('.section-title').allTextContents(),['Overview','Data Prep','Code','Results','Conclusion']);
-    const tasks=chapter==='naivebayes'?['inflow']:['outflow','net'];
+    const tasks=['inflow','outflow','net'],data=bundles[chapter];
     for(const outcome of tasks){
      const plot=page.locator('#'+outcome+'-confusion');
      const selector=page.getByLabel(outcome+' confusion matrix display');
@@ -42,7 +42,7 @@ const server=require('node:http').createServer((req,res)=>{
     const [received]=await Promise.all([page.waitForEvent('download'),download.click()]);
     assert(received.suggestedFilename().endsWith('-predictions.csv'));
     if(chapter==='dectrees'){
-     for(const target of ['outflow','net'])for(const depth of ['2','4','6']){
+     for(const target of tasks)for(const depth of ['2','4','6']){
       await page.locator('#tree-target').selectOption(target);await page.locator('#tree-depth').selectOption(depth);
       const tree=data[target].trees.find(t=>t.depth===Number(depth));
       assert.equal(await page.locator('.tree-scroll g[role=button]').count(),tree.node_count);

@@ -784,8 +784,1210 @@
       "conclusions": [
         "The selected Multinomial Naive Bayes model (alpha 1) correctly classifies 50.8% of 610 held-out counties by 2023 inflow-rate tertile. In comparison, the majority baseline achieves 36.4%. Macro-F1 rises from 0.178 for the baseline to 0.498 for the model, and balanced accuracy is 50.1%. County characteristics therefore provide useful, though limited, information about relative inflow intensity.",
         "The medium-inflow class has the lowest recall (34.6%), showing that counties in the middle of the inflow distribution are harder to separate using these binned characteristics. Mean training-fold macro-F1 is 0.513 and validation macro-F1 is 0.501; the small gap suggests similar performance across the fitted and held-out training folds.",
-        "This answers the inflow portion of Question 9. Rate tertiles describe relative intensity using training-derived thresholds. The fitted indicator patterns describe associations; correlated predictors, quantile binning and the conditional-independence assumption constrain interpretation. The evidence supports retrospective classification on the observed 2023 cohort."
-      ]
+        "Rate tertiles describe relative intensity using training-derived thresholds. The fitted indicator patterns describe associations; correlated predictors, quantile binning and the conditional-independence assumption constrain interpretation. The evidence supports retrospective classification on the observed 2023 cohort."
+      ],
+      "result_prefix": "inflow"
+    },
+    "outflow": {
+      "model": {
+        "accuracy": 0.4934426229508197,
+        "balanced_accuracy": 0.48945433705431846,
+        "macro_f1": 0.4791485395061051,
+        "classes": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion": [
+          [
+            127,
+            39,
+            45
+          ],
+          [
+            88,
+            53,
+            55
+          ],
+          [
+            38,
+            44,
+            121
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.6018957345971564,
+            0.1848341232227488,
+            0.2132701421800948
+          ],
+          [
+            0.4489795918367347,
+            0.27040816326530615,
+            0.28061224489795916
+          ],
+          [
+            0.18719211822660098,
+            0.21674876847290642,
+            0.5960591133004927
+          ]
+        ],
+        "classification_report": {
+          "Low": {
+            "precision": 0.5019762845849802,
+            "recall": 0.6018957345971564,
+            "f1-score": 0.5474137931034483,
+            "support": 211.0
+          },
+          "Medium": {
+            "precision": 0.3897058823529412,
+            "recall": 0.27040816326530615,
+            "f1-score": 0.3192771084337349,
+            "support": 196.0
+          },
+          "High": {
+            "precision": 0.5475113122171946,
+            "recall": 0.5960591133004927,
+            "f1-score": 0.5707547169811321,
+            "support": 203.0
+          },
+          "accuracy": 0.4934426229508197,
+          "macro avg": {
+            "precision": 0.479731159718372,
+            "recall": 0.48945433705431834,
+            "f1-score": 0.4791485395061051,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.48105597601425876,
+            "recall": 0.4934426229508197,
+            "f1-score": 0.48187841171313034,
+            "support": 610.0
+          }
+        }
+      },
+      "baseline": {
+        "accuracy": 0.34590163934426227,
+        "balanced_accuracy": 0.3333333333333333,
+        "macro_f1": 0.17133576938692652,
+        "classes": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion": [
+          [
+            211,
+            0,
+            0
+          ],
+          [
+            196,
+            0,
+            0
+          ],
+          [
+            203,
+            0,
+            0
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "classification_report": {
+          "Low": {
+            "precision": 0.34590163934426227,
+            "recall": 1.0,
+            "f1-score": 0.5140073081607796,
+            "support": 211.0
+          },
+          "Medium": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 196.0
+          },
+          "High": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 203.0
+          },
+          "accuracy": 0.34590163934426227,
+          "macro avg": {
+            "precision": 0.11530054644808742,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.17133576938692652,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.1196479441010481,
+            "recall": 0.34590163934426227,
+            "f1-score": 0.17779597052774507,
+            "support": 610.0
+          }
+        }
+      },
+      "outcome": "outflow",
+      "selected": {
+        "alpha": 1.0
+      },
+      "train_count": 2440,
+      "test_count": 610,
+      "samples": [
+        {
+          "name": "nb-outflow-labeled-source",
+          "columns": [
+            "county_fips",
+            "county_name",
+            "outflow_individuals_per_1000",
+            "outflow_class",
+            "classification_split"
+          ],
+          "images": [
+            "nb-outflow-labeled-source-1.png"
+          ]
+        },
+        {
+          "name": "nb-outflow-characteristics-train",
+          "columns": [
+            "log10_population",
+            "median_age",
+            "log10_income",
+            "log10_home_value",
+            "log10_rent",
+            "poverty_pct",
+            "unemployment_pct",
+            "vacancy_pct",
+            "homeownership_pct",
+            "bachelors_plus_pct",
+            "log1p_incidents",
+            "precipitation_inches",
+            "temperature_f",
+            "target"
+          ],
+          "images": [
+            "nb-characteristics-train-1.png",
+            "nb-characteristics-train-2.png",
+            "nb-outflow-characteristics-train-3.png"
+          ]
+        },
+        {
+          "name": "nb-outflow-characteristics-test",
+          "columns": [
+            "log10_population",
+            "median_age",
+            "log10_income",
+            "log10_home_value",
+            "log10_rent",
+            "poverty_pct",
+            "unemployment_pct",
+            "vacancy_pct",
+            "homeownership_pct",
+            "bachelors_plus_pct",
+            "log1p_incidents",
+            "precipitation_inches",
+            "temperature_f",
+            "target"
+          ],
+          "images": [
+            "nb-characteristics-test-1.png",
+            "nb-characteristics-test-2.png",
+            "nb-outflow-characteristics-test-3.png"
+          ]
+        },
+        {
+          "name": "nb-outflow-encoded-train",
+          "columns": [
+            "log10_population_0.0",
+            "log10_population_1.0",
+            "log10_population_2.0",
+            "log10_population_3.0",
+            "log10_population_4.0",
+            "median_age_0.0",
+            "median_age_1.0",
+            "median_age_2.0",
+            "median_age_3.0",
+            "median_age_4.0",
+            "log10_income_0.0",
+            "log10_income_1.0",
+            "log10_income_2.0",
+            "log10_income_3.0",
+            "log10_income_4.0",
+            "log10_home_value_0.0",
+            "log10_home_value_1.0",
+            "log10_home_value_2.0",
+            "log10_home_value_3.0",
+            "log10_home_value_4.0",
+            "log10_rent_0.0",
+            "log10_rent_1.0",
+            "log10_rent_2.0",
+            "log10_rent_3.0",
+            "log10_rent_4.0",
+            "poverty_pct_0.0",
+            "poverty_pct_1.0",
+            "poverty_pct_2.0",
+            "poverty_pct_3.0",
+            "poverty_pct_4.0",
+            "unemployment_pct_0.0",
+            "unemployment_pct_1.0",
+            "unemployment_pct_2.0",
+            "unemployment_pct_3.0",
+            "unemployment_pct_4.0",
+            "vacancy_pct_0.0",
+            "vacancy_pct_1.0",
+            "vacancy_pct_2.0",
+            "vacancy_pct_3.0",
+            "vacancy_pct_4.0",
+            "homeownership_pct_0.0",
+            "homeownership_pct_1.0",
+            "homeownership_pct_2.0",
+            "homeownership_pct_3.0",
+            "homeownership_pct_4.0",
+            "bachelors_plus_pct_0.0",
+            "bachelors_plus_pct_1.0",
+            "bachelors_plus_pct_2.0",
+            "bachelors_plus_pct_3.0",
+            "bachelors_plus_pct_4.0",
+            "log1p_incidents_0.0",
+            "log1p_incidents_1.0",
+            "precipitation_inches_0.0",
+            "precipitation_inches_1.0",
+            "precipitation_inches_2.0",
+            "precipitation_inches_3.0",
+            "precipitation_inches_4.0",
+            "temperature_f_0.0",
+            "temperature_f_1.0",
+            "temperature_f_2.0",
+            "temperature_f_3.0",
+            "temperature_f_4.0",
+            "target"
+          ],
+          "images": [
+            "nb-outflow-encoded-train-1.png",
+            "nb-outflow-encoded-train-2.png",
+            "nb-outflow-encoded-train-3.png",
+            "nb-outflow-encoded-train-4.png",
+            "nb-outflow-encoded-train-5.png",
+            "nb-outflow-encoded-train-6.png",
+            "nb-outflow-encoded-train-7.png",
+            "nb-outflow-encoded-train-8.png",
+            "nb-outflow-encoded-train-9.png",
+            "nb-outflow-encoded-train-10.png",
+            "nb-outflow-encoded-train-11.png"
+          ]
+        },
+        {
+          "name": "nb-outflow-encoded-test",
+          "columns": [
+            "log10_population_0.0",
+            "log10_population_1.0",
+            "log10_population_2.0",
+            "log10_population_3.0",
+            "log10_population_4.0",
+            "median_age_0.0",
+            "median_age_1.0",
+            "median_age_2.0",
+            "median_age_3.0",
+            "median_age_4.0",
+            "log10_income_0.0",
+            "log10_income_1.0",
+            "log10_income_2.0",
+            "log10_income_3.0",
+            "log10_income_4.0",
+            "log10_home_value_0.0",
+            "log10_home_value_1.0",
+            "log10_home_value_2.0",
+            "log10_home_value_3.0",
+            "log10_home_value_4.0",
+            "log10_rent_0.0",
+            "log10_rent_1.0",
+            "log10_rent_2.0",
+            "log10_rent_3.0",
+            "log10_rent_4.0",
+            "poverty_pct_0.0",
+            "poverty_pct_1.0",
+            "poverty_pct_2.0",
+            "poverty_pct_3.0",
+            "poverty_pct_4.0",
+            "unemployment_pct_0.0",
+            "unemployment_pct_1.0",
+            "unemployment_pct_2.0",
+            "unemployment_pct_3.0",
+            "unemployment_pct_4.0",
+            "vacancy_pct_0.0",
+            "vacancy_pct_1.0",
+            "vacancy_pct_2.0",
+            "vacancy_pct_3.0",
+            "vacancy_pct_4.0",
+            "homeownership_pct_0.0",
+            "homeownership_pct_1.0",
+            "homeownership_pct_2.0",
+            "homeownership_pct_3.0",
+            "homeownership_pct_4.0",
+            "bachelors_plus_pct_0.0",
+            "bachelors_plus_pct_1.0",
+            "bachelors_plus_pct_2.0",
+            "bachelors_plus_pct_3.0",
+            "bachelors_plus_pct_4.0",
+            "log1p_incidents_0.0",
+            "log1p_incidents_1.0",
+            "precipitation_inches_0.0",
+            "precipitation_inches_1.0",
+            "precipitation_inches_2.0",
+            "precipitation_inches_3.0",
+            "precipitation_inches_4.0",
+            "temperature_f_0.0",
+            "temperature_f_1.0",
+            "temperature_f_2.0",
+            "temperature_f_3.0",
+            "temperature_f_4.0",
+            "target"
+          ],
+          "images": [
+            "nb-outflow-encoded-test-1.png",
+            "nb-outflow-encoded-test-2.png",
+            "nb-outflow-encoded-test-3.png",
+            "nb-outflow-encoded-test-4.png",
+            "nb-outflow-encoded-test-5.png",
+            "nb-outflow-encoded-test-6.png",
+            "nb-outflow-encoded-test-7.png",
+            "nb-outflow-encoded-test-8.png",
+            "nb-outflow-encoded-test-9.png",
+            "nb-outflow-encoded-test-10.png",
+            "nb-outflow-encoded-test-11.png"
+          ]
+        }
+      ],
+      "tuning": [
+        {
+          "alpha": 1.0,
+          "mean_train_score": 0.496720897719414,
+          "mean_test_score": 0.47692089407912,
+          "std_test_score": 0.024502819947075
+        },
+        {
+          "alpha": 0.1,
+          "mean_train_score": 0.496956345649253,
+          "mean_test_score": 0.47692089407912,
+          "std_test_score": 0.024502819947075
+        },
+        {
+          "alpha": 10.0,
+          "mean_train_score": 0.49551907043625,
+          "mean_test_score": 0.473924100359564,
+          "std_test_score": 0.024799287237723
+        }
+      ],
+      "preprocessing": {
+        "log10_population": {
+          "edges": [
+            2.873320601815399,
+            3.9633060100225412,
+            4.279912734467099,
+            4.574163225192233,
+            4.995427207992659,
+            6.652438490724675
+          ],
+          "effective_bins": 5
+        },
+        "median_age": {
+          "edges": [
+            21.4,
+            37.9,
+            40.56,
+            42.6,
+            45.4,
+            68.4
+          ],
+          "effective_bins": 5
+        },
+        "log10_income": {
+          "edges": [
+            4.405260961594783,
+            4.718785587281338,
+            4.7784710621605235,
+            4.826251076775331,
+            4.885910526238964,
+            5.252141564267438
+          ],
+          "effective_bins": 5
+        },
+        "log10_home_value": {
+          "edges": [
+            4.6551384348113825,
+            5.079832175613958,
+            5.190891716922169,
+            5.298197867109815,
+            5.432006687269598,
+            6.1744959193753
+          ],
+          "effective_bins": 5
+        },
+        "log10_rent": {
+          "edges": [
+            2.509202522331103,
+            2.862131379313037,
+            2.90687353472207,
+            2.9556877503135057,
+            3.0362295440862948,
+            3.461348433647983
+          ],
+          "effective_bins": 5
+        },
+        "poverty_pct": {
+          "edges": [
+            1.702195354756602,
+            9.309966100504102,
+            12.042252523634028,
+            14.68467952910399,
+            18.65082454465392,
+            52.79381984549614
+          ],
+          "effective_bins": 5
+        },
+        "unemployment_pct": {
+          "edges": [
+            0.0,
+            3.0325064524145473,
+            3.998076893042087,
+            4.9097595124797735,
+            6.1504028732595994,
+            21.53960029607698
+          ],
+          "effective_bins": 5
+        },
+        "vacancy_pct": {
+          "edges": [
+            1.7065579049050124,
+            8.384766332972866,
+            12.471090333341067,
+            16.806028681225982,
+            22.714347128993104,
+            77.31601731601732
+          ],
+          "effective_bins": 5
+        },
+        "homeownership_pct": {
+          "edges": [
+            20.26894713309827,
+            67.30887033303154,
+            72.5692057403672,
+            76.39970822622564,
+            79.98688345402377,
+            97.38527214514407
+          ],
+          "effective_bins": 5
+        },
+        "bachelors_plus_pct": {
+          "edges": [
+            5.748537589369539,
+            15.943531314906535,
+            19.636164228081906,
+            23.804406011804144,
+            31.092657813305586,
+            79.72574911122398
+          ],
+          "effective_bins": 5
+        },
+        "log1p_incidents": {
+          "edges": [
+            0.0,
+            0.6931471805599453,
+            1.6094379124341003
+          ],
+          "effective_bins": 2
+        },
+        "precipitation_inches": {
+          "edges": [
+            3.5,
+            24.208000000000002,
+            32.686,
+            41.577999999999996,
+            48.512,
+            95.86
+          ],
+          "effective_bins": 5
+        },
+        "temperature_f": {
+          "edges": [
+            34.925000000000004,
+            49.05833333333334,
+            53.958333333333336,
+            58.553333333333335,
+            64.16833333333334,
+            77.70833333333333
+          ],
+          "effective_bins": 5
+        }
+      },
+      "selected_cv_macro_f1": 0.4769208940791202,
+      "selected_train_macro_f1": 0.49672089771941375,
+      "patterns": [
+        {
+          "class": "High",
+          "indicator": "log10_rent_4.0",
+          "relative_log_likelihood": 0.7920181089605212
+        },
+        {
+          "class": "High",
+          "indicator": "log10_home_value_4.0",
+          "relative_log_likelihood": 0.7351263070279836
+        },
+        {
+          "class": "High",
+          "indicator": "log10_income_4.0",
+          "relative_log_likelihood": 0.6888263328322841
+        },
+        {
+          "class": "High",
+          "indicator": "bachelors_plus_pct_4.0",
+          "relative_log_likelihood": 0.6666680038668371
+        },
+        {
+          "class": "High",
+          "indicator": "median_age_0.0",
+          "relative_log_likelihood": 0.5515314595223897
+        },
+        {
+          "class": "Low",
+          "indicator": "log10_rent_0.0",
+          "relative_log_likelihood": 0.5626007489989471
+        },
+        {
+          "class": "Low",
+          "indicator": "log10_home_value_0.0",
+          "relative_log_likelihood": 0.45568695425291406
+        },
+        {
+          "class": "Low",
+          "indicator": "log10_home_value_1.0",
+          "relative_log_likelihood": 0.40492461581933714
+        },
+        {
+          "class": "Low",
+          "indicator": "temperature_f_1.0",
+          "relative_log_likelihood": 0.37011283484616264
+        },
+        {
+          "class": "Low",
+          "indicator": "median_age_3.0",
+          "relative_log_likelihood": 0.34469931030569523
+        },
+        {
+          "class": "Medium",
+          "indicator": "log10_income_0.0",
+          "relative_log_likelihood": 0.18533651791646566
+        },
+        {
+          "class": "Medium",
+          "indicator": "log10_rent_2.0",
+          "relative_log_likelihood": 0.18129610714354083
+        },
+        {
+          "class": "Medium",
+          "indicator": "bachelors_plus_pct_0.0",
+          "relative_log_likelihood": 0.16155616124967498
+        },
+        {
+          "class": "Medium",
+          "indicator": "precipitation_inches_4.0",
+          "relative_log_likelihood": 0.1459165972861065
+        },
+        {
+          "class": "Medium",
+          "indicator": "log10_home_value_2.0",
+          "relative_log_likelihood": 0.14306223436748855
+        }
+      ],
+      "conclusions": [
+        "The selected Multinomial Naive Bayes model (alpha 1) correctly classifies 301 of 610 held-out counties (49.3%) by 2023 outflow-rate tertile. The majority baseline correctly classifies 211 (34.6%). Macro-F1 rises from 0.171 for the baseline to 0.479 for the model, and balanced accuracy is 48.9%. County characteristics help distinguish relative outflow intensity, although the model correctly classifies only about half the counties.",
+        "The model identifies 53 of 196 medium-outflow counties (27.0%), its lowest recall across the three classes. The binned characteristics distinguish counties at either end of the outflow distribution more readily than counties in the middle. Mean training-fold macro-F1 is 0.497 and validation macro-F1 is 0.477, a modest drop on counties held out within each fold.",
+        "The outflow tertiles measure intensity relative to cutoffs learned from the training counties. Quantile bins group counties with different predictor values together, and correlated characteristics can contribute overlapping evidence under the conditional-independence assumption. The results describe associations in the 2023 cohort."
+      ],
+      "result_prefix": "naive-bayes/outflow"
+    },
+    "net": {
+      "model": {
+        "accuracy": 0.6770491803278689,
+        "balanced_accuracy": 0.6565142706131079,
+        "macro_f1": 0.6582691361605684,
+        "classes": [
+          "Net outflow",
+          "Net inflow"
+        ],
+        "confusion": [
+          [
+            135,
+            123
+          ],
+          [
+            74,
+            278
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.5232558139534884,
+            0.47674418604651164
+          ],
+          [
+            0.21022727272727273,
+            0.7897727272727273
+          ]
+        ],
+        "classification_report": {
+          "Net outflow": {
+            "precision": 0.645933014354067,
+            "recall": 0.5232558139534884,
+            "f1-score": 0.5781584582441114,
+            "support": 258.0
+          },
+          "Net inflow": {
+            "precision": 0.6932668329177057,
+            "recall": 0.7897727272727273,
+            "f1-score": 0.7383798140770252,
+            "support": 352.0
+          },
+          "accuracy": 0.6770491803278689,
+          "macro avg": {
+            "precision": 0.6695999236358864,
+            "recall": 0.6565142706131079,
+            "f1-score": 0.6582691361605684,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.6732469555580028,
+            "recall": 0.6770491803278689,
+            "f1-score": 0.6706140602985141,
+            "support": 610.0
+          }
+        }
+      },
+      "baseline": {
+        "accuracy": 0.5770491803278689,
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.3659043659043659,
+        "classes": [
+          "Net outflow",
+          "Net inflow"
+        ],
+        "confusion": [
+          [
+            0,
+            258
+          ],
+          [
+            0,
+            352
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "classification_report": {
+          "Net outflow": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 258.0
+          },
+          "Net inflow": {
+            "precision": 0.5770491803278689,
+            "recall": 1.0,
+            "f1-score": 0.7318087318087318,
+            "support": 352.0
+          },
+          "accuracy": 0.5770491803278689,
+          "macro avg": {
+            "precision": 0.28852459016393445,
+            "recall": 0.5,
+            "f1-score": 0.3659043659043659,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.3329857565170653,
+            "recall": 0.5770491803278689,
+            "f1-score": 0.42228962884700594,
+            "support": 610.0
+          }
+        }
+      },
+      "outcome": "net",
+      "selected": {
+        "alpha": 1.0
+      },
+      "train_count": 2432,
+      "test_count": 610,
+      "samples": [
+        {
+          "name": "nb-net-labeled-source",
+          "columns": [
+            "county_fips",
+            "county_name",
+            "net_individuals_per_1000",
+            "net_class",
+            "classification_split"
+          ],
+          "images": [
+            "nb-net-labeled-source-1.png"
+          ]
+        },
+        {
+          "name": "nb-net-characteristics-train",
+          "columns": [
+            "log10_population",
+            "median_age",
+            "log10_income",
+            "log10_home_value",
+            "log10_rent",
+            "poverty_pct",
+            "unemployment_pct",
+            "vacancy_pct",
+            "homeownership_pct",
+            "bachelors_plus_pct",
+            "log1p_incidents",
+            "precipitation_inches",
+            "temperature_f",
+            "target"
+          ],
+          "images": [
+            "nb-characteristics-train-1.png",
+            "nb-characteristics-train-2.png",
+            "nb-net-characteristics-train-3.png"
+          ]
+        },
+        {
+          "name": "nb-net-characteristics-test",
+          "columns": [
+            "log10_population",
+            "median_age",
+            "log10_income",
+            "log10_home_value",
+            "log10_rent",
+            "poverty_pct",
+            "unemployment_pct",
+            "vacancy_pct",
+            "homeownership_pct",
+            "bachelors_plus_pct",
+            "log1p_incidents",
+            "precipitation_inches",
+            "temperature_f",
+            "target"
+          ],
+          "images": [
+            "nb-characteristics-test-1.png",
+            "nb-characteristics-test-2.png",
+            "nb-net-characteristics-test-3.png"
+          ]
+        },
+        {
+          "name": "nb-net-encoded-train",
+          "columns": [
+            "log10_population_0.0",
+            "log10_population_1.0",
+            "log10_population_2.0",
+            "log10_population_3.0",
+            "log10_population_4.0",
+            "median_age_0.0",
+            "median_age_1.0",
+            "median_age_2.0",
+            "median_age_3.0",
+            "median_age_4.0",
+            "log10_income_0.0",
+            "log10_income_1.0",
+            "log10_income_2.0",
+            "log10_income_3.0",
+            "log10_income_4.0",
+            "log10_home_value_0.0",
+            "log10_home_value_1.0",
+            "log10_home_value_2.0",
+            "log10_home_value_3.0",
+            "log10_home_value_4.0",
+            "log10_rent_0.0",
+            "log10_rent_1.0",
+            "log10_rent_2.0",
+            "log10_rent_3.0",
+            "log10_rent_4.0",
+            "poverty_pct_0.0",
+            "poverty_pct_1.0",
+            "poverty_pct_2.0",
+            "poverty_pct_3.0",
+            "poverty_pct_4.0",
+            "unemployment_pct_0.0",
+            "unemployment_pct_1.0",
+            "unemployment_pct_2.0",
+            "unemployment_pct_3.0",
+            "unemployment_pct_4.0",
+            "vacancy_pct_0.0",
+            "vacancy_pct_1.0",
+            "vacancy_pct_2.0",
+            "vacancy_pct_3.0",
+            "vacancy_pct_4.0",
+            "homeownership_pct_0.0",
+            "homeownership_pct_1.0",
+            "homeownership_pct_2.0",
+            "homeownership_pct_3.0",
+            "homeownership_pct_4.0",
+            "bachelors_plus_pct_0.0",
+            "bachelors_plus_pct_1.0",
+            "bachelors_plus_pct_2.0",
+            "bachelors_plus_pct_3.0",
+            "bachelors_plus_pct_4.0",
+            "log1p_incidents_0.0",
+            "log1p_incidents_1.0",
+            "precipitation_inches_0.0",
+            "precipitation_inches_1.0",
+            "precipitation_inches_2.0",
+            "precipitation_inches_3.0",
+            "precipitation_inches_4.0",
+            "temperature_f_0.0",
+            "temperature_f_1.0",
+            "temperature_f_2.0",
+            "temperature_f_3.0",
+            "temperature_f_4.0",
+            "target"
+          ],
+          "images": [
+            "nb-net-encoded-train-1.png",
+            "nb-net-encoded-train-2.png",
+            "nb-net-encoded-train-3.png",
+            "nb-net-encoded-train-4.png",
+            "nb-net-encoded-train-5.png",
+            "nb-net-encoded-train-6.png",
+            "nb-net-encoded-train-7.png",
+            "nb-net-encoded-train-8.png",
+            "nb-net-encoded-train-9.png",
+            "nb-net-encoded-train-10.png",
+            "nb-net-encoded-train-11.png"
+          ]
+        },
+        {
+          "name": "nb-net-encoded-test",
+          "columns": [
+            "log10_population_0.0",
+            "log10_population_1.0",
+            "log10_population_2.0",
+            "log10_population_3.0",
+            "log10_population_4.0",
+            "median_age_0.0",
+            "median_age_1.0",
+            "median_age_2.0",
+            "median_age_3.0",
+            "median_age_4.0",
+            "log10_income_0.0",
+            "log10_income_1.0",
+            "log10_income_2.0",
+            "log10_income_3.0",
+            "log10_income_4.0",
+            "log10_home_value_0.0",
+            "log10_home_value_1.0",
+            "log10_home_value_2.0",
+            "log10_home_value_3.0",
+            "log10_home_value_4.0",
+            "log10_rent_0.0",
+            "log10_rent_1.0",
+            "log10_rent_2.0",
+            "log10_rent_3.0",
+            "log10_rent_4.0",
+            "poverty_pct_0.0",
+            "poverty_pct_1.0",
+            "poverty_pct_2.0",
+            "poverty_pct_3.0",
+            "poverty_pct_4.0",
+            "unemployment_pct_0.0",
+            "unemployment_pct_1.0",
+            "unemployment_pct_2.0",
+            "unemployment_pct_3.0",
+            "unemployment_pct_4.0",
+            "vacancy_pct_0.0",
+            "vacancy_pct_1.0",
+            "vacancy_pct_2.0",
+            "vacancy_pct_3.0",
+            "vacancy_pct_4.0",
+            "homeownership_pct_0.0",
+            "homeownership_pct_1.0",
+            "homeownership_pct_2.0",
+            "homeownership_pct_3.0",
+            "homeownership_pct_4.0",
+            "bachelors_plus_pct_0.0",
+            "bachelors_plus_pct_1.0",
+            "bachelors_plus_pct_2.0",
+            "bachelors_plus_pct_3.0",
+            "bachelors_plus_pct_4.0",
+            "log1p_incidents_0.0",
+            "log1p_incidents_1.0",
+            "precipitation_inches_0.0",
+            "precipitation_inches_1.0",
+            "precipitation_inches_2.0",
+            "precipitation_inches_3.0",
+            "precipitation_inches_4.0",
+            "temperature_f_0.0",
+            "temperature_f_1.0",
+            "temperature_f_2.0",
+            "temperature_f_3.0",
+            "temperature_f_4.0",
+            "target"
+          ],
+          "images": [
+            "nb-net-encoded-test-1.png",
+            "nb-net-encoded-test-2.png",
+            "nb-net-encoded-test-3.png",
+            "nb-net-encoded-test-4.png",
+            "nb-net-encoded-test-5.png",
+            "nb-net-encoded-test-6.png",
+            "nb-net-encoded-test-7.png",
+            "nb-net-encoded-test-8.png",
+            "nb-net-encoded-test-9.png",
+            "nb-net-encoded-test-10.png",
+            "nb-net-encoded-test-11.png"
+          ]
+        }
+      ],
+      "tuning": [
+        {
+          "alpha": 1.0,
+          "mean_train_score": 0.667843588248981,
+          "mean_test_score": 0.653449142345764,
+          "std_test_score": 0.015074530697497
+        },
+        {
+          "alpha": 0.1,
+          "mean_train_score": 0.66775245345014,
+          "mean_test_score": 0.653449142345764,
+          "std_test_score": 0.015074530697497
+        },
+        {
+          "alpha": 10.0,
+          "mean_train_score": 0.6670612685784,
+          "mean_test_score": 0.652484619403074,
+          "std_test_score": 0.014918503607875
+        }
+      ],
+      "preprocessing": {
+        "log10_population": {
+          "edges": [
+            2.873320601815399,
+            3.9660571092365053,
+            4.283870820789187,
+            4.5744387341257085,
+            4.995560611575793,
+            6.652438490724675
+          ],
+          "effective_bins": 5
+        },
+        "median_age": {
+          "edges": [
+            21.4,
+            37.9,
+            40.5,
+            42.6,
+            45.4,
+            68.4
+          ],
+          "effective_bins": 5
+        },
+        "log10_income": {
+          "edges": [
+            4.405260961594783,
+            4.7188138035803435,
+            4.778647482140413,
+            4.826432456573698,
+            4.886014430520427,
+            5.252141564267438
+          ],
+          "effective_bins": 5
+        },
+        "log10_home_value": {
+          "edges": [
+            4.6551384348113825,
+            5.080337799256237,
+            5.191338867214769,
+            5.298328974880703,
+            5.432904951518308,
+            6.1744959193753
+          ],
+          "effective_bins": 5
+        },
+        "log10_rent": {
+          "edges": [
+            2.509202522331103,
+            2.862131379313037,
+            2.90687353472207,
+            2.9561684304753633,
+            3.0362295440862948,
+            3.461348433647983
+          ],
+          "effective_bins": 5
+        },
+        "poverty_pct": {
+          "edges": [
+            1.702195354756602,
+            9.297919655455072,
+            12.035423188539077,
+            14.666163347794576,
+            18.60630343370257,
+            52.79381984549614
+          ],
+          "effective_bins": 5
+        },
+        "unemployment_pct": {
+          "edges": [
+            0.0,
+            3.0324699291484754,
+            3.995823165963577,
+            4.905975804801699,
+            6.148870704704912,
+            21.297429620563037
+          ],
+          "effective_bins": 5
+        },
+        "vacancy_pct": {
+          "edges": [
+            1.7065579049050124,
+            8.380002589465008,
+            12.434924497486792,
+            16.80904302183897,
+            22.688156716903393,
+            77.31601731601732
+          ],
+          "effective_bins": 5
+        },
+        "homeownership_pct": {
+          "edges": [
+            20.26894713309827,
+            67.29420494290024,
+            72.56688877932716,
+            76.40033583703003,
+            79.98295362946236,
+            97.38527214514407
+          ],
+          "effective_bins": 5
+        },
+        "bachelors_plus_pct": {
+          "edges": [
+            5.748537589369539,
+            15.954950833621714,
+            19.63428870503178,
+            23.851775824966357,
+            31.129343138830016,
+            79.72574911122398
+          ],
+          "effective_bins": 5
+        },
+        "log1p_incidents": {
+          "edges": [
+            0.0,
+            0.6931471805599453,
+            1.6094379124341003
+          ],
+          "effective_bins": 2
+        },
+        "precipitation_inches": {
+          "edges": [
+            3.5,
+            24.222,
+            32.694,
+            41.581999999999994,
+            48.528,
+            95.86
+          ],
+          "effective_bins": 5
+        },
+        "temperature_f": {
+          "edges": [
+            34.925000000000004,
+            49.06666666666666,
+            53.96166666666667,
+            58.60833333333333,
+            64.18166666666666,
+            77.70833333333333
+          ],
+          "effective_bins": 5
+        }
+      },
+      "selected_cv_macro_f1": 0.653449142345764,
+      "selected_train_macro_f1": 0.6678435882489808,
+      "patterns": [
+        {
+          "class": "Net inflow",
+          "indicator": "median_age_4.0",
+          "relative_log_likelihood": 0.33357994840574
+        },
+        {
+          "class": "Net inflow",
+          "indicator": "temperature_f_3.0",
+          "relative_log_likelihood": 0.2742850420925782
+        },
+        {
+          "class": "Net inflow",
+          "indicator": "homeownership_pct_4.0",
+          "relative_log_likelihood": 0.23407104714381521
+        },
+        {
+          "class": "Net inflow",
+          "indicator": "log10_home_value_3.0",
+          "relative_log_likelihood": 0.21787603242203968
+        },
+        {
+          "class": "Net inflow",
+          "indicator": "homeownership_pct_3.0",
+          "relative_log_likelihood": 0.19847927543828714
+        },
+        {
+          "class": "Net outflow",
+          "indicator": "homeownership_pct_0.0",
+          "relative_log_likelihood": 0.49115275287292093
+        },
+        {
+          "class": "Net outflow",
+          "indicator": "log10_home_value_0.0",
+          "relative_log_likelihood": 0.430136054484481
+        },
+        {
+          "class": "Net outflow",
+          "indicator": "median_age_0.0",
+          "relative_log_likelihood": 0.40096735385303095
+        },
+        {
+          "class": "Net outflow",
+          "indicator": "log10_population_0.0",
+          "relative_log_likelihood": 0.2876503757260416
+        },
+        {
+          "class": "Net outflow",
+          "indicator": "precipitation_inches_0.0",
+          "relative_log_likelihood": 0.2876503757260416
+        }
+      ],
+      "conclusions": [
+        "The selected Multinomial Naive Bayes model (alpha 1) correctly classifies 413 of 610 held-out counties (67.7%) by 2023 net migration direction. The majority baseline correctly classifies 352 (57.7%). Macro-F1 rises from 0.366 for the baseline to 0.658 for the model, and balanced accuracy is 65.7%. County characteristics help distinguish counties that gained migrants from those that lost migrants.",
+        "Recall is lowest for net outflow. The model identifies 135 of 258 net-outflow counties (52.3%) and 278 of 352 net-inflow counties (79.0%). Mean training-fold macro-F1 is 0.668 and validation macro-F1 is 0.653, so average performance is similar across the fitted and held-out portions of the training folds.",
+        "Direction records whether arrivals exceeded departures or departures exceeded arrivals. A narrow net gain and a large net gain share the same label. Predictor binning and the conditional-independence assumption limit how individual characteristics can be interpreted. The fitted patterns describe associations with direction in the 2023 cohort."
+      ],
+      "result_prefix": "naive-bayes/net"
     }
   }
 }
