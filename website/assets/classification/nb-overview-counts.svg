@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="title desc">
+<title id="title">How add-one smoothing changes word counts</title><desc id="desc">The four sports headlines contain eight vocabulary words in total. After add-one smoothing, the sports row sums to 12 and the weather row sums to 8.</desc>
+<rect width="720" height="320" rx="12" fill="#f6f8f5"/>
+<g font-family="Arial, sans-serif" fill="#203c39">
+<text x="24" y="39" font-size="24" font-weight="bold">Add one occurrence of each vocabulary word</text>
+<text x="24" y="69" font-size="17">Word counts across four sports headlines and two weather headlines</text>
+<text x="265" y="111" font-size="17" text-anchor="middle" font-weight="bold">Rain</text>
+<text x="360" y="111" font-size="17" text-anchor="middle" font-weight="bold">Goal</text>
+<text x="455" y="111" font-size="17" text-anchor="middle" font-weight="bold">Team</text>
+<text x="550" y="111" font-size="17" text-anchor="middle" font-weight="bold">Wind</text>
+<text x="645" y="111" font-size="17" text-anchor="middle" font-weight="bold">Total</text>
+<rect x="16" y="121" width="688" height="35" rx="4" fill="#edf1ed"/><g font-size="18"><text x="24" y="145">Sports · observed</text><text x="265" y="145" text-anchor="middle">0</text><text x="360" y="145" text-anchor="middle">4</text><text x="455" y="145" text-anchor="middle">3</text><text x="550" y="145" text-anchor="middle">1</text><text x="645" y="145" text-anchor="middle">8</text></g>
+<rect x="16" y="159" width="688" height="35" rx="4" fill="#d9ece5"/><g font-size="18"><text x="24" y="183">Sports · add one</text><text x="265" y="183" text-anchor="middle">1</text><text x="360" y="183" text-anchor="middle">5</text><text x="455" y="183" text-anchor="middle">4</text><text x="550" y="183" text-anchor="middle">2</text><text x="645" y="183" text-anchor="middle">12</text></g>
+<rect x="16" y="197" width="688" height="35" rx="4" fill="#edf1ed"/><g font-size="18"><text x="24" y="221">Weather · observed</text><text x="265" y="221" text-anchor="middle">2</text><text x="360" y="221" text-anchor="middle">0</text><text x="455" y="221" text-anchor="middle">0</text><text x="550" y="221" text-anchor="middle">2</text><text x="645" y="221" text-anchor="middle">4</text></g>
+<rect x="16" y="235" width="688" height="35" rx="4" fill="#d9ece5"/><g font-size="18"><text x="24" y="259">Weather · add one</text><text x="265" y="259" text-anchor="middle">3</text><text x="360" y="259" text-anchor="middle">1</text><text x="455" y="259" text-anchor="middle">1</text><text x="550" y="259" text-anchor="middle">3</text><text x="645" y="259" text-anchor="middle">8</text></g>
+<text x="24" y="304" font-size="17">Read across a smoothed row. Rain gets 1/12 for sports and 3/8 for weather.</text>
+</g></svg>

@@ -213,7 +213,9 @@ function arrangeSections(chapter){
     const bundle=data[chapter.datasets[0]];
     const sentences=overviewAnswers(chapter.slug,bundle);
     const question={clustering:'Can county profiles reveal different migration patterns?',pca:'Which dimensions summarize county characteristics?',naivebayes:'How accurately does Naive Bayes classify inflow, outflow, and net direction?',dectrees:'How accurately do decision trees classify inflow, outflow, and net direction?',regression:'How do demographics and housing affordability relate to migration?',adaboost:'What do environmental measures add to migration classification?'}[chapter.slug];
-    overview.querySelector('.analysis-prose')?.insertAdjacentHTML('beforebegin','<h3>How the method works</h3>');
+    if(!['naivebayes','dectrees'].includes(chapter.slug)){
+      overview.querySelector('.analysis-prose')?.insertAdjacentHTML('beforebegin','<h3>How the method works</h3>');
+    }
     overview.querySelector('h2').insertAdjacentHTML('afterend',`<div class="prose chapter-answer"><p class="study-question">${question}</p>${sentences.map(t=>`<p>${esc(t)}</p>`).join('')}</div>`);
     for(const id of ['section-overview','section-data-prep','section-code','section-results','section-conclusions']){
       const section=byId(id);if(section)content.append(section);
