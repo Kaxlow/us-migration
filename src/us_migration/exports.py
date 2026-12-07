@@ -16,8 +16,16 @@ def notebook_conclusions(root, notebook):
     cells = json.loads((Path(root)/'notebooks'/f'{notebook}.ipynb').read_text(encoding='utf-8'))['cells']
     cell = next(c for c in cells if c['cell_type'] == 'markdown'
                 and any(line.startswith('## Conclusion') for line in ''.join(c['source']).splitlines()))
+    sections = markdown_subsections(''.join(cell['source']))
+    if not sections or any(not s['paragraphs'] for s in sections):
+        raise ValueError(f'{notebook}: conclusions need reviewed paragraphs')
+    return sections
+
+
+def markdown_subsections(markdown):
+    """Collect paragraphs beneath each third-level notebook heading."""
     sections = []
-    for block in ''.join(cell['source']).strip().split('\n\n'):
+    for block in markdown.strip().split('\n\n'):
         if block.startswith('<a ') or block.startswith('## '):
             continue
         if block.startswith('### '):
@@ -26,8 +34,6 @@ def notebook_conclusions(root, notebook):
             if not sections:
                 sections.append({'title': '', 'paragraphs': []})
             sections[-1]['paragraphs'].append(block.replace('\n', ' '))
-    if not sections or any(not s['paragraphs'] for s in sections):
-        raise ValueError(f'{notebook}: conclusions need reviewed paragraphs')
     return sections
 
 
@@ -39,7 +45,7 @@ def write_json(path, value):
 
 def begin_analysis(root, topic):
     """Write a run in isolation; a failed notebook leaves the last result intact."""
-    if topic not in {'exploration', 'clustering', 'pca', 'classification/naive-bayes', 'classification/decision-trees', 'regression', 'adaboost'}:
+    if topic not in {'exploration', 'clustering', 'pca', 'classification/naive-bayes', 'classification/decision-trees', 'regression', 'adaboost', 'gradient_boosting', 'xgboost'}:
         raise ValueError('Unknown analysis topic')
     parent = Path(root)/'data/interim/analysis-runs'
     parent.mkdir(parents=True, exist_ok=True)
@@ -161,12 +167,14 @@ def website_bundle(root, topic, files):
 
 def export_topics(root, topics=None):
     root = Path(root)
-    available = [t for t in ['cleaning','exploration','clustering','pca','regression','adaboost'] if (root/'reports/analyses'/t/'manifest.json').exists()]
+    available = [t for t in ['cleaning','exploration','clustering','pca','regression','adaboost','gradient_boosting','xgboost'] if (root/'reports/analyses'/t/'manifest.json').exists()]
     if all((root/'reports/analyses/classification'/t/'manifest.json').exists() for t in ['naive-bayes','decision-trees']):
         available.append('classification')
     selected = available if topics is None else list(dict.fromkeys(topics))
     # Assemble and validate every requested bundle before modifying public artifacts.
     bundles = {t: classification_files(root) if t == 'classification' else read_bundle(root,t) for t in selected}
+    for topic in {'gradient_boosting', 'xgboost'}.intersection(selected):
+        bundles[topic][f'data/{topic}.ipynb'] = (root/'notebooks'/f'{topic}.ipynb').read_bytes()
     for topic, files in bundles.items():
         website_bundle(root, topic, files)
     from .outcomes import OUTCOME_DEFINITIONS
@@ -180,7 +188,7 @@ def refresh_findings(root):
     data = Path(root)/'website/data'
     sources = {'exploration':'exploration/analysis.json','clustering':'clustering/clustering.json',
                'pca':'pca/pca.json','naive-bayes':'classification/naive-bayes.json','decision-trees':'classification/decision-trees.json'}
-    sources.update({topic: f'{topic}/{topic}.json' for topic in ['regression', 'adaboost']})
+    sources.update({topic: f'{topic}/{topic}.json' for topic in ['regression', 'adaboost', 'gradient_boosting', 'xgboost']})
     result = {}
     hashes = {}
     for topic, relative in sources.items():
@@ -191,8 +199,16 @@ def refresh_findings(root):
         hashes[topic] = context.get('input_sha256',context.get('sourceSha256'))
         if topic == 'exploration':
             result[topic] = {'year':value['latest'], 'counties':value['counties'], 'captions':value['captions'], 'associations':value['associations']}
+            matrix = value['correlation']
+            inflow = matrix['fields'].index('inflow_individuals_per_1000')
+            outflow = matrix['fields'].index('outflow_individuals_per_1000')
+            result[topic]['inflow_outflow_spearman'] = matrix['values'][inflow][outflow]
         elif topic in ['clustering','pca']:
             result[topic] = {key:value[key] for key in ['year','counties','conclusions']}
+        elif topic in ['gradient_boosting', 'xgboost']:
+            result[topic] = {'comparison': value['comparison'], 'test_count': value['tasks']['net']['test_count']}
+            if 'rates' in value:
+                result[topic]['rates'] = value['rates']
         elif topic in ['regression', 'adaboost']:
             keys = ['accuracy', 'reference_accuracy', 'reference', 'difference_correct', 'test_count', 'cv_gain']
             result[topic] = {'tasks': {o: {k: t[k] for k in keys} for o, t in value['tasks'].items()}}

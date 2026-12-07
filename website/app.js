@@ -1,5 +1,5 @@
 import {Plotly} from './vendor.js';
-import {chapters,datasets} from './chapters/index.js?v=county-models-3';
+import {chapters,datasets} from './chapters/index.js?v=task-results';
 import {esc} from './shared.js';
 
 const main=document.getElementById('main');
@@ -25,7 +25,7 @@ function buildSectionNav(chapter, headings) {
   const makeLink = heading => {
     const link = document.createElement('a');
     link.href = '#' + chapter.slug + '/' + heading.id;
-    link.textContent = heading.textContent.trim();
+    link.textContent = heading.dataset.navLabel || heading.textContent.trim();
     return link;
   };
   sidebar.innerHTML = '<span>On this page</span>';
@@ -47,6 +47,8 @@ function buildSectionNav(chapter, headings) {
         for (let n = 2; document.getElementById(id); n++) id = base + '-' + n;
         sub.id = id;
       }
+      // Keep detail headings addressable, with one sidebar link per results task.
+      if (sub.matches('.result-task h4')) continue;
       const subLink = makeLink(sub);
       group.append(subLink);
       children.push({heading: sub, link: subLink});
@@ -92,9 +94,9 @@ window.addEventListener('popstate',()=>{
   const position=history.state?.scrollY;
   restoring=true;route(position).finally(()=>requestAnimationFrame(()=>requestAnimationFrame(()=>{restoring=false;})));
 });
-nav.innerHTML=['Overview','Data & Methods','Analyses','Findings','Future work'].map(group=>{
+nav.innerHTML=['Overview','Data & Methods','Analyses','Findings'].map(group=>{
   const links=chapters.filter(c=>c.group===group).map(c=>`<a href="#${c.slug}" data-status="${c.status}">${c.title}</a>`).join('');
-  return group==='Future work'?`<details class="nav-group future-nav"><summary>Future work</summary>${links}</details>`:`<div class="nav-group"><span class="nav-group-label">${group}</span>${links}</div>`;
+  return `<div class="nav-group"><span class="nav-group-label">${group}</span>${links}</div>`;
 }).join('');
 
 async function render(chapter) {
@@ -154,22 +156,24 @@ function scrollToSection(){
     highlightSection();
   });
 }
-const plannedAliases={'section-data':'section-overview','section-code':'section-overview','section-results':'section-overview'};
-const aliases={conclusion:{'section-overview':'section-findings','section-data':'section-limitations','section-code':'section-limitations','section-results':'section-findings'},regression:{'section-data':'section-data-prep'},adaboost:{'section-data':'section-data-prep'}};
+const aliases={gradientboosting:{'section-data':'section-data-prep'},xgboost:{'section-data':'section-data-prep'},findings:{'section-overview':'section-findings','section-data':'section-limitations','section-code':'section-limitations','section-results':'section-findings'},regression:{'section-data':'section-data-prep'},adaboost:{'section-data':'section-data-prep'}};
 async function route(position){
   const version=++routeVersion;
   anchorPosition = null;
   if(location.hash==='#main')return;
-  const slug=location.hash.slice(1).split('/')[0];
+  let slug=location.hash.slice(1).split('/')[0];
+  const legacySection=location.hash.split('/')[1];
+  if(slug==='conclusion' && legacySection?.startsWith('section-') && !legacySection.startsWith('section-community-story')){
+    slug='findings'; history.replaceState(history.state,'','#findings/'+legacySection);
+  }
   const chapter=chapters.find(c=>c.slug===slug)||chapters[0];
   const requested=location.hash.split('/')[1];
-  const alias=(aliases[chapter.slug]||(chapter.status==='planned'?plannedAliases:{}))[requested];
+  const alias=aliases[chapter.slug]?.[requested];
   if(alias)history.replaceState(history.state,'','#'+chapter.slug+'/'+alias);
   main.setAttribute('aria-busy','true');
   try{
     await Promise.all(chapter.datasets.map(loadDataset));
     if(version!==routeVersion)return;
-    if(chapter.status==='planned')nav.querySelector('.future-nav').open=true;
     if(chapter!==activeChapter)await render(chapter);
     if(version!==routeVersion)return;
     if(typeof position==='number')requestAnimationFrame(()=>{updateStickyOffsets();window.scrollTo(0,position);highlightSection();});
@@ -201,6 +205,11 @@ function overviewAnswers(slug, bundle){
     const gains = outcomes.map(outcome => bundle.tasks[outcome].cv_gain.toFixed(3));
     return [`Adding FEMA incident counts, annual precipitation and temperature together improved validation macro-F1 by ${gains[0]} for inflow intensity, ${gains[1]} for outflow intensity and ${gains[2]} for net direction. These gains measure the three predictors’ combined contribution to classification in 2023.`];
   }
+  if(['gradientboosting','xgboost'].includes(slug)){
+    const scores = outcomes.map(o=>percent(bundle.tasks[o].model.accuracy));
+    return [`On the same ${bundle.tasks.net.test_count} held-out counties, accuracy was ${scores[0]} for inflow intensity, ${scores[1]} for outflow intensity and ${scores[2]} for net direction.`,
+      'With all 13 characteristics, test RMSE per 1,000 residents was '+bundle.rates.scores.filter(row=>row.omitted==='Full').map(row=>row.rmse.toFixed(2)+' for '+row.outcome).join(', ')+'.'];
+  }
   return bundle.conclusions.slice(0, slug === 'clustering' ? 2 : 1);
 }
 
@@ -212,11 +221,11 @@ function arrangeSections(chapter){
     const overview=byId('section-overview');
     const bundle=data[chapter.datasets[0]];
     const sentences=overviewAnswers(chapter.slug,bundle);
-    const question={clustering:'Can county profiles reveal different migration patterns?',pca:'Which dimensions summarize county characteristics?',naivebayes:'How accurately does Naive Bayes classify inflow, outflow, and net direction?',dectrees:'How accurately do decision trees classify inflow, outflow, and net direction?',regression:'How do demographics and housing affordability relate to migration?',adaboost:'What do environmental measures add to migration classification?'}[chapter.slug];
+    const question=bundle.narrative?.Overview[0] ?? {clustering:'Can county profiles reveal different migration patterns?',pca:'Which dimensions summarize county characteristics?',naivebayes:'How accurately does Naive Bayes classify inflow, outflow, and net direction?',dectrees:'How accurately do decision trees classify inflow, outflow, and net direction?',regression:'How do age and education relate to migration classes, and how does the relationship between housing affordability and migration vary by metro status?',adaboost:'What do environmental measures add to migration classification?'}[chapter.slug];
     if(!['naivebayes','dectrees'].includes(chapter.slug)){
       overview.querySelector('.analysis-prose')?.insertAdjacentHTML('beforebegin','<h3>How the method works</h3>');
     }
-    overview.querySelector('h2').insertAdjacentHTML('afterend',`<div class="prose chapter-answer"><p class="study-question">${question}</p>${sentences.map(t=>`<p>${esc(t)}</p>`).join('')}</div>`);
+    overview.querySelector('h2').insertAdjacentHTML('afterend',`<div class="prose chapter-answer"><p class="study-question">${esc(question)}</p>${sentences.map(t=>`<p>${esc(t)}</p>`).join('')}</div>`);
     for(const id of ['section-overview','section-data-prep','section-code','section-results','section-conclusions']){
       const section=byId(id);if(section)content.append(section);
     }

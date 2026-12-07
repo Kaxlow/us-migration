@@ -1,0 +1,33 @@
+{
+  "files": {
+    "data/context.json": "072b2773b600a2aebb3b70191163c1278d38f27db2544f9a97545f58909933bd",
+    "data/county-profiles.csv": "f691aa3af452b766edd74593709783e48b8a6cbcb0e4be687921c4a699ccd2d6",
+    "data/fit-sample.csv": "cac97f78354ffeb7f4fa940ce38a630c7b09f366876349556b3f0b608ee37e9d",
+    "data/gradient_boosting.json": "c22af6b059dea4171dec556817ffe4927c0f49978dc1653524d9a4fd112129d7",
+    "data/gradient_boosting.py": "61d38d924f8ffd3c507a00d7c9c45a7fd23060e2e5cc6ce892601e4d9cffa17a",
+    "data/inflow-predictions.csv": "be6ee657c450d98ab5d38bffb09c97bd2e7b678ca4c7858fc11ba09664556459",
+    "data/inflow-validation.csv": "66f0c58773eb89543729a324f0976504ab637b81d1a832bdff643f0be5dd3592",
+    "data/labeled-sample.csv": "90dea7ad3e3509615184f6238fb35818dc1be39448993bcdce1339e5bf927c6c",
+    "data/modeling-data.csv": "80cd7ac2426c3d88e808f0d4b22465b8a5ca469ecd4307a1eb5ec8957f02a56f",
+    "data/net-predictions.csv": "207747b0057ac37991ec970487f6054c9b9f0e13fac6ffd503e307b00636bee5",
+    "data/net-validation.csv": "133b3574ea3bf472b26f9289335495ed2325edde8fb1f0bb0199ccc0165e8ac5",
+    "data/outflow-predictions.csv": "18d7a3d383c306e322ac06da1ef9bf50118584237e23003b3108fbde52b91204",
+    "data/outflow-validation.csv": "645b4b73f2ad18a0aefb5060d473ddab618ed1e9b727527e2a6b9c6cca669d8f",
+    "data/rate-predictions.csv": "f86afd134f9a4da9fc5a09c27cda1ad638f041e76d4da33d118e067a0dd74496",
+    "data/rate-scores.csv": "d8fdfa2726ebaf4b29baae5933f1b2ee7b460db7fac37b2cfab812b415a67b2a",
+    "data/test-sample.csv": "f3ba1fa7fb3fcd1c66082c15ab5925cfb98d1718050c5126d121b4d723e107cf",
+    "data/validation-sample.csv": "dc79656bd66b450c3da90cd6836105a406b4035208d7b760201d2e0b21669e79",
+    "figures/fit-sample-1.png": "2191b1c0ca409754c00d1c2f9e0e596713f308d8eb9d49d9e357b39cfd482981",
+    "figures/inflow-confusion.png": "9043a49947bbb1c986ddedf1eedfe2d5c475700b9766bb288767bb9a97ef37b3",
+    "figures/inflow-validation.png": "922469f7a55f4fb666d2b31ae80ecfb47adf3f801dd73847d48d5fbc98a240e8",
+    "figures/labeled-sample-1.png": "b7022a1eb850b87e2bcee13543efe221c8bab38dfb9a3199e82dc7b9bd9db7f2",
+    "figures/negative-gradient.png": "a5d6852d86c19a2dba76eaacd2addc3ba62fa5c2d3c34276ec4353b88722dac8",
+    "figures/net-confusion.png": "59584154deb6007a4bb436cdb5775844bfb603fbee61fac36bc57480e7c86f6d",
+    "figures/net-validation.png": "2bbb069a42f27dffd018a1eedb4333dbd08f9248230e520e9d812e52db22549b",
+    "figures/outflow-confusion.png": "d6be3fea9756f45500670d99cf99dfa111951663eb16090326f2793ccfd8b5c4",
+    "figures/outflow-validation.png": "d57b565fcab616fc006b1835b5291c553955edf509387e32c40bc61e5f9da5c2",
+    "figures/running-sum.png": "732e5e6db403b3fa209b8a8097d9d831d72476841b2b5f6076cb01db687ad0d4",
+    "figures/test-sample-1.png": "05787bd30d12c938599b5ee0f04f7caa61c641814abc2fa4d90aed4b2f0b8ce5",
+    "figures/validation-sample-1.png": "c916568aa4f6520420eafeb86cfd8af9fd9a5a6cbe96cd0b2587d345d65449ec"
+  }
+}

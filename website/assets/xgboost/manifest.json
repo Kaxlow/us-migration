@@ -1,0 +1,17 @@
+{
+  "files": {
+    "early-stopping.png": "1ccde983e804227628e8a3e612b7bdb36a2019a3edfe6cfbb9f2f60e7053060b",
+    "feature-importance.png": "8cc6ae2aff426f1ebe4d4b0891f3f8e789df950c1ca65c817c9834b2f2b3df8e",
+    "fit-sample-1.png": "2191b1c0ca409754c00d1c2f9e0e596713f308d8eb9d49d9e357b39cfd482981",
+    "inflow-confusion.png": "af112c170830741b327f047c3fc6015adafa4fd4f72f7f68e454dd9177a27ba9",
+    "inflow-validation.png": "5821bf2f2c544ad69fd95995ad11964aab4fd3d900a19b7bb057f261c830fb02",
+    "labeled-sample-1.png": "b7022a1eb850b87e2bcee13543efe221c8bab38dfb9a3199e82dc7b9bd9db7f2",
+    "net-confusion.png": "0dddefb678e1e5e67b2289d658b74a1d3a8e3f5c99b2ac9d902ce7c916f76f46",
+    "net-validation.png": "1f7e668215e2541b43040427100a36e8ade8b3c4a469c7717f524031e5ee970d",
+    "outflow-confusion.png": "e308039f88b20b72efe6046f71e6ea6ede28d5d645130d7e72b1b526076386f9",
+    "outflow-validation.png": "65f941eef1b035d6068701aa96ed87ace1ce0357c070b4b0e68474869db5a4c5",
+    "test-sample-1.png": "05787bd30d12c938599b5ee0f04f7caa61c641814abc2fa4d90aed4b2f0b8ce5",
+    "tree-penalty.png": "287733bca0e472ca2fa90dae4bc55269678fcdc92e1d41fcf66a0cc98fed3ef3",
+    "validation-sample-1.png": "c916568aa4f6520420eafeb86cfd8af9fd9a5a6cbe96cd0b2587d345d65449ec"
+  }
+}

@@ -126,7 +126,11 @@ Python kernel supplied by the current environment.
 4. **Naive Bayes:** classify inflow and outflow rate tertiles and net migration direction. Export tuning scores, bin definitions, and held-out predictions for each outcome.
 5. **Decision trees:** classify the same three outcomes independently and inspect the best training tree at each candidate depth. Export combines the six model–outcome results.
 6. **Regression.** Use the [July 2023 metro crosswalk](county-metro-2023.csv) and housing affordability ratios for linear models of the three rates. The [crosswalk builder](../scripts/build_metro_crosswalk.py) reproduces the tracked county mapping from the source files listed in its [provenance](county-metro-2023-provenance.json). Rebuild the selected Naive Bayes classifier for each outcome, verify its predictions by county against Part 3, and compare its accuracy and macro-F1 with logistic regression.
-7. **AdaBoost.** Use staged validation predictions to select boosting rounds and learning rate. Compare held-out predictions with the saved tree results for outflow intensity and net direction.
+7. **AdaBoost.** Use staged validation predictions to select boosting rounds and learning rate. Compare held-out predictions with the saved tree results for all three outcomes.
+8. **Gradient boosting.** Run after AdaBoost. Use the inner validation counties to choose the learning rate, depth and number of rounds for each outcome.
+9. **XGBoost.** Run after the five preceding classifiers. Retain the best validation-loss round per candidate, select the settings, refit and verify the six-way comparison by county ID.
+
+For Q10, both boosting notebooks also fit separate regressors for signed net, inflow and outflow rates. Each exports `rate-predictions.csv` for the full and four reduced models and `rate-scores.csv` for the benchmark errors, model errors and omission comparisons.
 
 The existing processed dataset permits independent analysis refreshes. All notebooks are maintained directly; reusable implementations live in the Python package. Execution generates
 figures, tables and website exports; saving preserves cell counts and results.
@@ -171,6 +175,8 @@ python scripts/export_website_data.py
 python scripts/export_website_data.py --topics pca
 python scripts/export_website_data.py --topics classification
 python scripts/export_website_data.py --topics regression adaboost
+python scripts/export_website_data.py --topics gradient_boosting xgboost
+python scripts/build_conclusion_figures.py
 python -m pytest -q
 ```
 

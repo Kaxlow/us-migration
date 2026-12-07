@@ -82,10 +82,12 @@ def test_research_question_contract_and_narrative_evidence():
     intro=json.loads((ROOT/'website/data/introduction.json').read_text(encoding='utf-8'))
     assert [q['id'] for q in intro['questions']]==[f'q{i}' for i in range(1,11)]
     by_number = {q['number']: q for q in intro['questions']}
-    for number in [3, 4, 5, 10]:
+    for number in [3, 4, 5]:
         assert by_number[number]['status'] == 'partially addressed'
+    assert by_number[10]['evidence'] == '#findings/section-rate-prediction'
+    assert by_number[10]['status'] == 'addressed'
     assert by_number[6]['status'] == 'addressed'
-    for number in [3, 4, 6, 10]:
+    for number in [3, 4, 6]:
         assert by_number[number]['evidence'] == '#regression/section-results'
     assert by_number[5]['evidence'] == '#adaboost/section-results'
     for q in intro['questions']:

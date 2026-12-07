@@ -1,0 +1,16 @@
+{
+  "files": {
+    "fit-sample-1.png": "2191b1c0ca409754c00d1c2f9e0e596713f308d8eb9d49d9e357b39cfd482981",
+    "inflow-confusion.png": "9043a49947bbb1c986ddedf1eedfe2d5c475700b9766bb288767bb9a97ef37b3",
+    "inflow-validation.png": "922469f7a55f4fb666d2b31ae80ecfb47adf3f801dd73847d48d5fbc98a240e8",
+    "labeled-sample-1.png": "b7022a1eb850b87e2bcee13543efe221c8bab38dfb9a3199e82dc7b9bd9db7f2",
+    "negative-gradient.png": "a5d6852d86c19a2dba76eaacd2addc3ba62fa5c2d3c34276ec4353b88722dac8",
+    "net-confusion.png": "59584154deb6007a4bb436cdb5775844bfb603fbee61fac36bc57480e7c86f6d",
+    "net-validation.png": "2bbb069a42f27dffd018a1eedb4333dbd08f9248230e520e9d812e52db22549b",
+    "outflow-confusion.png": "d6be3fea9756f45500670d99cf99dfa111951663eb16090326f2793ccfd8b5c4",
+    "outflow-validation.png": "d57b565fcab616fc006b1835b5291c553955edf509387e32c40bc61e5f9da5c2",
+    "running-sum.png": "732e5e6db403b3fa209b8a8097d9d831d72476841b2b5f6076cb01db687ad0d4",
+    "test-sample-1.png": "05787bd30d12c938599b5ee0f04f7caa61c641814abc2fa4d90aed4b2f0b8ce5",
+    "validation-sample-1.png": "c916568aa4f6520420eafeb86cfd8af9fd9a5a6cbe96cd0b2587d345d65449ec"
+  }
+}

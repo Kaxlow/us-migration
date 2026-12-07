@@ -14,39 +14,44 @@
       "text": "How do migration flows vary across the country, and which counties have the largest migration inflows and outflows?",
       "status": "addressed",
       "evidence": "#data-prep-eda/section-eda-findings",
-      "gap": "County maps and rankings describe covered domestic flows and rates."
+      "gap": "County maps and rankings describe covered domestic flows and rates.",
+      "answer": "Los Angeles County, California, recorded both the most arrivals (174,784) and the most departures (259,326) among eligible counties in 2023. Its loss of 84,542 people was the largest by count. Montgomery County, Texas, had the largest gain, 18,661. Counts show the scale of movement. Rates show how large it was relative to the county’s population."
     },
     {
       "id": "q2",
       "number": 2,
-      "text": "How are a county's employment and income opportunities associated with net migration, inflows, and outflows?",
+      "text": "How do household income and unemployment relate to arrivals, departures and the balance between them?",
       "status": "partially addressed",
       "evidence": "#data-prep-eda/section-eda-findings",
-      "gap": "Income and unemployment associations are available; employment growth remains a planned extension."
+      "gap": "Income and unemployment associations are available; employment growth remains a planned extension.",
+      "answer": "Higher-income counties tended to have more movement in both directions. The rank correlations with income were 0.24 for arrivals and 0.28 for departures, compared with 0.07 for the balance. Unemployment had a weak negative association with all three. The available measures describe income and unemployment in a county. Measuring job growth would require employment counts over time."
     },
     {
       "id": "q3",
       "number": 3,
-      "text": "How is housing affordability associated with net migration, inflows, and outflows, after adjusting for local income?",
+      "text": "How do county rents and home values relative to household income relate to migration?",
       "status": "partially addressed",
       "evidence": "#regression/section-results",
-      "gap": "Rent-to-income and home-value-to-income ratios describe affordability across county markets. Household-level housing burdens and comparisons holding local income separately fixed remain open."
+      "gap": "Given the limitation of using county medians, taking a household's housing burden from its own income and housing costs as a measure of affordability might be more informative.",
+      "answer": "In metro counties, higher rent relative to income went with more arrivals and still more departures, leaving a smaller gain or a larger loss. In nonmetro counties, rent share had a much weaker association with the balance. Higher home value relative to income went with higher fitted arrival, departure and net rates in both settings. County medians describe a local market. Measuring what a family can afford requires its own income and housing costs."
     },
     {
       "id": "q4",
       "number": 4,
-      "text": "How do counties' age structure and educational attainment levels relate to net migration, inflows, and outflows?",
+      "text": "What do median age and college attainment add to the picture of county migration?",
       "status": "partially addressed",
       "evidence": "#regression/section-results",
-      "gap": "Logistic regression measures the contribution of median age and bachelor’s attainment to classifying all three outcomes. Age-group shares would distinguish counties with similar median ages."
+      "gap": "Adding age-group shares as predictors would distinguish counties with similar median ages.",
+      "answer": "Counties with an older median age had greater fitted odds of gaining residents after accounting for other characteristics. Five additional years corresponded to 36% higher odds. A five-point increase in college attainment corresponded to 15% lower odds under the same comparison. Together, these two measures changed classification scores by less than 0.01 for each outcome. A median age leaves the size of particular age groups unresolved."
     },
     {
       "id": "q5",
       "number": 5,
-      "text": "How are environmental hazards associated with net migration, inflows, and outflows?",
+      "text": "What do annual weather and declared incidents add to classification of county migration?",
       "status": "partially addressed",
       "evidence": "#adaboost/section-results",
-      "gap": "AdaBoost measures what FEMA incidents and annual weather add to classification. Drought, disaster severity, and the timing of exposure relative to migration require additional data."
+      "gap": "Considering drought, disaster severity, and the timing of exposure relative to migration requires additional data.",
+      "answer": "Adding precipitation, temperature and declared incidents together improved validation macro-F1 by 0.051 for arrivals, 0.045 for departures and 0.023 for net direction. The gain measures their joint contribution. The annual data lack the dates of individual moves relative to disasters, so they cannot show whether a particular event prompted people to leave."
     },
     {
       "id": "q6",
@@ -54,7 +59,8 @@
       "text": "Does the relationship between housing affordability and each migration outcome differ across metropolitan and non-metropolitan areas?",
       "status": "addressed",
       "evidence": "#regression/section-results",
-      "gap": "Metro interactions estimate separate affordability slopes for metro and nonmetro counties for signed net migration, inflow, and outflow rates in 2023."
+      "gap": "Metro interactions estimate separate affordability slopes for metro and nonmetro counties for signed net migration, inflow, and outflow rates in 2023.",
+      "answer": "Yes. Compare counties across the middle half of rent relative to income while holding home value relative to income fixed. The fitted net difference was 2.26 fewer people per 1,000 in metro counties and 0.22 more outside them. Across the middle half of relative home value, the corresponding net differences were 0.38 more in metro counties and 2.22 more outside them. Higher metro rent share accompanied especially large increases in departures relative to arrivals."
     },
     {
       "id": "q7",
@@ -62,7 +68,8 @@
       "text": "What dimensions capture differences in counties' economic, demographic, and environmental characteristics, and how do migration rates vary along those dimensions?",
       "status": "addressed",
       "evidence": "#pca",
-      "gap": "PCA summarizes the shared 2023 characteristic cohort and its migration associations."
+      "gap": "PCA summarizes the shared 2023 characteristic cohort and its migration associations.",
+      "answer": "Income, education and housing cost varied together. Counties high on that combination tended to have more arrivals and more departures, with a much weaker link to net growth. A separate combination of rainfall, age and incident history had the closest relationship with the net balance among the five dimensions retained."
     },
     {
       "id": "q8",
@@ -70,23 +77,26 @@
       "text": "Can counties be grouped into distinct profiles based on their characteristics, and do the groups have different migration outcomes?",
       "status": "addressed",
       "evidence": "#clustering",
-      "gap": "Two independent clustering views describe characteristic profiles and movement patterns."
+      "gap": "Two independent clustering views describe characteristic profiles and movement patterns.",
+      "answer": "Yes. The profile with higher income, education and housing costs had typical arrival and departure rates of 51.31 and 48.05 per 1,000 residents. The other profile had 41.97 and 40.88. Their typical net balances differed by only 0.70 per 1,000. The profiles distinguish places with busier turnover more clearly than places gaining residents."
     },
     {
       "id": "q9",
       "number": 9,
       "text": "How accurately can county characteristics classify counties by migration outcome in terms of net migration, inflows, and outflows?",
       "status": "addressed",
-      "evidence": "#conclusion/section-classification",
-      "gap": "Naive Bayes, decision trees, logistic regression, and AdaBoost are evaluated on matching targets and a shared 2023 split."
+      "evidence": "#xgboost/section-results-comparison",
+      "gap": "Six classifiers use matching targets and the same 610 held-out counties.",
+      "answer": "Across six classifiers tested on the same 610 counties, XGBoost led for inflow intensity (372 correct, 60.98%) and net direction (468, 76.72%). Gradient boosting led for outflow intensity (355, 58.20%), one county ahead of XGBoost. The direction question has two possible answers and each intensity question has three."
     },
     {
       "id": "q10",
       "number": 10,
       "text": "How accurately can county characteristics predict the magnitude of net migration, inflow, and outflow rates, and how much predictive information does each factor group contribute?",
-      "status": "partially addressed",
-      "evidence": "#regression/section-results",
-      "gap": "Affordability models predict three continuous rates for held-out 2023 counties. Comparing all predictor groups for magnitude prediction and evaluating transfer to future years and new regions remain open."
+      "status": "addressed",
+      "evidence": "#findings/section-rate-prediction",
+      "gap": "Both boosting methods estimate all three rates and refit after omitting each of four factor groups. The evaluation covers held-out counties in 2023.",
+      "answer": "On 610 held-out counties, gradient boosting and XGBoost predicted signed net migration with RMSEs of 7.27 and 7.19 people per 1,000 residents. Inflow errors were 11.81 and 11.93, and outflow errors were 9.51 and 9.54. Omitting housing increased inflow and outflow errors by about 1.1–1.2 per 1,000. Environmental measures added about as much information as housing for net migration. Omitting demographics increased outflow error by 0.79–0.86 per 1,000. Economic measures added little once the other groups were available."
     }
   ]
 }

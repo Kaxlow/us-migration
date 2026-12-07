@@ -16,6 +16,46 @@ INK = "#293d36"
 SAND = "#f8f3e8"
 
 
+def gradient_overview(bundle):
+    """Trace one update numerically and show how a classifier's correction changes."""
+    from sklearn.tree import DecisionTreeRegressor
+    x = np.arange(1, 7)
+    observed = np.array([2, 1, 3, 6, 8, 10])
+    current = np.full(6, observed.mean())
+    correction = DecisionTreeRegressor(max_depth=1).fit(x[:, None], observed-current)
+    fig, ax = plt.subplots(figsize=(8, 3.8))
+    ax.scatter(x, observed, label='Observed value', color=INK)
+    ax.plot(x, current, ':', label='Starting prediction', color=INK)
+    for rate, color, style in [(.5, '#005A9C', '--'), (1, '#B94700', '-')]:
+        ax.step(x, current+rate*correction.predict(x[:, None]), where='mid',
+                color=color, linestyle=style, linewidth=2, label=f'Start + {rate:g} × tree')
+    ax.set(title='One small tree updates six predictions', xlabel='Illustrative input',
+           ylabel='Prediction under squared error')
+    ax.legend()
+    figure(fig, bundle, 'running-sum')
+    p = np.linspace(0, 1, 101)
+    fig, ax = plt.subplots(figsize=(8, 3.8))
+    ax.plot(p, 1-p, label='County had net inflow (y = 1)', color=TEAL)
+    ax.plot(p, -p, label='County had net outflow (y = 0)', color=RUST)
+    ax.axhline(0, color=INK, lw=.8)
+    ax.set(title='Confident mistakes call for larger corrections',
+           xlabel='Current probability of net inflow', ylabel='Negative gradient (y − p)')
+    ax.legend()
+    figure(fig, bundle, 'negative-gradient')
+
+
+def xgboost_penalty(bundle):
+    weight = np.linspace(-2, 2, 121)
+    fig, ax = plt.subplots(figsize=(8, 3.8))
+    for leaves, color, style in [(2, '#005A9C', '-'), (4, '#B94700', '--')]:
+        ax.plot(weight, .2*leaves + .5*weight**2, color=color, linestyle=style,
+                linewidth=2, label=f'{leaves} leaves')
+    ax.set(title='Extra leaves and larger updates both carry a cost',
+           xlabel='Weight of one leaf (other weights fixed at zero)', ylabel='Tree penalty')
+    ax.legend(title='γ = 0.2, λ = 1')
+    figure(fig, bundle, 'tree-penalty')
+
+
 def regression_overview(bundle):
     """Illustrate a continuous response and the two classifier decision rules."""
     rent_share = np.array([14, 18, 21, 24, 28, 32])

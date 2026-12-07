@@ -19,8 +19,12 @@ const server=require('node:http').createServer((req,res)=>{
     await page.goto(url+'#introduction');await page.waitForSelector('#q10');
     assert(!requests.some(r=>/data\/(exploration|clustering|pca|classification)\//.test(r)),'Overview requests only its own datasets and compact findings');
     assert.deepEqual(await page.locator('.nav-group-label').allTextContents(),['Overview','Data & Methods','Analyses','Findings']);
-    assert.deepEqual(await page.locator('.future-nav a').allTextContents(),['Gradient boosting','XGBoost']);
-    assert.equal(await page.locator('.question-status').count(),10);
+    assert.deepEqual(await page.locator('.nav-group').filter({hasText:'Analyses'}).locator('a').allTextContents().then(t=>t.slice(-2)),['Gradient Boosting','XGBoost']);
+    assert.equal(await page.locator('[id^="answer-q"]').count(),10);
+    assert.equal(await page.locator('#section-research-framework').evaluate(h=>h.parentElement.nextElementSibling.querySelector('h2').id),'section-qa');
+    assert.equal(await page.locator('.question-status').count(),0);
+    assert.deepEqual(await page.locator('.subsection-links a[href*="/answer-q"]').allTextContents(), Array.from({length:10},(_,i)=>'Q'+(i+1)));
+    assert(await page.locator('.qa-card p').first().evaluate(p=>getComputedStyle(p).maxWidth==='none'));
     assert(!/\[object Object\]|undefined/.test(await page.locator('main').innerText()));
     for(const width of [1440,768,390]){
       await page.setViewportSize({width,height:950});
@@ -64,11 +68,39 @@ const server=require('node:http').createServer((req,res)=>{
         const download=page.locator('a[download][href$=".py"]');
         const [code]=await Promise.all([page.waitForEvent('download'),download.click()]);
         assert.equal(code.suggestedFilename(),slug+'.py');
-        await page.locator('#navigation a[href="#conclusion"]').click();
+        await page.locator('#navigation a[href="#findings"]').click();
         await page.waitForSelector('#section-future-work');
+        const future=page.locator('#section-future-work').locator('..');
+        assert.equal(await future.locator('.question-status').count(),0);
+        assert(!(await future.locator('.question b').allTextContents()).includes('q2'));
+        const results=page.locator('#section-classification').locator('..').locator('table').first();
+        const comparison=JSON.parse(fs.readFileSync(path.join(root,'data/xgboost/xgboost.json'))).comparison;
+        const displayed=await results.locator('tbody tr').evaluateAll(rows=>rows.map(row=>Array.from(row.cells,cell=>cell.textContent)));
+        assert.deepEqual(displayed,Object.entries(comparison).map(([name,{net,inflow,outflow}])=>[name,String(net),String(inflow),String(outflow)]));
+        assert.equal(await page.locator('#section-limitations').textContent(),'Limitations');
+        assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)),'findings overflows at '+width);
         await page.goBack();
         await page.waitForSelector('#section-code');
         assert.equal(new URL(page.url()).hash,'#'+slug+'/section-code');
+      }
+      for(const slug of ['gradientboosting','xgboost']){
+        await page.goto(url+'#'+slug+'/section-results-comparison');
+        await page.waitForSelector('#section-results-comparison');
+        assert.deepEqual(await page.locator('.section-title').allTextContents(),['Overview','Data Prep','Code','Results','Conclusions']);
+        for(const id of ['section-code','section-results','section-conclusions']){
+          const tasks=['Classification of migration intensity and direction','Regression for migration rates'];
+          assert.deepEqual(await page.locator('#'+id).locator('..').locator('h3').allTextContents(),tasks);
+          assert.deepEqual(await page.locator('.subsection-links[aria-labelledby="'+id+'"] a').allTextContents(),tasks);
+        }
+        assert.equal(await page.locator('#section-results-comparison + p + p + .analysis-table tbody tr').count(),slug==='xgboost'?6:2);
+        const classification=page.getByRole('region',{name:'Classification of migration intensity and direction'});
+        const regression=page.getByRole('region',{name:'Regression for migration rates'});
+        assert.equal(await classification.locator('#section-results-comparison').count(),1);
+        assert.equal(await classification.locator('details').count(),3);
+        assert.equal(await regression.locator('#section-results-rates').count(),1);
+        assert.equal(await regression.locator('.analysis-table').count(),2);
+        assert.equal(await page.locator('#section-overview').locator('..').locator('img').count(),2);
+        assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)),slug+' overflows at '+width);
       }
       for(const slug of ['introduction','conclusion']){
         await page.goto(url+'#'+slug);await page.waitForSelector('.section-title');
@@ -89,10 +121,14 @@ const server=require('node:http').createServer((req,res)=>{
     await page.locator('#navigation a[href="#pca"]').click();await page.waitForSelector('#pca-quintiles circle');
     assert.equal(requests.filter(r=>r.endsWith('/data/pca/pca.json')).length,pcaRequests,'Successful data is cached');
     // Existing routes/aliases, explicit IDs, assets and repository notebook targets.
-    for(const slug of ['introduction','conclusion','data-prep-eda','clustering','pca','naivebayes','dectrees','regression','adaboost','gradientboosting','xgboost']){
+    for(const slug of ['introduction','conclusion','findings','data-prep-eda','clustering','pca','naivebayes','dectrees','regression','adaboost','gradientboosting','xgboost']){
       await page.goto(url+'#'+slug);await page.waitForSelector('.section-title');
       await page.waitForFunction(()=>!document.querySelector('main').hasAttribute('aria-busy'));
       const ids=await page.locator('.section-title').evaluateAll(els=>els.map(e=>e.id));
+      if(ids.includes('section-overview')){
+        const overview=await page.locator('#section-overview').locator('..').innerText();
+        assert(!/\b(?:Q|Questions?\s+)\d+\b/i.test(overview),slug+' overview includes a question number');
+      }
       assert.equal(new Set(ids).size,ids.length);assert(ids.every(Boolean));
       const sublinks=page.locator('.subsection-links a');
       assert(await sublinks.count()>0,slug+' has subsection links');
@@ -110,14 +146,15 @@ const server=require('node:http').createServer((req,res)=>{
       for(const id of ids){
         await page.locator(`.section-nav a[href="#${slug}/${id}"]`).click();
         assert.equal(new URL(page.url()).hash,`#${slug}/${id}`);
-        await page.waitForFunction(id=>document.querySelector('.section-nav .active-section')?.hash.endsWith('/'+id),id);
-        const visible=page.locator('.subsection-links:visible');
-        assert.equal(await visible.count(),await page.locator('.active-section + .subsection-links').count());
-        if(await visible.count()) assert(await visible.evaluate(group=>group.previousElementSibling.classList.contains('active-section')));
+        await page.waitForFunction(id=>{
+          const active=document.querySelector('.section-nav .active-section');
+          return active?.hash.endsWith('/'+id) && [...document.querySelectorAll('.subsection-links')]
+            .every(group=>(group.getClientRects().length>0)===(group.previousElementSibling===active));
+        },id);
       }
     }
     await page.goto(url+'#conclusion/section-results');await page.waitForSelector('#section-findings');
-    assert.equal(new URL(page.url()).hash,'#conclusion/section-findings');
+    assert.equal(new URL(page.url()).hash,'#findings/section-findings');
     await page.goto(url+'#regression/section-code');await page.waitForSelector('#section-overview');
     assert.equal(new URL(page.url()).hash,'#regression/section-code');
     assert.deepEqual(errors,[]);

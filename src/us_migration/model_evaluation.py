@@ -1,12 +1,13 @@
 """Matched Part 3 comparisons, validation summaries and reproducible notebook exports."""
 import hashlib
 import json
+import re
 
 import numpy as np
 import pandas as pd
 from sklearn.metrics import accuracy_score, f1_score
 
-from .exports import finish_analysis, notebook_conclusions, write_json
+from .exports import finish_analysis, markdown_subsections, notebook_conclusions, write_json
 from .supervised import evaluate, sample
 
 
@@ -27,13 +28,13 @@ def preparation_samples(counties, predictors, bundle, extra=None):
     return samples
 
 
-def reference_predictions(root, reference_topic, outcome, context, counties, actual):
+def verified_predictions(root, topic, outcome, context, counties, actual):
     """Validate the source, split, labels and checksum of a county-keyed reference."""
-    folder = root/'reports/analyses/classification'/reference_topic/'data'
+    folder = root/'reports/analyses'/topic/'data'
     old = json.loads((folder/'context.json').read_text())
     for key in ['input_sha256', 'features', 'thresholds', 'seed', 'split_counts']:
         if context[key] != old[key]:
-            raise ValueError(f'Part 3 context mismatch: {key}')
+            raise ValueError(f'{topic} context mismatch: {key}')
     profiles = pd.read_csv(folder/'county-profiles.csv', dtype={'county_fips': str})
     columns = ['classification_split', 'inflow_class', 'outflow_class', 'net_class']
     pd.testing.assert_frame_equal(profiles.set_index('county_fips')[columns].sort_index(),
@@ -42,10 +43,15 @@ def reference_predictions(root, reference_topic, outcome, context, counties, act
     source = folder/f'{outcome}-predictions.csv'
     manifest = json.loads((folder.parent/'manifest.json').read_text())['files']
     if hashlib.sha256(source.read_bytes()).hexdigest() != manifest['data/'+source.name]:
-        raise ValueError('Part 3 prediction checksum mismatch')
+        raise ValueError(f'{topic} prediction checksum mismatch')
     prior = pd.read_csv(source, dtype={'county_fips': str}).set_index('county_fips')
     pd.testing.assert_series_equal(actual.actual.sort_index(), prior.actual.sort_index())
     return prior.predicted
+
+
+def reference_predictions(root, reference_topic, outcome, context, counties, actual):
+    return verified_predictions(root, 'classification/'+reference_topic, outcome,
+                                context, counties, actual)
 
 
 def matched_test(model, baseline, xt, yt, classes, counties, bundle, outcome,
@@ -81,7 +87,19 @@ def save_analysis(root, bundle, topic, summary):
     notebook = json.loads((root/'notebooks'/f'{topic}.ipynb').read_text(encoding='utf-8'))
     source = '\n\n'.join(''.join(cell['source']) for cell in notebook['cells']
                           if cell['cell_type'] == 'code')
-    (bundle/'data'/f'{topic}.py').write_text(source+'\n', encoding='utf-8')
+    filename = 'fit_xgboost.py' if topic == 'xgboost' else f'{topic}.py'
+    (bundle/'data'/filename).write_text(source+'\n', encoding='utf-8')
+    if topic in {'gradient_boosting', 'xgboost'}:
+        markdown = '\n\n'.join(''.join(cell['source']) for cell in notebook['cells']
+                               if cell['cell_type'] == 'markdown')
+        sections = {}
+        for block in re.split(r'^## ', markdown, flags=re.MULTILINE)[1:]:
+            title, _, body = block.partition('\n')
+            if title == 'Code':
+                sections[title] = markdown_subsections(body)
+            elif title in {'Overview', 'Data Prep', 'Results'}:
+                sections[title] = body.partition('\n### ')[0].strip().split('\n\n')
+        summary['narrative'] = sections
     summary['conclusion_sections'] = notebook_conclusions(root, topic)
     write_json(bundle/'data'/f'{topic}.json', summary)
     finish_analysis(root, topic, bundle)

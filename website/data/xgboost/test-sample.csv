@@ -1,0 +1,21 @@
+county_fips,median_age,homeownership_pct,inflow_class,outflow_class,net_class
+01001,39.2,74.91009190605159,High,High,Net inflow
+01029,42.3,80.04787143101385,High,Medium,Net inflow
+01045,38.0,61.34351762861045,High,High,Net outflow
+01059,38.6,71.75881997757267,Low,Low,Net outflow
+01061,44.0,78.27488151658768,High,Medium,Net inflow
+01065,41.0,77.00776033207002,High,Medium,Net inflow
+01087,37.8,64.8021255768424,Low,Medium,Net outflow
+01089,38.2,68.77681280736633,High,Medium,Net inflow
+01091,41.1,69.04793171372292,Low,Medium,Net outflow
+01103,40.3,72.5057433541188,Medium,Low,Net inflow
+01105,42.5,69.32707355242566,Low,Medium,Net outflow
+01113,37.2,60.55331315169862,High,High,Net outflow
+01127,41.3,77.49869178440608,Low,Low,Net inflow
+04001,36.2,79.13302999168256,Medium,High,Net outflow
+04007,51.4,77.16853739302455,Medium,Medium,Net inflow
+04012,59.7,70.4287161021717,High,High,Net inflow
+04025,55.0,73.51147842056933,High,Medium,Net inflow
+05011,38.5,66.86111111111111,Low,Low,Net outflow
+05013,44.8,86.36363636363636,Low,High,Net outflow
+05023,49.5,78.54274239816408,High,High,Net inflow

@@ -1,9 +1,16 @@
 import {base,esc,fmt} from '../shared.js';
 const notebookAnchor=anchor=>anchor.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 /* Shared analysis prose and figures; numeric findings come from the executed notebooks. */
+export const analysisSection = (id, title, html) =>
+  `<section class="section"><h2 id="section-${id}">${title}</h2>${html}</section>`;
+export function analysisFigure(topic, file, caption) {
+  const url=`assets/${topic}/${file}.png`;
+  return `<figure class="chart-card analysis-figure"><a href="${url}"><img loading="lazy" src="${url}" alt="${esc(caption)}"></a><figcaption class="caption">${esc(caption)}</figcaption></figure>`;
+}
+
 export function resultFigure(name, title, caption, notebook, anchor) {
   if(!name.includes('sample'))return `<figure class="chart-card interactive-result" id="${name}" data-analysis-chart="${name}"><h3 class="visualization-title">${title}</h3><div class="interactive-body"></div><figcaption class="caption">${caption} <a href="${base}notebooks/${notebook}.ipynb#${notebookAnchor(anchor)}">Notebook code ↗</a></figcaption></figure>`;
-  return `<figure class="chart-card analysis-figure"><a href="assets/${name.startsWith('pca-')?'pca':'clustering'}/${name}.png" aria-label="Open full-size ${esc(title)}"><img loading="lazy" src="assets/${name.startsWith('pca-')?'pca':'clustering'}/${name}.png" alt="${esc(title + '. ' + caption)}"></a><figcaption class="caption">${caption} <a href="${base}notebooks/${notebook}.ipynb#${notebookAnchor(anchor)}">Notebook code ↗</a></figcaption></figure>`;
+  return `<figure class="chart-card analysis-figure"><a href="assets/${name.startsWith('pca-')?'pca':'clustering'}/${name}.png" aria-label="Open full-size ${esc(title)}"><img loading="lazy" width="1904" height="432" src="assets/${name.startsWith('pca-')?'pca':'clustering'}/${name}.png" alt="${esc(title + '. ' + caption)}"></a><figcaption class="caption">${caption} <a href="${base}notebooks/${notebook}.ipynb#${notebookAnchor(anchor)}">Notebook code ↗</a></figcaption></figure>`;
 }
 export function questionAnswer(intro, number, answer) {
   return `<div class="question-answer"><div class="question"><b>${String(number).padStart(2,'0')}</b><span>${esc(intro.questions[number-1].text)}</span></div><span class="answer-arrow" aria-hidden="true">→</span><div class="answer-card"><h3>What the results show</h3>${answer}</div></div>`;

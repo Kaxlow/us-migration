@@ -12,8 +12,12 @@ Notebook names identify topics. Reading order follows the research story; execut
 | [Decision trees](decision_trees.ipynb) | Fit and inspect decision trees for the same three outcomes | `classification/decision-trees` |
 | [Regression](regression.ipynb) | Q4 age and education in migration classification, worked Naive Bayes comparisons for all three outcomes, and Q6 metro and nonmetro affordability slope calculations | `regression` |
 | [AdaBoost](adaboost.ipynb) | Q5 contribution of FEMA incidents and annual weather to migration classification | `adaboost` |
+| [Gradient boosting](gradient_boosting.ipynb) | Q9 validation error by round and a held-out comparison with Part 4 AdaBoost, plus Q10 rate prediction and factor-group comparisons | `gradient_boosting` |
+| [XGBoost](xgboost.ipynb) | Q9 validation early stopping, feature importance and a paired six-classifier comparison, plus Q10 rate prediction and factor-group comparisons | `xgboost` |
 
 After cleaning creates `data/processed/analysis_county_year.parquet`, exploration, clustering, PCA, Naive Bayes, and decision trees can run independently. Regression and AdaBoost use saved Part 3 classifications to compare held-out predictions for the same counties. Refresh Naive Bayes and decision trees first when the source data or split changes. Regression also uses the July 2023 county metro delineation.
+
+Run gradient boosting after AdaBoost. Run XGBoost after all five preceding classifiers. Both use the same inner validation counties and retain the shared Part 3 test set. Package the outputs with `python scripts/export_website_data.py --topics gradient_boosting xgboost`. Refresh the Conclusion illustrations after changes to the exploration or clustering evidence with `python scripts/build_conclusion_figures.py`.
 
 Reusable implementations live in the Python modules. Notebooks keep the reasoning, parameter choices, estimator fitting, intermediate examples, checks, and measured conclusions visible. Follow the [manual Jupyter workflow](../docs/workflow.md#3-execute-and-inspect-the-notebooks), then [package the affected topic](../docs/workflow.md#incremental-website-export).
 

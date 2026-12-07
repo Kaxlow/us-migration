@@ -11,10 +11,10 @@
 .findings-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:24px 0}
 .finding-card,.finding-block{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px;min-width:0}
 .finding-card p{font-size:14px;line-height:1.7}.finding-card a{font-size:13px}
-.finding-block{margin:24px 0}.finding-block p{max-width:80ch}
+.finding-block{margin:24px 0}.finding-block p{max-width:80ch}.qa-card h3,.qa-card p{max-width:none}
 .study-question{font-size:21px;line-height:1.55;color:var(--ink)!important}
 .question>div{min-width:0}.question h3{font-size:15px}.question p{font-size:13px;margin:10px 0}
-.question-status{display:inline-block;background:#f0e8d5;color:var(--ink);padding:2px 9px;border-radius:12px;font-size:11px;text-transform:capitalize}
+
 .method-details,.supporting-detail{border:1px solid var(--line);border-radius:8px;padding:18px;margin-top:24px;min-width:0}
 .method-details>summary,.supporting-detail>summary{font-weight:600;cursor:pointer}
 .method-details[open]>summary,.supporting-detail[open]>summary{margin-bottom:22px}
@@ -199,7 +199,7 @@ main{padding:0 20px 48px}
 .cleaning-comparison img{max-height:none;width:100%;height:auto}
 .analysis-samples .analysis-figure{padding:12px 14px}
 .analysis-samples .analysis-figure h3.visualization-title{font-size:14px;font-weight:500}
-.analysis-samples .analysis-figure img{max-height:none}
+.analysis-samples .analysis-figure img{max-height:none;height:auto}
 .interactive-body{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px}
 .interactive-body>svg{grid-column:1;grid-row:1;max-height:calc(100svh - var(--masthead-height) - var(--chapter-height) - 100px)}
 .interactive-body>.legend-card{grid-column:2;grid-row:1;display:flex;flex-direction:column;gap:6px;width:130px;font-size:11px;line-height:1.4;padding:8px;margin:0}
@@ -390,12 +390,12 @@ main{padding:0 20px 48px}
 .framework-visual .question:before{top:-13px;height:12px}
 .framework-visual .question b{font-size:16px}
 .framework-visual .question h3{font-size:13px;margin:0}
-.framework-visual .question-status{font-size:9px;padding:2px 4px;margin-top:auto}
+
 .framework-visual .question[aria-pressed=true]{border-color:var(--gold);background:#f3e5d6}
 .framework-detail{padding:18px;border-left:3px solid var(--gold);background:#fff;margin-bottom:24px}
 .framework-detail p{margin:8px 0}
-@media(max-width:1000px){.framework-visual .questions{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.framework-visual .question{padding:7px;display:grid;grid-template-columns:22px 1fr;gap:3px 5px}.framework-visual .question-status{grid-column:2}.framework-visual .question h3{font-size:11px}.framework-visual .question b{font-size:13px}.framework-visual .question:before{display:none}.framework-visual .research-root{font-size:13px;padding:10px}}
-@media(max-height:720px){.framework-visual .question{padding:5px}.framework-visual .question-status{display:none}.framework-visual .research-root{font-size:13px;padding:8px}}
+@media(max-width:1000px){.framework-visual .questions{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.framework-visual .question{padding:7px;display:grid;grid-template-columns:22px 1fr;gap:3px 5px}.framework-visual .question h3{font-size:11px}.framework-visual .question b{font-size:13px}.framework-visual .question:before{display:none}.framework-visual .research-root{font-size:13px;padding:10px}}
+@media(max-height:720px){.framework-visual .question{padding:5px}.framework-visual .research-root{font-size:13px;padding:8px}}
 
 .notebook-evidence>h4{padding:14px 18px;background:#eee7d7;font-weight:500;margin:0}
 .supervised-samples{margin:22px 0}
@@ -408,3 +408,4 @@ main{padding:0 20px 48px}
 .subsection-links{margin-left:.4rem;border-left:1px solid var(--line)}
 .section-nav a{overflow-wrap:anywhere;hyphens:auto}
 .subsection-links a{display:block}
+.chapter-content pre:has(> code){max-width:100%;overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;padding:12px;background:var(--paper);border:1px solid var(--line);border-radius:4px}

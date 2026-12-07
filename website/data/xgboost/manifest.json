@@ -1,0 +1,22 @@
+{
+  "files": {
+    "context.json": "072b2773b600a2aebb3b70191163c1278d38f27db2544f9a97545f58909933bd",
+    "county-profiles.csv": "f691aa3af452b766edd74593709783e48b8a6cbcb0e4be687921c4a699ccd2d6",
+    "fit-sample.csv": "cac97f78354ffeb7f4fa940ce38a630c7b09f366876349556b3f0b608ee37e9d",
+    "fit_xgboost.py": "8aea68149a12297528ec1f298ba0c36d85cf45af5baaac73590edb9ba1146051",
+    "inflow-predictions.csv": "54aa8b46fa2d002ebb62d9361e7dc03a6ec15fd47761c0d92ee33cb7ede2183b",
+    "inflow-validation.csv": "fa0d37de31bc2756f790e422373a16a795fabb4fec0475d59f3d864a66898472",
+    "labeled-sample.csv": "90dea7ad3e3509615184f6238fb35818dc1be39448993bcdce1339e5bf927c6c",
+    "modeling-data.csv": "80cd7ac2426c3d88e808f0d4b22465b8a5ca469ecd4307a1eb5ec8957f02a56f",
+    "net-predictions.csv": "c94d4e99928044f4dbcfa13de97fade100cd90e21b64db251dadafaa6f9df763",
+    "net-validation.csv": "2aadb92f20c6ccebe895ac1d54f211378abe09670598c27672517132744cd321",
+    "outflow-predictions.csv": "37547890d8d6552eb2475cbf25d54348ccd60a0447e6db8de46ace825d3ef15b",
+    "outflow-validation.csv": "d99f55dab57eac2405ba7060bc55b5b76b6b83a75464eab4f165ab93eeed1b61",
+    "rate-predictions.csv": "17cff608bfc1250366115fe27f7e341ae488c383fdc425cca599799214f0ab2d",
+    "rate-scores.csv": "5513961852fc58bcae5056903660dbfc62175294daf53966fe86fc95bbee5fa3",
+    "test-sample.csv": "f3ba1fa7fb3fcd1c66082c15ab5925cfb98d1718050c5126d121b4d723e107cf",
+    "validation-sample.csv": "dc79656bd66b450c3da90cd6836105a406b4035208d7b760201d2e0b21669e79",
+    "xgboost.ipynb": "30933754f5865578908021dacb14bd911ae8cb9d6695c2db9db4eea1c682e138",
+    "xgboost.json": "5b141894be2eb8128442e6cae9a969a306dffcd4818571a449d0f8683c022bbb"
+  }
+}

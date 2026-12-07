@@ -1,20 +1,13 @@
 import {esc} from '../shared.js';
-import {conclusionProse, resultDownload, resultTable} from './components.js';
+import {analysisFigure as image, analysisSection as section, conclusionProse, resultDownload, resultTable} from './components.js?v=boosting-1';
 
 const names = {inflow:'Inflow intensity', outflow:'Outflow intensity', net:'Net direction'};
 const format = n => n.toFixed(3);
 const pct = n => (100*n).toFixed(1)+'%';
 const signed = (n, digits=3) => (n>0?'+':'')+n.toFixed(digits);
 const mean = values => values.reduce((a,b)=>a+b,0)/values.length;
-const section = (id, title, html) =>
-  `<section class="section"><h2 id="section-${id}">${title}</h2>${html}</section>`;
 const paragraph = text => `<div class="prose analysis-prose"><p>${text}</p></div>`;
 const link = (topic, file, text) => resultDownload(file,text,topic);
-function image(topic, file, caption) {
-  const url=`assets/${topic}/${file}.png`;
-  return `<figure class="chart-card analysis-figure"><a href="${url}"><img loading="lazy" src="${url}" alt="${esc(caption)}"></a><figcaption class="caption">${esc(caption)}</figcaption></figure>`;
-}
-
 function prep(topic, d) {
   const ctx=d.context;
   const cuts=resultTable(['Target column','Low at or below','Medium at or below','High above'],
@@ -113,17 +106,17 @@ function rateResults(d) {
 
 export function renderRegression({regression:d}) {
   const odds=d.education_odds;
-  return section('overview','Overview',paragraph('How do age and education relate to migration classes (Q4), and how does the affordability–migration relationship vary by metro status (Q6)? Linear regression fits a numeric rate by minimizing squared residuals. Logistic regression fits class probabilities. A sigmoid converts a linear score into a probability for a binary class. At a probability above 0.5, the model chooses that class. For Low, Medium and High intensity, softmax converts three scores into probabilities summing to one and the largest probability determines the class.')
+  return section('overview','Overview',paragraph('Linear regression fits a numeric rate by minimizing squared residuals. Logistic regression fits class probabilities. A sigmoid converts a linear score into a probability for a binary class. At a probability above 0.5, the model chooses that class. For Low, Medium and High intensity, softmax converts three scores into probabilities summing to one and the largest probability determines the class.')
     +image('regression','regression-line','Illustrative fitted rates and residuals for six example counties.')
     +image('regression','regression-probabilities','Sigmoid probability for net direction and softmax probabilities for three levels of inflow.'))
     +section('data-prep','Data Prep',prep('regression',d))+section('code','Code',code('regression'))
     +section('results','Results','<h3>Q4 · Age, education and migration classes</h3>'+classifierResults('regression',d)
       +paragraph(`Holding the other characteristics fixed, a five-year higher median age multiplies the fitted odds of net inflow relative to net outflow by ${format(d.age_odds)}. A five-percentage-point higher share with a bachelor’s degree or above multiplies those odds by ${format(odds)}.`)+naiveBayesComparison(d)+rateResults(d))
-    +section('conclusions','Conclusion',conclusionProse(d.conclusion_sections)+paragraph('<a href="#conclusion/section-limitations">Read the study limitations →</a>'));
+    +section('conclusions','Conclusion',conclusionProse(d.conclusion_sections)+paragraph('<a href="#findings/section-limitations">Read the study limitations →</a>'));
 }
 
 export function renderAdaBoost({adaboost:d}) {
-  return section('overview','Overview',paragraph('Do declared incidents and annual weather improve classification of county migration (Q5)? Bagging fits trees independently on resampled rows. Boosting fits one tree after another. Each AdaBoost decision stump splits on one numeric feature at one threshold. After each round, misclassified rows receive more relative weight in the next fit.')
+  return section('overview','Overview',paragraph('Bagging fits trees independently on resampled rows. Boosting fits one tree after another. Each AdaBoost decision stump splits on one numeric feature at one threshold. After each round, misclassified rows receive more relative weight in the next fit.')
     +image('adaboost','adaboost-ensembles','Bagging resamples counties independently. Boosting reweights them across rounds.')
     +paragraph('In discrete AdaBoost (SAMME), a stump’s vote weight alpha depends on its weighted error, the number of classes and the learning rate. A more accurate stump receives a larger vote. The model adds the alphas voting for each class and predicts the class with the greatest total.')
     +image('adaboost','adaboost-stumps','Five illustrative rows show how errors change the next fit and how stump weights determine the final vote.'))
@@ -131,6 +124,6 @@ export function renderAdaBoost({adaboost:d}) {
     +section('results','Results',decisionTreeComparison(d)+classifierResults('adaboost',d)
       +`<h3>Declared incidents and high outflow</h3>`+paragraph('For each observed incident count, assign that count to every training county while keeping its remaining characteristics fixed. The averages below describe the fitted model’s response.')
       +resultTable(['Declared incidents','Mean fitted probability of high outflow'],d.incident_profile.map(r=>[r.incidents,(100*r.probability).toFixed(2)+'%'])))
-    +section('conclusions','Conclusion',conclusionProse(d.conclusion_sections)+paragraph('<a href="#conclusion/section-limitations">Read the study limitations →</a>'));
+    +section('conclusions','Conclusion',conclusionProse(d.conclusion_sections)+paragraph('<a href="#findings/section-limitations">Read the study limitations →</a>'));
 }
 

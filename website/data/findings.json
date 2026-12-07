@@ -288,7 +288,8 @@
         "pair_count": 3050,
         "outcome": "outflow"
       }
-    ]
+    ],
+    "inflow_outflow_spearman": 0.8
   },
   "clustering": {
     "year": 2023,
@@ -1358,6 +1359,412 @@
       }
     }
   },
+  "gradient_boosting": {
+    "comparison": {
+      "AdaBoost": {
+        "inflow": 345,
+        "outflow": 337,
+        "net": 440
+      },
+      "Gradient boosting": {
+        "inflow": 364,
+        "outflow": 355,
+        "net": 462
+      }
+    },
+    "test_count": 610,
+    "rates": {
+      "groups": {
+        "Economic": [
+          "log10_income",
+          "poverty_pct",
+          "unemployment_pct"
+        ],
+        "Housing": [
+          "log10_home_value",
+          "log10_rent",
+          "vacancy_pct",
+          "homeownership_pct"
+        ],
+        "Demographic": [
+          "log10_population",
+          "median_age",
+          "bachelors_plus_pct"
+        ],
+        "Environmental": [
+          "log1p_incidents",
+          "precipitation_inches",
+          "temperature_f"
+        ]
+      },
+      "scores": [
+        {
+          "outcome": "net",
+          "omitted": "Full",
+          "rounds": 200,
+          "validation_rmse": 7.368378270717323,
+          "rmse": 7.274151895892569,
+          "r2": 0.41569407419352145,
+          "delta_rmse": 0.0,
+          "baseline_rmse": 9.519262076348877
+        },
+        {
+          "outcome": "net",
+          "omitted": "Economic",
+          "rounds": 200,
+          "validation_rmse": 7.324969877397495,
+          "rmse": 7.323245060349726,
+          "r2": 0.4077805122764713,
+          "delta_rmse": 0.04909316445715728,
+          "baseline_rmse": 9.519262076348877
+        },
+        {
+          "outcome": "net",
+          "omitted": "Housing",
+          "rounds": 200,
+          "validation_rmse": 7.830052894092715,
+          "rmse": 7.920833268203846,
+          "r2": 0.30718496671958495,
+          "delta_rmse": 0.646681372311277,
+          "baseline_rmse": 9.519262076348877
+        },
+        {
+          "outcome": "net",
+          "omitted": "Demographic",
+          "rounds": 200,
+          "validation_rmse": 7.4781764887385345,
+          "rmse": 7.495197600065202,
+          "r2": 0.3796429338624441,
+          "delta_rmse": 0.22104570417263325,
+          "baseline_rmse": 9.519262076348877
+        },
+        {
+          "outcome": "net",
+          "omitted": "Environmental",
+          "rounds": 200,
+          "validation_rmse": 7.697810489478876,
+          "rmse": 7.849030075380317,
+          "r2": 0.3196889172172813,
+          "delta_rmse": 0.5748781794877482,
+          "baseline_rmse": 9.519262076348877
+        },
+        {
+          "outcome": "inflow",
+          "omitted": "Full",
+          "rounds": 200,
+          "validation_rmse": 11.476578192542076,
+          "rmse": 11.80584438432587,
+          "r2": 0.4863074273183685,
+          "delta_rmse": 0.0,
+          "baseline_rmse": 16.47928921366292
+        },
+        {
+          "outcome": "inflow",
+          "omitted": "Economic",
+          "rounds": 200,
+          "validation_rmse": 11.559041984591973,
+          "rmse": 11.740781180288062,
+          "r2": 0.4919538489101025,
+          "delta_rmse": -0.06506320403780741,
+          "baseline_rmse": 16.47928921366292
+        },
+        {
+          "outcome": "inflow",
+          "omitted": "Housing",
+          "rounds": 200,
+          "validation_rmse": 12.14833919879788,
+          "rmse": 13.007301666752465,
+          "r2": 0.376432312057564,
+          "delta_rmse": 1.2014572824265954,
+          "baseline_rmse": 16.47928921366292
+        },
+        {
+          "outcome": "inflow",
+          "omitted": "Demographic",
+          "rounds": 200,
+          "validation_rmse": 11.507060846735339,
+          "rmse": 12.579968396462963,
+          "r2": 0.41673182868482195,
+          "delta_rmse": 0.7741240121370936,
+          "baseline_rmse": 16.47928921366292
+        },
+        {
+          "outcome": "inflow",
+          "omitted": "Environmental",
+          "rounds": 200,
+          "validation_rmse": 12.608159768177002,
+          "rmse": 12.913892427785674,
+          "r2": 0.3853561980944725,
+          "delta_rmse": 1.1080480434598048,
+          "baseline_rmse": 16.47928921366292
+        },
+        {
+          "outcome": "outflow",
+          "omitted": "Full",
+          "rounds": 200,
+          "validation_rmse": 9.052529657482117,
+          "rmse": 9.510003174303103,
+          "r2": 0.3959123985769013,
+          "delta_rmse": 0.0,
+          "baseline_rmse": 12.238279833015007
+        },
+        {
+          "outcome": "outflow",
+          "omitted": "Economic",
+          "rounds": 200,
+          "validation_rmse": 9.023456565045517,
+          "rmse": 9.507804958627617,
+          "r2": 0.39619163326026097,
+          "delta_rmse": -0.0021982156754862814,
+          "baseline_rmse": 12.238279833015007
+        },
+        {
+          "outcome": "outflow",
+          "omitted": "Housing",
+          "rounds": 75,
+          "validation_rmse": 9.680920886637816,
+          "rmse": 10.657636368110278,
+          "r2": 0.24131692639268076,
+          "delta_rmse": 1.1476331938071755,
+          "baseline_rmse": 12.238279833015007
+        },
+        {
+          "outcome": "outflow",
+          "omitted": "Demographic",
+          "rounds": 200,
+          "validation_rmse": 9.2593454491951,
+          "rmse": 10.30436053372282,
+          "r2": 0.2907804649076362,
+          "delta_rmse": 0.7943573594197169,
+          "baseline_rmse": 12.238279833015007
+        },
+        {
+          "outcome": "outflow",
+          "omitted": "Environmental",
+          "rounds": 200,
+          "validation_rmse": 9.6488692154913,
+          "rmse": 9.888245998081281,
+          "r2": 0.3469038513210603,
+          "delta_rmse": 0.3782428237781783,
+          "baseline_rmse": 12.238279833015007
+        }
+      ],
+      "test_count": 610
+    }
+  },
+  "xgboost": {
+    "comparison": {
+      "Naive Bayes": {
+        "inflow": 310,
+        "outflow": 301,
+        "net": 413
+      },
+      "Decision tree": {
+        "inflow": 341,
+        "outflow": 330,
+        "net": 399
+      },
+      "Logistic regression": {
+        "inflow": 353,
+        "outflow": 333,
+        "net": 443
+      },
+      "AdaBoost": {
+        "inflow": 345,
+        "outflow": 337,
+        "net": 440
+      },
+      "Gradient boosting": {
+        "inflow": 364,
+        "outflow": 355,
+        "net": 462
+      },
+      "XGBoost": {
+        "inflow": 372,
+        "outflow": 354,
+        "net": 468
+      }
+    },
+    "test_count": 610,
+    "rates": {
+      "groups": {
+        "Economic": [
+          "log10_income",
+          "poverty_pct",
+          "unemployment_pct"
+        ],
+        "Housing": [
+          "log10_home_value",
+          "log10_rent",
+          "vacancy_pct",
+          "homeownership_pct"
+        ],
+        "Demographic": [
+          "log10_population",
+          "median_age",
+          "bachelors_plus_pct"
+        ],
+        "Environmental": [
+          "log1p_incidents",
+          "precipitation_inches",
+          "temperature_f"
+        ]
+      },
+      "scores": [
+        {
+          "outcome": "net",
+          "omitted": "Full",
+          "rounds": 200,
+          "validation_rmse": 7.398805098304292,
+          "rmse": 7.19252783155259,
+          "r2": 0.42873362534970827,
+          "delta_rmse": 0.0,
+          "baseline_rmse": 9.519262076348877
+        },
+        {
+          "outcome": "net",
+          "omitted": "Economic",
+          "rounds": 200,
+          "validation_rmse": 7.37858285279858,
+          "rmse": 7.21478850982527,
+          "r2": 0.4251920454456648,
+          "delta_rmse": 0.022260678272680856,
+          "baseline_rmse": 9.519262076348877
+        },
+        {
+          "outcome": "net",
+          "omitted": "Housing",
+          "rounds": 200,
+          "validation_rmse": 7.750426227156503,
+          "rmse": 7.765386930817342,
+          "r2": 0.33411112290229406,
+          "delta_rmse": 0.5728590992647522,
+          "baseline_rmse": 9.519262076348877
+        },
+        {
+          "outcome": "net",
+          "omitted": "Demographic",
+          "rounds": 200,
+          "validation_rmse": 7.375464341663589,
+          "rmse": 7.3613464418535575,
+          "r2": 0.40160208196795333,
+          "delta_rmse": 0.1688186103009679,
+          "baseline_rmse": 9.519262076348877
+        },
+        {
+          "outcome": "net",
+          "omitted": "Environmental",
+          "rounds": 200,
+          "validation_rmse": 7.789442869010751,
+          "rmse": 7.789938487315891,
+          "r2": 0.3298938307184448,
+          "delta_rmse": 0.5974106557633014,
+          "baseline_rmse": 9.519262076348877
+        },
+        {
+          "outcome": "inflow",
+          "omitted": "Full",
+          "rounds": 200,
+          "validation_rmse": 11.438341980059228,
+          "rmse": 11.93026452166369,
+          "r2": 0.47542290485456606,
+          "delta_rmse": 0.0,
+          "baseline_rmse": 16.47928921366292
+        },
+        {
+          "outcome": "inflow",
+          "omitted": "Economic",
+          "rounds": 200,
+          "validation_rmse": 11.459017991141003,
+          "rmse": 11.81338668340635,
+          "r2": 0.48565086087513776,
+          "delta_rmse": -0.11687783825733966,
+          "baseline_rmse": 16.47928921366292
+        },
+        {
+          "outcome": "inflow",
+          "omitted": "Housing",
+          "rounds": 200,
+          "validation_rmse": 11.885499377004418,
+          "rmse": 13.039901929391783,
+          "r2": 0.37330269369500346,
+          "delta_rmse": 1.1096374077280942,
+          "baseline_rmse": 16.47928921366292
+        },
+        {
+          "outcome": "inflow",
+          "omitted": "Demographic",
+          "rounds": 200,
+          "validation_rmse": 11.616087570233027,
+          "rmse": 12.596573263128727,
+          "r2": 0.41519104864421263,
+          "delta_rmse": 0.6663087414650377,
+          "baseline_rmse": 16.47928921366292
+        },
+        {
+          "outcome": "inflow",
+          "omitted": "Environmental",
+          "rounds": 200,
+          "validation_rmse": 12.52092979506698,
+          "rmse": 12.928729366554448,
+          "r2": 0.38394304226686904,
+          "delta_rmse": 0.9984648448907585,
+          "baseline_rmse": 16.47928921366292
+        },
+        {
+          "outcome": "outflow",
+          "omitted": "Full",
+          "rounds": 200,
+          "validation_rmse": 8.978473808630513,
+          "rmse": 9.543836975490445,
+          "r2": 0.39160641956379505,
+          "delta_rmse": 0.0,
+          "baseline_rmse": 12.238279833015007
+        },
+        {
+          "outcome": "outflow",
+          "omitted": "Economic",
+          "rounds": 200,
+          "validation_rmse": 8.925658717205636,
+          "rmse": 9.536601135710004,
+          "r2": 0.3925285999536686,
+          "delta_rmse": -0.007235839780440401,
+          "baseline_rmse": 12.238279833015007
+        },
+        {
+          "outcome": "outflow",
+          "omitted": "Housing",
+          "rounds": 75,
+          "validation_rmse": 9.728771866208401,
+          "rmse": 10.623098576572582,
+          "r2": 0.24622622879787104,
+          "delta_rmse": 1.0792616010821376,
+          "baseline_rmse": 12.238279833015007
+        },
+        {
+          "outcome": "outflow",
+          "omitted": "Demographic",
+          "rounds": 200,
+          "validation_rmse": 9.304100942747313,
+          "rmse": 10.407704426971707,
+          "r2": 0.27648340238219393,
+          "delta_rmse": 0.8638674514812621,
+          "baseline_rmse": 12.238279833015007
+        },
+        {
+          "outcome": "outflow",
+          "omitted": "Environmental",
+          "rounds": 200,
+          "validation_rmse": 9.388033949127957,
+          "rmse": 9.923280277705057,
+          "r2": 0.34226778409299896,
+          "delta_rmse": 0.37944330221461264,
+          "baseline_rmse": 12.238279833015007
+        }
+      ],
+      "test_count": 610
+    }
+  },
   "inputHashes": {
     "exploration": "5cc5016e0feb246d20ff68625661104efe2d63049d6e209136947cc251e233e2",
     "clustering": "5cc5016e0feb246d20ff68625661104efe2d63049d6e209136947cc251e233e2",
@@ -1365,7 +1772,9 @@
     "naive-bayes": "5cc5016e0feb246d20ff68625661104efe2d63049d6e209136947cc251e233e2",
     "decision-trees": "5cc5016e0feb246d20ff68625661104efe2d63049d6e209136947cc251e233e2",
     "regression": "5cc5016e0feb246d20ff68625661104efe2d63049d6e209136947cc251e233e2",
-    "adaboost": "5cc5016e0feb246d20ff68625661104efe2d63049d6e209136947cc251e233e2"
+    "adaboost": "5cc5016e0feb246d20ff68625661104efe2d63049d6e209136947cc251e233e2",
+    "gradient_boosting": "5cc5016e0feb246d20ff68625661104efe2d63049d6e209136947cc251e233e2",
+    "xgboost": "5cc5016e0feb246d20ff68625661104efe2d63049d6e209136947cc251e233e2"
   },
   "consistentInput": true
 }

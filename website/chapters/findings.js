@@ -1,3 +1,4 @@
+import {rateTables} from './rate-results.js';
 import {esc} from '../shared.js';
 import {resultTable} from './components.js';
 
@@ -26,6 +27,17 @@ function classificationComparisons(findings) {
     ${resultTable(['Target', 'Test counties', 'Model', 'Accuracy', 'Comparator', 'Comparator accuracy', 'Difference (pp)', 'Difference (counties)'], rows)}`;
 }
 
+function sixModelFindings(findings) {
+  const models = Object.entries(findings.xgboost.comparison);
+  const rows = models.map(([name, correct]) => [name, ...outcomes.map(([key]) => correct[key])]);
+  const counts = findings.xgboost.comparison;
+  return `<h3>How many counties did each model classify correctly?</h3>
+    <p>Each column counts correct predictions on the same ${findings.xgboost.test_count} held-out counties in 2023. For net direction, a model predicts whether arrivals exceeded departures or departures exceeded arrivals. For inflow and outflow, it predicts whether the county’s rate fell in the low, middle or high group.</p>
+    ${resultTable(['Model', ...outcomes.map(([, label]) => label)], rows)}
+    <p>XGBoost led on net direction (${counts.XGBoost.net} correct) and inflow intensity (${counts.XGBoost.inflow}). Outflow was a close call. Gradient boosting classified ${counts['Gradient boosting'].outflow} counties correctly and XGBoost classified ${counts.XGBoost.outflow}. A difference this small on one split gives little guidance about which model would perform better elsewhere.</p>
+    <p><a href="#xgboost/section-results-comparison">See accuracies and county-level prediction files →</a></p>`;
+}
+
 function researchFindings({regression, adaboost}) {
   const blocks = [];
   if (regression) {
@@ -47,16 +59,23 @@ function researchFindings({regression, adaboost}) {
   return blocks.join('');
 }
 
-function rateResults(regression) {
-  if (!regression) return '';
+function rateResults(findings) {
+  const {regression, gradient_boosting, xgboost} = findings;
+  const models = [['Gradient boosting', gradient_boosting], ['XGBoost', xgboost]]
+    .filter(([, model]) => model?.rates).map(([name, model]) => [name, model.rates]);
+  const boosted = models.length ? rateTables(models)
+    + '<p>Both models predicted arrivals and departures less accurately when housing measures were removed. For net migration, housing and environmental measures contributed similar amounts. Economic measures changed RMSE by less than 0.12 per 1,000 in either model once the other groups were available.</p>'
+    + '<p><a href="#gradientboosting/section-results-rates">Gradient boosting rate predictions →</a> · <a href="#xgboost/section-results-rates">XGBoost rate predictions →</a></p>' : '';
+  const heading = '<section class="section"><h2 id="section-rate-prediction">How accurately do county characteristics predict migration rates?</h2>';
+  if (!regression) return models.length ? heading + boosted + '</section>' : '';
   const rows = outcomes.map(([key, , label]) => {
     const result = regression.linear[key];
     return [label, result.rmse.toFixed(2), result.r2.toFixed(3)];
   });
-  return `<section class="section"><h2 id="section-rate-prediction">How closely do affordability models predict migration rates?</h2>
+  return `${heading}${boosted}<h3>How closely do affordability and metro status predict the same rates?</h3>
     <p>Root mean squared error (RMSE) measures error in individuals per 1,000 residents and gives greater weight to larger misses. R² compares squared prediction error with the variation around the test-set mean. An R² below zero indicates greater error than that reference.</p>
     ${resultTable(['2023 test outcome', 'RMSE per 1,000 residents', 'R²'], rows)}
-    <p>The rate models assume constant affordability slopes within each metro group. The logistic models assume that predictors enter linearly on the log-odds scale. A model that allows slopes to change across the observed range might predict migration more accurately. Comparing performance on the same outcomes and county splits would test that possibility.</p>
+    <p>Housing affordability and metro status gave a limited guide to the size of migration flows. Compared with using the test-set mean for every county, the affordability model reduced squared error by ${percent(regression.linear.net.r2)} for the net rate, ${percent(regression.linear.inflow.r2)} for inflow and ${percent(regression.linear.outflow.r2)} for outflow. The model fits one set of affordability slopes within each metro group.</p>
     <p><a href="#regression/section-results">See each predicted rate against its observed value →</a></p></section>`;
 }
 
@@ -68,15 +87,19 @@ export function findingsPreview(findings) {
 export function render({findings:f,intro}) {
   const evidence=(key,title,href)=>f[key]?`<article class="finding-block"><h3>${title}</h3><p class="caption">${f[key].year} · ${f[key].counties.toLocaleString()} eligible counties</p>${f[key].conclusions.map(c=>`<p>${esc(c)}</p>`).join('')}<a href="${href}">Method, figures and downloads →</a></article>`:'';
   const rows=Object.entries(f.classification||{}).flatMap(([method,tasks])=>outcomes.filter(([key])=>tasks[key]).map(([outcome,label])=>{const t=tasks[outcome];return [label,method==='naive-bayes'?'Multinomial NB':'Decision tree',t.test_count,(t.model.accuracy*100).toFixed(1)+'%',(t.baseline.accuracy*100).toFixed(1)+'%',t.model.macro_f1.toFixed(3),t.baseline.macro_f1.toFixed(3)];}));
-  return `<section class="section"><h2 id="section-findings">Findings across the analyses</h2><div class="prose"><p>County characteristics describe differences in migration patterns. The clearest common thread across clustering and PCA is two-way turnover: higher inflows and outflows can coexist with a small net balance. The evidence is descriptive and retrospective.</p>${f.consistentInput?'':`<p role="status">These exports use different input snapshots. Review the linked provenance before comparing analyses.</p>`}</div>${findingsPreview(f)}
-  ${f.exploration?`<article class="finding-block"><h3>Movement across counties</h3><p>Exploration covers the longitudinal panel, while most characteristic comparisons use ${f.exploration.year} and ${f.exploration.counties.toLocaleString()} counties.</p>${[2,3,9].map(i=>`<p>${esc(f.exploration.captions[i])}</p>`).join('')}<a href="#data-prep-eda/section-eda-findings">Explore all ten charts →</a></article>`:''}
+  return `<section class="section"><h2 id="section-findings">Findings across the analyses</h2><div class="prose"><p>Counties with more arrivals per resident also tended to have more departures. This pattern helps explain why the county group with higher incomes, more college graduates and higher housing costs had higher rates of movement in both directions, yet only a small difference in its median net migration rate.</p>${f.consistentInput?'':`<p role="status">These exports use different input snapshots. Review the linked provenance before comparing analyses.</p>`}</div>
+  ${f.exploration?`<article class="finding-block"><h3>Arrivals and departures tend to rise together</h3><p>Across ${f.exploration.counties.toLocaleString()} counties in ${f.exploration.year}, the rank correlation between inflow and outflow rates was ${f.exploration.inflow_outflow_spearman.toFixed(2)}. A county can therefore gain relatively few residents on balance while welcoming many newcomers.</p><a href="#data-prep-eda/section-eda-findings">See the county rankings and the inflow–outflow chart →</a></article>`:''}
   ${evidence('clustering','County profiles and turnover','#clustering')}${evidence('pca','Dimensions of county characteristics','#pca')}${researchFindings(f)}</section>
-  <section class="section"><h2 id="section-classification">Retrospective classification</h2>${classificationComparisons(f)}
-  <h3>Part 3 models and their majority baselines</h3><p>Each baseline predicts the most frequent training class for its target. Macro-F1 gives each class equal weight.</p>${resultTable(['Outcome','Method','Test counties','Accuracy','Baseline accuracy','Macro-F1','Baseline F1'],rows)}<p><a href="#naivebayes">Naive Bayes</a> · <a href="#dectrees">Decision trees</a> · <a href="data/classification/question-9-results.csv" download>Part 3 results ↓</a></p></section>
-  ${rateResults(f.regression)}
-  <section class="section"><h2 id="section-limitations">What these results establish</h2><div class="prose"><p>Rates combine IRS-covered individuals with ACS population denominators. Source populations and reference periods differ. The longitudinal panel uses native geographic vintages, with state substitutes for Alaska and Connecticut. County-only analyses exclude those substitutes.</p><p>Clustering and PCA describe the full exploratory cohort. The supervised models use a random holdout from that same 2023 cohort. Nearby counties can share labor markets, weather, and migration corridors across the split. Testing future-year forecasts or transfer to new regions requires evaluation on later years or held-out geographic areas.</p>
+  <section class="section"><h2 id="section-classification">Retrospective classification</h2>${f.xgboost ? sixModelFindings(f) : ''}
+  <details><summary>Pairwise comparisons and majority-class baselines</summary>${classificationComparisons(f)}
+  <h3>Naive Bayes and decision tree baselines</h3><p>Each baseline predicts the most frequent training class for its target. Macro-F1 gives each class equal weight.</p>${resultTable(['Outcome','Method','Test counties','Accuracy','Baseline accuracy','Macro-F1','Baseline F1'],rows)}<p><a href="#naivebayes">Naive Bayes</a> · <a href="#dectrees">Decision trees</a> · <a href="data/classification/question-9-results.csv" download>Download baseline comparisons ↓</a></p></details></section>
+  ${rateResults(f)}
+  <section class="section"><h2 id="section-limitations">Limitations</h2><div class="prose">
+  <h3>Whose moves appear in the atlas?</h3><p>IRS records count people linked to matched tax returns who changed their filing address. Rates divide those counts by ACS estimates of the resident population. The sources cover different populations and time windows. The IRS suppresses some county-pair counts, so a missing arrow can represent an unpublished flow. The longitudinal panel uses each period’s geographic boundaries and includes state substitutes for Alaska and Connecticut. County-only analyses exclude those substitutes. Changes in IRS methods also limit comparisons across filing periods.</p>
+  <h3>How far do the predictions travel?</h3><p>Clustering and PCA describe the full 2023 cohort. The models were tested on counties randomly held out from that year. Neighboring counties on either side of the split can share labor markets, weather and migration corridors. For rate prediction, each group’s contribution depends on which other characteristics the model can still use. Income, education and housing costs can carry similar information. The error changes need not add up to the model’s total improvement, and small differences may change on another split. Holding out entire regions would test geographic transfer. Testing on later filing periods would show how well the relationships hold up over time.</p>
+  <h3>What can county averages explain?</h3>
   <p>Median age summarizes the middle of the county’s age distribution. Two counties with the same median can have different shares of young adults and retirees. FEMA declarations and annual weather summarize recorded conditions. They provide limited information about hazard intensity, unequal exposure within a county, and the timing of moves relative to an event.</p>
   <p>Affordability ratios combine county medians. A county’s median rent divided by its median household income describes its housing market. Measuring what individual renters spend requires income and housing costs for the same households. Overlapping ACS windows, inherited imputation, and correlated characteristics also limit how confidently these associations can explain why people moved.</p></div></section>
-  <section class="section"><h2 id="section-future-work">Future work</h2><p>The outstanding questions identify where additional measurements or a different evaluation design would extend the 2023 results.</p><div class="questions">${intro.questions.filter(q=>q.status!=='addressed').map(q=>`<article class="question"><b>${q.id}</b><div><h3>${esc(q.text)}</h3><span class="question-status">${esc(q.status)}</span><p>${esc(q.gap)}</p></div></article>`).join('')}</div><p>Two planned analyses will extend the tree comparisons: <a href="#gradientboosting">Gradient boosting</a> and <a href="#xgboost">XGBoost</a>.</p></section>`;
+  <section class="section"><h2 id="section-future-work">Future work</h2><p>Beyond the current analyses, additional measurements or a different evaluation design could extend the current results.</p><div class="questions">${intro.questions.filter(q=>q.number!==2 && q.status!=='addressed').map(q=>`<article class="question"><b>${q.id}</b><div><h3>${esc(q.text)}</h3><p>${esc(q.gap)}</p></div></article>`).join('')}</div></section>`;
 }
 export function init() {}

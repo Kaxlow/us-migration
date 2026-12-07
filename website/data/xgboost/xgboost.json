@@ -1,0 +1,775 @@
+{
+  "context": {
+    "input": "data/processed/analysis_county_year.parquet",
+    "input_sha256": "5cc5016e0feb246d20ff68625661104efe2d63049d6e209136947cc251e233e2",
+    "year": 2023,
+    "counties": 3050,
+    "features": [
+      "log10_population",
+      "median_age",
+      "log10_income",
+      "log10_home_value",
+      "log10_rent",
+      "poverty_pct",
+      "unemployment_pct",
+      "vacancy_pct",
+      "homeownership_pct",
+      "bachelors_plus_pct",
+      "log1p_incidents",
+      "precipitation_inches",
+      "temperature_f"
+    ],
+    "feature_labels": [
+      "Log population",
+      "Median age",
+      "Log income",
+      "Log home value",
+      "Log rent",
+      "Poverty %",
+      "Unemployment %",
+      "Vacancy %",
+      "Homeownership %",
+      "Bachelor\u2019s+ %",
+      "Log1p incidents",
+      "Precipitation",
+      "Temperature"
+    ],
+    "thresholds": {
+      "inflow": [
+        39.00802297939778,
+        50.44741683035575
+      ],
+      "outflow": [
+        38.995501763696964,
+        47.03068951773615
+      ]
+    },
+    "seed": 42,
+    "test_size": 0.2,
+    "question": "How accurately can county characteristics classify counties by migration outcome in terms of net migration, inflows, and outflows?",
+    "split_counts": {
+      "train": 2440,
+      "test": 610
+    },
+    "balanced_counties": 8,
+    "imputed_counties": 6,
+    "outlier_flagged_counties": 133,
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "sklearn": "1.9.1"
+    },
+    "class_counts": {
+      "inflow": [
+        {
+          "classification_split": "test",
+          "inflow_class": "High",
+          "count": 206
+        },
+        {
+          "classification_split": "test",
+          "inflow_class": "Low",
+          "count": 222
+        },
+        {
+          "classification_split": "test",
+          "inflow_class": "Medium",
+          "count": 182
+        },
+        {
+          "classification_split": "train",
+          "inflow_class": "High",
+          "count": 813
+        },
+        {
+          "classification_split": "train",
+          "inflow_class": "Low",
+          "count": 814
+        },
+        {
+          "classification_split": "train",
+          "inflow_class": "Medium",
+          "count": 813
+        }
+      ],
+      "outflow": [
+        {
+          "classification_split": "test",
+          "outflow_class": "High",
+          "count": 203
+        },
+        {
+          "classification_split": "test",
+          "outflow_class": "Low",
+          "count": 211
+        },
+        {
+          "classification_split": "test",
+          "outflow_class": "Medium",
+          "count": 196
+        },
+        {
+          "classification_split": "train",
+          "outflow_class": "High",
+          "count": 813
+        },
+        {
+          "classification_split": "train",
+          "outflow_class": "Low",
+          "count": 814
+        },
+        {
+          "classification_split": "train",
+          "outflow_class": "Medium",
+          "count": 813
+        }
+      ],
+      "net": [
+        {
+          "classification_split": "test",
+          "net_class": "Net inflow",
+          "count": 352
+        },
+        {
+          "classification_split": "test",
+          "net_class": "Net outflow",
+          "count": 258
+        },
+        {
+          "classification_split": "train",
+          "net_class": "Balanced",
+          "count": 8
+        },
+        {
+          "classification_split": "train",
+          "net_class": "Net inflow",
+          "count": 1466
+        },
+        {
+          "classification_split": "train",
+          "net_class": "Net outflow",
+          "count": 966
+        }
+      ]
+    }
+  },
+  "tasks": {
+    "inflow": {
+      "model": {
+        "accuracy": 0.6098360655737705,
+        "balanced_accuracy": 0.6040819438877691,
+        "macro_f1": 0.6054459064327485,
+        "classes": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion": [
+          [
+            139,
+            65,
+            18
+          ],
+          [
+            49,
+            86,
+            47
+          ],
+          [
+            8,
+            51,
+            147
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.6261261261261262,
+            0.2927927927927928,
+            0.08108108108108109
+          ],
+          [
+            0.2692307692307692,
+            0.4725274725274725,
+            0.25824175824175827
+          ],
+          [
+            0.038834951456310676,
+            0.24757281553398058,
+            0.7135922330097088
+          ]
+        ],
+        "classification_report": {
+          "Low": {
+            "precision": 0.7091836734693877,
+            "recall": 0.6261261261261262,
+            "f1-score": 0.6650717703349283,
+            "support": 222.0
+          },
+          "Medium": {
+            "precision": 0.42574257425742573,
+            "recall": 0.4725274725274725,
+            "f1-score": 0.4479166666666667,
+            "support": 182.0
+          },
+          "High": {
+            "precision": 0.6933962264150944,
+            "recall": 0.7135922330097088,
+            "f1-score": 0.7033492822966507,
+            "support": 206.0
+          },
+          "accuracy": 0.6098360655737705,
+          "macro avg": {
+            "precision": 0.6094408247139692,
+            "recall": 0.6040819438877691,
+            "f1-score": 0.6054459064327485,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.6192845027320738,
+            "recall": 0.6098360655737705,
+            "f1-score": 0.6132077352472091,
+            "support": 610.0
+          }
+        }
+      },
+      "selected": {
+        "rate": 0.03,
+        "depth": 4,
+        "rounds": 344,
+        "accuracy": 0.6270491803278688,
+        "fit_count": 1952,
+        "valid_count": 488
+      },
+      "test_count": 610,
+      "importance": {
+        "log10_population": 0.07895983010530472,
+        "median_age": 0.0510321706533432,
+        "log10_income": 0.058508556336164474,
+        "log10_home_value": 0.21753659844398499,
+        "log10_rent": 0.060239244252443314,
+        "poverty_pct": 0.05559132620692253,
+        "unemployment_pct": 0.06125582754611969,
+        "vacancy_pct": 0.05127380043268204,
+        "homeownership_pct": 0.06376748532056808,
+        "bachelors_plus_pct": 0.04517238214612007,
+        "log1p_incidents": 0.046468690037727356,
+        "precipitation_inches": 0.07028915733098984,
+        "temperature_f": 0.13990499079227448
+      }
+    },
+    "outflow": {
+      "model": {
+        "accuracy": 0.580327868852459,
+        "balanced_accuracy": 0.578941692709115,
+        "macro_f1": 0.580250491000998,
+        "classes": [
+          "Low",
+          "Medium",
+          "High"
+        ],
+        "confusion": [
+          [
+            128,
+            59,
+            24
+          ],
+          [
+            51,
+            96,
+            49
+          ],
+          [
+            18,
+            55,
+            130
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.6066350710900474,
+            0.2796208530805687,
+            0.11374407582938388
+          ],
+          [
+            0.2602040816326531,
+            0.4897959183673469,
+            0.25
+          ],
+          [
+            0.08866995073891626,
+            0.270935960591133,
+            0.6403940886699507
+          ]
+        ],
+        "classification_report": {
+          "Low": {
+            "precision": 0.649746192893401,
+            "recall": 0.6066350710900474,
+            "f1-score": 0.6274509803921569,
+            "support": 211.0
+          },
+          "Medium": {
+            "precision": 0.45714285714285713,
+            "recall": 0.4897959183673469,
+            "f1-score": 0.4729064039408867,
+            "support": 196.0
+          },
+          "High": {
+            "precision": 0.6403940886699507,
+            "recall": 0.6403940886699507,
+            "f1-score": 0.6403940886699507,
+            "support": 203.0
+          },
+          "accuracy": 0.580327868852459,
+          "macro avg": {
+            "precision": 0.5824277129020695,
+            "recall": 0.578941692709115,
+            "f1-score": 0.580250491000998,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.5847482732795207,
+            "recall": 0.580327868852459,
+            "f1-score": 0.5821013312051785,
+            "support": 610.0
+          }
+        }
+      },
+      "selected": {
+        "rate": 0.03,
+        "depth": 4,
+        "rounds": 256,
+        "accuracy": 0.584016393442623,
+        "fit_count": 1952,
+        "valid_count": 488
+      },
+      "test_count": 610,
+      "importance": {
+        "log10_population": 0.08463643491268158,
+        "median_age": 0.06397470086812973,
+        "log10_income": 0.062389809638261795,
+        "log10_home_value": 0.14228031039237976,
+        "log10_rent": 0.16753646731376648,
+        "poverty_pct": 0.04735666140913963,
+        "unemployment_pct": 0.0455811433494091,
+        "vacancy_pct": 0.044244635850191116,
+        "homeownership_pct": 0.06015418469905853,
+        "bachelors_plus_pct": 0.05478726699948311,
+        "log1p_incidents": 0.04341408982872963,
+        "precipitation_inches": 0.06866449862718582,
+        "temperature_f": 0.11497984081506729
+      }
+    },
+    "net": {
+      "model": {
+        "accuracy": 0.7672131147540984,
+        "balanced_accuracy": 0.7548229386892178,
+        "macro_f1": 0.7578417668437238,
+        "classes": [
+          "Net outflow",
+          "Net inflow"
+        ],
+        "confusion": [
+          [
+            174,
+            84
+          ],
+          [
+            58,
+            294
+          ]
+        ],
+        "confusion_normalized": [
+          [
+            0.6744186046511628,
+            0.32558139534883723
+          ],
+          [
+            0.16477272727272727,
+            0.8352272727272727
+          ]
+        ],
+        "classification_report": {
+          "Net outflow": {
+            "precision": 0.75,
+            "recall": 0.6744186046511628,
+            "f1-score": 0.710204081632653,
+            "support": 258.0
+          },
+          "Net inflow": {
+            "precision": 0.7777777777777778,
+            "recall": 0.8352272727272727,
+            "f1-score": 0.8054794520547945,
+            "support": 352.0
+          },
+          "accuracy": 0.7672131147540984,
+          "macro avg": {
+            "precision": 0.7638888888888888,
+            "recall": 0.7548229386892178,
+            "f1-score": 0.7578417668437238,
+            "support": 610.0
+          },
+          "weighted avg": {
+            "precision": 0.7660291438979964,
+            "recall": 0.7672131147540984,
+            "f1-score": 0.7651826560401839,
+            "support": 610.0
+          }
+        }
+      },
+      "selected": {
+        "rate": 0.1,
+        "depth": 4,
+        "rounds": 108,
+        "accuracy": 0.7325102880658436,
+        "fit_count": 1946,
+        "valid_count": 486
+      },
+      "test_count": 610,
+      "importance": {
+        "log10_population": 0.06927317380905151,
+        "median_age": 0.0761948898434639,
+        "log10_income": 0.06416062265634537,
+        "log10_home_value": 0.14110437035560608,
+        "log10_rent": 0.07430365681648254,
+        "poverty_pct": 0.05253719165921211,
+        "unemployment_pct": 0.058053892105817795,
+        "vacancy_pct": 0.044118862599134445,
+        "homeownership_pct": 0.15520347654819489,
+        "bachelors_plus_pct": 0.05609992519021034,
+        "log1p_incidents": 0.03611674904823303,
+        "precipitation_inches": 0.08725618571043015,
+        "temperature_f": 0.08557701855897903
+      }
+    }
+  },
+  "xgboost_version": "3.4.1",
+  "encodings": {
+    "inflow": {
+      "Low": 0,
+      "Medium": 1,
+      "High": 2
+    },
+    "outflow": {
+      "Low": 0,
+      "Medium": 1,
+      "High": 2
+    },
+    "net": {
+      "Net outflow": 0,
+      "Net inflow": 1
+    }
+  },
+  "samples": [
+    {
+      "name": "labeled-sample",
+      "columns": [
+        "county_fips",
+        "median_age",
+        "homeownership_pct",
+        "inflow_class",
+        "outflow_class",
+        "net_class"
+      ],
+      "images": [
+        "labeled-sample-1.png"
+      ]
+    },
+    {
+      "name": "fit-sample",
+      "columns": [
+        "county_fips",
+        "median_age",
+        "homeownership_pct",
+        "inflow_class",
+        "outflow_class",
+        "net_class"
+      ],
+      "images": [
+        "fit-sample-1.png"
+      ]
+    },
+    {
+      "name": "validation-sample",
+      "columns": [
+        "county_fips",
+        "median_age",
+        "homeownership_pct",
+        "inflow_class",
+        "outflow_class",
+        "net_class"
+      ],
+      "images": [
+        "validation-sample-1.png"
+      ]
+    },
+    {
+      "name": "test-sample",
+      "columns": [
+        "county_fips",
+        "median_age",
+        "homeownership_pct",
+        "inflow_class",
+        "outflow_class",
+        "net_class"
+      ],
+      "images": [
+        "test-sample-1.png"
+      ]
+    }
+  ],
+  "rates": {
+    "groups": {
+      "Economic": [
+        "log10_income",
+        "poverty_pct",
+        "unemployment_pct"
+      ],
+      "Housing": [
+        "log10_home_value",
+        "log10_rent",
+        "vacancy_pct",
+        "homeownership_pct"
+      ],
+      "Demographic": [
+        "log10_population",
+        "median_age",
+        "bachelors_plus_pct"
+      ],
+      "Environmental": [
+        "log1p_incidents",
+        "precipitation_inches",
+        "temperature_f"
+      ]
+    },
+    "scores": [
+      {
+        "outcome": "net",
+        "omitted": "Full",
+        "rounds": 200,
+        "validation_rmse": 7.398805098304292,
+        "rmse": 7.19252783155259,
+        "r2": 0.42873362534970827,
+        "delta_rmse": 0.0,
+        "baseline_rmse": 9.519262076348877
+      },
+      {
+        "outcome": "net",
+        "omitted": "Economic",
+        "rounds": 200,
+        "validation_rmse": 7.37858285279858,
+        "rmse": 7.21478850982527,
+        "r2": 0.4251920454456648,
+        "delta_rmse": 0.022260678272680856,
+        "baseline_rmse": 9.519262076348877
+      },
+      {
+        "outcome": "net",
+        "omitted": "Housing",
+        "rounds": 200,
+        "validation_rmse": 7.750426227156503,
+        "rmse": 7.765386930817342,
+        "r2": 0.33411112290229406,
+        "delta_rmse": 0.5728590992647522,
+        "baseline_rmse": 9.519262076348877
+      },
+      {
+        "outcome": "net",
+        "omitted": "Demographic",
+        "rounds": 200,
+        "validation_rmse": 7.375464341663589,
+        "rmse": 7.3613464418535575,
+        "r2": 0.40160208196795333,
+        "delta_rmse": 0.1688186103009679,
+        "baseline_rmse": 9.519262076348877
+      },
+      {
+        "outcome": "net",
+        "omitted": "Environmental",
+        "rounds": 200,
+        "validation_rmse": 7.789442869010751,
+        "rmse": 7.789938487315891,
+        "r2": 0.3298938307184448,
+        "delta_rmse": 0.5974106557633014,
+        "baseline_rmse": 9.519262076348877
+      },
+      {
+        "outcome": "inflow",
+        "omitted": "Full",
+        "rounds": 200,
+        "validation_rmse": 11.438341980059228,
+        "rmse": 11.93026452166369,
+        "r2": 0.47542290485456606,
+        "delta_rmse": 0.0,
+        "baseline_rmse": 16.47928921366292
+      },
+      {
+        "outcome": "inflow",
+        "omitted": "Economic",
+        "rounds": 200,
+        "validation_rmse": 11.459017991141003,
+        "rmse": 11.81338668340635,
+        "r2": 0.48565086087513776,
+        "delta_rmse": -0.11687783825733966,
+        "baseline_rmse": 16.47928921366292
+      },
+      {
+        "outcome": "inflow",
+        "omitted": "Housing",
+        "rounds": 200,
+        "validation_rmse": 11.885499377004418,
+        "rmse": 13.039901929391783,
+        "r2": 0.37330269369500346,
+        "delta_rmse": 1.1096374077280942,
+        "baseline_rmse": 16.47928921366292
+      },
+      {
+        "outcome": "inflow",
+        "omitted": "Demographic",
+        "rounds": 200,
+        "validation_rmse": 11.616087570233027,
+        "rmse": 12.596573263128727,
+        "r2": 0.41519104864421263,
+        "delta_rmse": 0.6663087414650377,
+        "baseline_rmse": 16.47928921366292
+      },
+      {
+        "outcome": "inflow",
+        "omitted": "Environmental",
+        "rounds": 200,
+        "validation_rmse": 12.52092979506698,
+        "rmse": 12.928729366554448,
+        "r2": 0.38394304226686904,
+        "delta_rmse": 0.9984648448907585,
+        "baseline_rmse": 16.47928921366292
+      },
+      {
+        "outcome": "outflow",
+        "omitted": "Full",
+        "rounds": 200,
+        "validation_rmse": 8.978473808630513,
+        "rmse": 9.543836975490445,
+        "r2": 0.39160641956379505,
+        "delta_rmse": 0.0,
+        "baseline_rmse": 12.238279833015007
+      },
+      {
+        "outcome": "outflow",
+        "omitted": "Economic",
+        "rounds": 200,
+        "validation_rmse": 8.925658717205636,
+        "rmse": 9.536601135710004,
+        "r2": 0.3925285999536686,
+        "delta_rmse": -0.007235839780440401,
+        "baseline_rmse": 12.238279833015007
+      },
+      {
+        "outcome": "outflow",
+        "omitted": "Housing",
+        "rounds": 75,
+        "validation_rmse": 9.728771866208401,
+        "rmse": 10.623098576572582,
+        "r2": 0.24622622879787104,
+        "delta_rmse": 1.0792616010821376,
+        "baseline_rmse": 12.238279833015007
+      },
+      {
+        "outcome": "outflow",
+        "omitted": "Demographic",
+        "rounds": 200,
+        "validation_rmse": 9.304100942747313,
+        "rmse": 10.407704426971707,
+        "r2": 0.27648340238219393,
+        "delta_rmse": 0.8638674514812621,
+        "baseline_rmse": 12.238279833015007
+      },
+      {
+        "outcome": "outflow",
+        "omitted": "Environmental",
+        "rounds": 200,
+        "validation_rmse": 9.388033949127957,
+        "rmse": 9.923280277705057,
+        "r2": 0.34226778409299896,
+        "delta_rmse": 0.37944330221461264,
+        "baseline_rmse": 12.238279833015007
+      }
+    ],
+    "test_count": 610
+  },
+  "comparison": {
+    "Naive Bayes": {
+      "inflow": 310,
+      "outflow": 301,
+      "net": 413
+    },
+    "Decision tree": {
+      "inflow": 341,
+      "outflow": 330,
+      "net": 399
+    },
+    "Logistic regression": {
+      "inflow": 353,
+      "outflow": 333,
+      "net": 443
+    },
+    "AdaBoost": {
+      "inflow": 345,
+      "outflow": 337,
+      "net": 440
+    },
+    "Gradient boosting": {
+      "inflow": 364,
+      "outflow": 355,
+      "net": 462
+    },
+    "XGBoost": {
+      "inflow": 372,
+      "outflow": 354,
+      "net": 468
+    }
+  },
+  "narrative": {
+    "Overview": [
+      "How accurately do county characteristics classify inflow intensity, outflow intensity and net migration direction in 2023? How accurately can county characteristics predict the magnitude of net migration, inflow, and outflow rates, and how much predictive information does each factor group contribute?",
+      "XGBoost adds a cost for tree complexity to the training loss. For a tree with T leaves and leaf weights w, the penalty here is \u03b3T + (\u03bb/2)\u03a3w\u00b2. Another split must earn back its extra leaf cost. Large changes to a county\u2019s score also cost more. XGBoost uses both the slope and the curvature of the loss to choose splits and leaf weights. Early stopping monitors a separate validation set after each round. Once validation log loss goes 20 rounds without a new minimum, fitting ends and the best round is retained for the final refit."
+    ],
+    "Data Prep": [
+      "Sort eligible counties by FIPS and use the existing seed-42 random split. Reserve the same 610 test counties used in Part 3. Divide the 2,440 training counties into 1,952 for fitting candidate models and 488 for validation, again using seed 42. Keep each county in one partition so a county used to judge a candidate has no part in fitting it. Refit the selected settings on the full eligible training set before the final test.",
+      "The 13 numeric columns shown below are county characteristics. Population, household income, home value and gross rent use base-10 logarithms. Declared incidents use ln(1 + count), so zero remains valid. Age, education, unemployment, poverty, vacancy, homeownership, precipitation and temperature retain their original units. County names, FIPS, split indicators, migration measures and outcome labels stay outside the predictors.",
+      "The published intensity labels use separate inflow and outflow tertiles from the original training set. Each rate counts IRS-covered individuals per 1,000 ACS residents. Both inner partitions inherit these class definitions for a matched comparison with Part 3. Positive net migration means net inflow, negative means net outflow, and exact ties are omitted from that task only. The predictors are already numeric. Explicit integer codes translate the categorical targets for XGBoost and convert predictions back to their original labels for evaluation.",
+      "For rate prediction, each county retains its numeric inflow, outflow and signed net rate, including zero. The same 610 counties form the test set for all three rates. The economic group covers income, poverty and unemployment. Housing covers home value, rent, vacancy and homeownership. Demographics cover population, median age and educational attainment. Environmental measures cover declared incidents, precipitation and temperature."
+    ],
+    "Code": [
+      {
+        "title": "Classification of migration intensity and direction",
+        "paragraphs": [
+          "Cross two learning rates (0.03 and 0.1) with depths 2 and 4. For each candidate, monitor validation log loss for up to 400 rounds with patience 20. Log loss accounts for the confidence of the prediction. Among the four candidates at their own lowest-loss rounds, choose the highest validation accuracy. Break ties by fewer rounds, then shallower depth, then lower learning rate. The final refit uses that fixed round count."
+        ]
+      },
+      {
+        "title": "Regression for migration rates",
+        "paragraphs": [
+          "For each numeric outcome, fit squared-error regressors with a learning rate of 0.05 and maximum depth three. Compare 75 and 200 rounds by validation RMSE, choosing fewer rounds in a tie. Repeat that selection with each factor group omitted. Refit each specification on all 2,440 training counties. A constant benchmark predicts the training mean for each outcome."
+        ]
+      }
+    ],
+    "Results": [
+      "All three settings are now fixed. Refit each selected classifier using every eligible outer-training county. Evaluate its predictions on the matching test counties. Confusion matrices show actual classes in rows and predicted classes in columns. Each diagonal counts the correctly classified counties in one class. Split gain measures the average improvement in the training objective where a feature was used. The plot scales these values to sum to one separately for each outcome."
+    ]
+  },
+  "conclusion_sections": [
+    {
+      "title": "Classification of migration intensity and direction",
+      "paragraphs": [
+        "XGBoost correctly classified 372 of 610 counties for inflow intensity and 468 for net direction. These were the highest counts among the six classifiers, eight and six counties ahead of gradient boosting, respectively. For outflow intensity, gradient boosting led by one county, 355 to 354. That small difference provides little basis for preferring one approach for departures. XGBoost identified 86 of the 182 counties in the middle inflow category. Its strongest result was the direction of the balance, a simpler two-class question.",
+        "Home value had the highest average split gain for arrivals, rent for departures, and homeownership for net direction. This points to different aspects of local housing markets that are pertinent to each migration outcome."
+      ]
+    },
+    {
+      "title": "Regression for migration rates",
+      "paragraphs": [
+        "The full model had test RMSEs of 7.19 for signed net migration, 11.93 for inflow and 9.54 for outflow, all per 1,000 residents. Removing housing raised inflow and outflow RMSE by 1.11 and 1.08. For net migration, removing environmental measures raised RMSE by 0.60, close to the 0.57 increase from removing housing. Removing demographics raised outflow RMSE by 0.86. Economic measures added little once the other groups were available. Correlated groups can carry overlapping information. These differences describe predictions for held-out counties in 2023 and do not establish the causes of moves."
+      ]
+    }
+  ]
+}

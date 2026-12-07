@@ -129,15 +129,19 @@ def sample(frame, root, name):
     return {'name': name, 'columns': frame.columns.tolist(), 'images': images}
 
 
-def evaluate(model, baseline, x_test, y_test, classes, counties, root, outcome):
+def evaluate(model, baseline, x_test, y_test, classes, counties, root, outcome, encoded=False):
     predicted = model.predict(x_test)
+    probability_labels = model.classes_
+    if encoded:
+        predicted = np.asarray(classes)[predicted]
+        probability_labels = np.asarray(classes)[model.classes_]
     rows = counties.loc[x_test.index, ['county_fips','county_name','year','classification_split']].copy()
     rows['actual'], rows['predicted'] = y_test, predicted
     result = {'model': metrics(y_test, predicted, classes)}
     if baseline is not None:
         rows['baseline'] = baseline.predict(x_test)
         result['baseline'] = metrics(y_test, rows['baseline'], classes)
-    for i, label in enumerate(model.classes_):
+    for i, label in enumerate(probability_labels):
         rows['probability_'+label.lower().replace(' ', '_')] = model.predict_proba(x_test)[:, i]
     rows.to_csv(root/'data'/f'{outcome}-predictions.csv', index=False)
     fig, axes = plt.subplots(1, 2, figsize=(11, 4))

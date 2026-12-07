@@ -1,0 +1,611 @@
+county_fips,county_name,year,classification_split,actual,predicted,probability_low,probability_medium,probability_high
+01001,"Autauga County, Alabama",2023,test,High,High,0.03151359,0.09350176,0.8749846
+01029,"Cleburne County, Alabama",2023,test,High,High,0.09151933,0.4252596,0.48322108
+01045,"Dale County, Alabama",2023,test,High,Medium,0.39662433,0.4434313,0.15994437
+01059,"Franklin County, Alabama",2023,test,Low,Medium,0.24022432,0.67939067,0.080384955
+01061,"Geneva County, Alabama",2023,test,High,Medium,0.33423606,0.45047835,0.2152856
+01065,"Hale County, Alabama",2023,test,High,Medium,0.35263407,0.5222459,0.12512003
+01087,"Macon County, Alabama",2023,test,Low,Low,0.73054063,0.23289949,0.03655992
+01089,"Madison County, Alabama",2023,test,High,High,0.03634168,0.256799,0.7068593
+01091,"Marengo County, Alabama",2023,test,Low,Low,0.6031427,0.31019974,0.08665759
+01103,"Morgan County, Alabama",2023,test,Medium,High,0.07319847,0.3250144,0.60178715
+01105,"Perry County, Alabama",2023,test,Low,Low,0.6118381,0.36706713,0.021094808
+01113,"Russell County, Alabama",2023,test,High,Medium,0.22527163,0.507141,0.26758733
+01127,"Walker County, Alabama",2023,test,Low,Medium,0.35785928,0.47883615,0.16330452
+04001,"Apache County, Arizona",2023,test,Medium,Low,0.93577427,0.0582858,0.00593994
+04007,"Gila County, Arizona",2023,test,Medium,High,0.04156704,0.18208505,0.77634794
+04012,"La Paz County, Arizona",2023,test,High,High,0.28469402,0.2812161,0.43408987
+04025,"Yavapai County, Arizona",2023,test,High,High,0.081765234,0.11936563,0.7988692
+05011,"Bradley County, Arkansas",2023,test,Low,Medium,0.41688424,0.49434316,0.088772625
+05013,"Calhoun County, Arkansas",2023,test,Low,High,0.122923374,0.33542255,0.54165405
+05023,"Cleburne County, Arkansas",2023,test,High,High,0.03240116,0.2341965,0.7334023
+05041,"Desha County, Arkansas",2023,test,Low,Low,0.60502636,0.32696506,0.068008505
+05053,"Grant County, Arkansas",2023,test,High,High,0.09990354,0.42771402,0.4723825
+05059,"Hot Spring County, Arkansas",2023,test,Medium,Medium,0.20687173,0.68119574,0.111932576
+05077,"Lee County, Arkansas",2023,test,Low,Low,0.8561554,0.106879406,0.03696521
+05085,"Lonoke County, Arkansas",2023,test,High,High,0.055680342,0.2593401,0.68497956
+05105,"Perry County, Arkansas",2023,test,High,Medium,0.1369034,0.5753769,0.28771967
+05107,"Phillips County, Arkansas",2023,test,Low,Low,0.81727344,0.1398445,0.042882062
+05115,"Pope County, Arkansas",2023,test,Medium,High,0.08111134,0.41090596,0.50798273
+05119,"Pulaski County, Arkansas",2023,test,Medium,High,0.10592688,0.19076425,0.7033088
+05125,"Saline County, Arkansas",2023,test,High,High,0.020063657,0.075693496,0.9042429
+05135,"Sharp County, Arkansas",2023,test,High,Low,0.5900917,0.13258472,0.27732354
+05141,"Van Buren County, Arkansas",2023,test,High,High,0.14835857,0.41669852,0.4349429
+06011,"Colusa County, California",2023,test,Low,High,0.16466625,0.28272828,0.5526055
+06023,"Humboldt County, California",2023,test,Low,Medium,0.28335994,0.43008268,0.2865574
+06027,"Inyo County, California",2023,test,Medium,High,0.07788156,0.14410417,0.77801424
+06033,"Lake County, California",2023,test,Low,High,0.17986235,0.33297265,0.487165
+06035,"Lassen County, California",2023,test,Low,High,0.24078457,0.33885458,0.42036083
+06037,"Los Angeles County, California",2023,test,Low,Low,0.787068,0.10176079,0.11117121
+06041,"Marin County, California",2023,test,Low,Medium,0.30839747,0.39001915,0.3015834
+06043,"Mariposa County, California",2023,test,High,High,0.15324388,0.21170111,0.635055
+06053,"Monterey County, California",2023,test,Low,High,0.3706593,0.15293477,0.4764059
+06055,"Napa County, California",2023,test,Low,High,0.32425064,0.12638947,0.5493599
+06063,"Plumas County, California",2023,test,Medium,Medium,0.15011306,0.5297141,0.32017282
+06071,"San Bernardino County, California",2023,test,Low,Low,0.7581294,0.13855939,0.10331121
+06075,"San Francisco County, California",2023,test,Medium,High,0.34765595,0.11636553,0.53597856
+06079,"San Luis Obispo County, California",2023,test,Low,Low,0.5508133,0.10981565,0.33937103
+06093,"Siskiyou County, California",2023,test,Low,Medium,0.3319509,0.42585662,0.24219246
+06109,"Tuolumne County, California",2023,test,Low,Medium,0.25623345,0.3896073,0.35415924
+08007,"Archuleta County, Colorado",2023,test,High,High,0.0318555,0.32726187,0.6408827
+08013,"Boulder County, Colorado",2023,test,High,High,0.051978063,0.23264396,0.715378
+08035,"Douglas County, Colorado",2023,test,High,High,0.071428195,0.08233667,0.84623516
+08047,"Gilpin County, Colorado",2023,test,High,High,0.01904092,0.04541587,0.9355432
+08049,"Grand County, Colorado",2023,test,High,High,0.024278779,0.13607396,0.8396473
+08065,"Lake County, Colorado",2023,test,High,High,0.026660254,0.08790401,0.88543576
+08075,"Logan County, Colorado",2023,test,Medium,Medium,0.35351261,0.38261664,0.26387078
+08083,"Montezuma County, Colorado",2023,test,Medium,High,0.10333184,0.22112554,0.6755426
+08087,"Morgan County, Colorado",2023,test,Medium,High,0.11817531,0.31765786,0.5641668
+08089,"Otero County, Colorado",2023,test,Medium,Medium,0.3748749,0.40918136,0.21594372
+08107,"Routt County, Colorado",2023,test,High,High,0.052709527,0.09191311,0.8553774
+08117,"Summit County, Colorado",2023,test,High,High,0.04396252,0.089059725,0.86697775
+08121,"Washington County, Colorado",2023,test,Low,Medium,0.22935401,0.490578,0.28006798
+12007,"Bradford County, Florida",2023,test,High,High,0.08854653,0.43572813,0.47572535
+12021,"Collier County, Florida",2023,test,High,High,0.010195979,0.06209207,0.92771196
+12027,"DeSoto County, Florida",2023,test,High,Medium,0.27492526,0.4787751,0.24629961
+12037,"Franklin County, Florida",2023,test,Medium,High,0.017811893,0.092729285,0.88945884
+12041,"Gilchrist County, Florida",2023,test,High,High,0.0320094,0.26640543,0.7015851
+12043,"Glades County, Florida",2023,test,High,High,0.29820412,0.20037028,0.50142556
+12063,"Jackson County, Florida",2023,test,Medium,Medium,0.40679744,0.4272078,0.16599482
+12071,"Lee County, Florida",2023,test,High,High,0.03340616,0.04815848,0.91843534
+12073,"Leon County, Florida",2023,test,Medium,High,0.09988252,0.26026213,0.6398553
+12081,"Manatee County, Florida",2023,test,High,High,0.057285134,0.12681073,0.81590414
+12086,"Miami-Dade County, Florida",2023,test,Low,High,0.13228321,0.25555566,0.6121611
+12087,"Monroe County, Florida",2023,test,High,High,0.051513854,0.23146294,0.7170232
+12091,"Okaloosa County, Florida",2023,test,High,High,0.02445415,0.06211473,0.9134311
+12093,"Okeechobee County, Florida",2023,test,High,Medium,0.091022775,0.45741737,0.45155987
+12105,"Polk County, Florida",2023,test,High,High,0.19421352,0.21885616,0.5869303
+12107,"Putnam County, Florida",2023,test,High,Medium,0.26274174,0.51026285,0.22699544
+12129,"Wakulla County, Florida",2023,test,High,High,0.025498057,0.045534514,0.92896736
+13009,"Baldwin County, Georgia",2023,test,Medium,Medium,0.1715331,0.46231833,0.3661486
+13011,"Banks County, Georgia",2023,test,High,High,0.036786385,0.19327864,0.769935
+13017,"Ben Hill County, Georgia",2023,test,Low,Low,0.49276832,0.37077877,0.13645294
+13031,"Bulloch County, Georgia",2023,test,High,High,0.060317002,0.23262036,0.7070626
+13043,"Candler County, Georgia",2023,test,Medium,Medium,0.072988436,0.67934614,0.24766545
+13045,"Carroll County, Georgia",2023,test,High,High,0.10315302,0.17289527,0.7239517
+13047,"Catoosa County, Georgia",2023,test,High,High,0.023953632,0.16090025,0.8151461
+13051,"Chatham County, Georgia",2023,test,High,High,0.087468825,0.18675578,0.7257754
+13085,"Dawson County, Georgia",2023,test,High,High,0.009493337,0.048359912,0.9421467
+13097,"Douglas County, Georgia",2023,test,High,High,0.054043487,0.20580569,0.7401508
+13115,"Floyd County, Georgia",2023,test,Medium,Medium,0.10812982,0.49814066,0.39372948
+13127,"Glynn County, Georgia",2023,test,High,High,0.06519295,0.12452077,0.8102863
+13131,"Grady County, Georgia",2023,test,Medium,Medium,0.15844503,0.68304557,0.15850942
+13133,"Greene County, Georgia",2023,test,High,High,0.0105406605,0.108484484,0.8809748
+13139,"Hall County, Georgia",2023,test,High,High,0.053065788,0.13510044,0.8118338
+13143,"Haralson County, Georgia",2023,test,High,High,0.053425863,0.25492993,0.6916442
+13151,"Henry County, Georgia",2023,test,High,High,0.07626386,0.05213472,0.87160146
+13157,"Jackson County, Georgia",2023,test,High,High,0.009985491,0.05577294,0.93424153
+13171,"Lamar County, Georgia",2023,test,High,High,0.026552103,0.19861576,0.77483207
+13175,"Laurens County, Georgia",2023,test,Medium,Medium,0.24680378,0.63069606,0.12250016
+13177,"Lee County, Georgia",2023,test,High,High,0.012238524,0.07950451,0.908257
+13183,"Long County, Georgia",2023,test,High,High,0.07640482,0.21753904,0.7060562
+13189,"McDuffie County, Georgia",2023,test,Medium,Medium,0.10376377,0.54581,0.35042626
+13197,"Marion County, Georgia",2023,test,High,Medium,0.15440348,0.5699802,0.27561638
+13211,"Morgan County, Georgia",2023,test,High,High,0.00947056,0.05411947,0.93641
+13213,"Murray County, Georgia",2023,test,High,High,0.08550333,0.42446965,0.49002704
+13227,"Pickens County, Georgia",2023,test,High,High,0.016803572,0.057275645,0.9259208
+13233,"Polk County, Georgia",2023,test,High,Medium,0.10686512,0.61506104,0.2780738
+13239,"Quitman County, Georgia",2023,test,High,Low,0.46838632,0.06954376,0.46206987
+13255,"Spalding County, Georgia",2023,test,High,High,0.102843136,0.32022926,0.5769276
+13257,"Stephens County, Georgia",2023,test,High,High,0.07177808,0.4335367,0.49468517
+13269,"Taylor County, Georgia",2023,test,Medium,Medium,0.450661,0.49703524,0.0523038
+13271,"Telfair County, Georgia",2023,test,Low,Low,0.8118755,0.09464441,0.0934801
+13283,"Treutlen County, Georgia",2023,test,Low,Low,0.55100787,0.36937305,0.07961912
+13285,"Troup County, Georgia",2023,test,High,High,0.12202772,0.32760966,0.55036265
+13303,"Washington County, Georgia",2023,test,Low,Medium,0.23571122,0.54632324,0.21796557
+15003,"Honolulu County, Hawaii",2023,test,Low,High,0.3632773,0.19397928,0.4427435
+15007,"Kauai County, Hawaii",2023,test,Low,High,0.10141551,0.1032016,0.7953829
+16005,"Bannock County, Idaho",2023,test,Medium,Medium,0.13596295,0.5917161,0.272321
+16025,"Camas County, Idaho",2023,test,High,High,0.16976418,0.31805712,0.5121787
+16039,"Elmore County, Idaho",2023,test,High,Medium,0.17452097,0.471002,0.35447696
+16041,"Franklin County, Idaho",2023,test,Medium,High,0.14238426,0.32270652,0.53490925
+16049,"Idaho County, Idaho",2023,test,High,Medium,0.06676724,0.5005645,0.43266824
+16051,"Jefferson County, Idaho",2023,test,High,High,0.038566407,0.06438318,0.8970504
+16055,"Kootenai County, Idaho",2023,test,High,High,0.085924424,0.321529,0.5925466
+16071,"Oneida County, Idaho",2023,test,High,Medium,0.2773007,0.41466725,0.30803207
+16073,"Owyhee County, Idaho",2023,test,High,High,0.11563783,0.35525903,0.52910316
+17005,"Bond County, Illinois",2023,test,Low,Medium,0.26451734,0.64138144,0.09410124
+17007,"Boone County, Illinois",2023,test,Medium,Medium,0.23768023,0.48146495,0.28085482
+17011,"Bureau County, Illinois",2023,test,Low,Low,0.65000284,0.32905445,0.020942762
+17025,"Clay County, Illinois",2023,test,Low,Low,0.59952646,0.35665673,0.043816797
+17027,"Clinton County, Illinois",2023,test,Low,Medium,0.08640323,0.5006374,0.41295934
+17031,"Cook County, Illinois",2023,test,Low,Low,0.6981398,0.2603911,0.041469146
+17033,"Crawford County, Illinois",2023,test,Low,Low,0.63613427,0.31416804,0.049697682
+17041,"Douglas County, Illinois",2023,test,Medium,Medium,0.38804886,0.53607255,0.07587855
+17059,"Gallatin County, Illinois",2023,test,Low,Low,0.7937325,0.12090997,0.08535756
+17061,"Greene County, Illinois",2023,test,Low,Low,0.69301474,0.26303765,0.043947626
+17085,"Jo Daviess County, Illinois",2023,test,Medium,Medium,0.39519432,0.51378953,0.09101612
+17093,"Kendall County, Illinois",2023,test,High,High,0.080435015,0.34918287,0.5703821
+17095,"Knox County, Illinois",2023,test,Low,Low,0.8079159,0.18334594,0.008738145
+17099,"LaSalle County, Illinois",2023,test,Low,Low,0.786435,0.1914329,0.022132127
+17101,"Lawrence County, Illinois",2023,test,Low,Low,0.7053231,0.21052837,0.084148504
+17107,"Logan County, Illinois",2023,test,Low,Low,0.71801156,0.25581023,0.026178256
+17117,"Macoupin County, Illinois",2023,test,Low,Low,0.72410816,0.25211304,0.023778757
+17121,"Marion County, Illinois",2023,test,Low,Low,0.70234054,0.270742,0.026917437
+17139,"Moultrie County, Illinois",2023,test,Medium,Low,0.5555169,0.42069572,0.023787405
+17171,"Scott County, Illinois",2023,test,Low,Low,0.8445223,0.14086166,0.0146160815
+17181,"Union County, Illinois",2023,test,Low,Medium,0.29755872,0.4692748,0.23316652
+17197,"Will County, Illinois",2023,test,Medium,Medium,0.22286484,0.5869934,0.19014175
+17199,"Williamson County, Illinois",2023,test,Medium,Medium,0.21110076,0.5691511,0.21974812
+18033,"DeKalb County, Indiana",2023,test,High,Medium,0.37389407,0.5614157,0.064690284
+18045,"Fountain County, Indiana",2023,test,High,Medium,0.46293378,0.4729755,0.064090796
+18049,"Fulton County, Indiana",2023,test,Medium,Low,0.5663831,0.36904207,0.06457483
+18051,"Gibson County, Indiana",2023,test,Medium,Medium,0.11842898,0.48275173,0.39881924
+18053,"Grant County, Indiana",2023,test,Low,Low,0.7971135,0.19226222,0.010624247
+18057,"Hamilton County, Indiana",2023,test,High,High,0.11871864,0.1769465,0.7043348
+18063,"Hendricks County, Indiana",2023,test,High,Medium,0.13056938,0.445964,0.42346656
+18075,"Jay County, Indiana",2023,test,Low,Low,0.688735,0.27547437,0.035790585
+18079,"Jennings County, Indiana",2023,test,Medium,Medium,0.25373214,0.5725029,0.17376493
+18083,"Knox County, Indiana",2023,test,Low,Medium,0.4754623,0.48561242,0.03892523
+18103,"Miami County, Indiana",2023,test,Medium,Low,0.7648299,0.21969523,0.015474915
+18129,"Posey County, Indiana",2023,test,Medium,High,0.09507296,0.2677617,0.63716537
+18147,"Spencer County, Indiana",2023,test,Medium,Medium,0.17890947,0.6198333,0.20125723
+18151,"Steuben County, Indiana",2023,test,Medium,Low,0.5024111,0.37057605,0.1270128
+18165,"Vermillion County, Indiana",2023,test,Medium,Low,0.5767431,0.39636806,0.026888825
+18175,"Washington County, Indiana",2023,test,Medium,Medium,0.20122428,0.47682106,0.32195467
+18181,"White County, Indiana",2023,test,Medium,Medium,0.3579871,0.55109847,0.09091446
+19021,"Buena Vista County, Iowa",2023,test,Medium,Medium,0.4152918,0.54629236,0.038415868
+19027,"Carroll County, Iowa",2023,test,Low,Low,0.6202243,0.34547442,0.0343013
+19031,"Cedar County, Iowa",2023,test,Medium,Medium,0.26021254,0.55576193,0.18402551
+19037,"Chickasaw County, Iowa",2023,test,Low,Medium,0.45349503,0.4808488,0.06565619
+19039,"Clarke County, Iowa",2023,test,Medium,Medium,0.3067177,0.6166662,0.07661611
+19053,"Decatur County, Iowa",2023,test,Medium,Low,0.6423454,0.33541146,0.022243133
+19087,"Henry County, Iowa",2023,test,Low,Medium,0.45701787,0.48364595,0.0593362
+19089,"Howard County, Iowa",2023,test,Low,Low,0.71156156,0.27533787,0.0131005375
+19097,"Jackson County, Iowa",2023,test,Low,Medium,0.4381624,0.49228093,0.06955669
+19111,"Lee County, Iowa",2023,test,Low,Low,0.6643648,0.3105385,0.025096685
+19119,"Lyon County, Iowa",2023,test,Low,Low,0.51047385,0.25704455,0.23248157
+19123,"Mahaska County, Iowa",2023,test,Medium,Medium,0.4091719,0.546807,0.04402104
+19127,"Marshall County, Iowa",2023,test,Low,Low,0.5014228,0.4683882,0.030188989
+19129,"Mills County, Iowa",2023,test,High,Medium,0.09721552,0.6080301,0.29475436
+19133,"Monona County, Iowa",2023,test,Low,Low,0.7416173,0.24083133,0.017551303
+19143,"Osceola County, Iowa",2023,test,Low,Low,0.61044407,0.3611481,0.028407851
+19147,"Palo Alto County, Iowa",2023,test,Low,Low,0.6026494,0.378303,0.019047657
+19167,"Sioux County, Iowa",2023,test,Low,Medium,0.16145557,0.4857011,0.35284328
+19171,"Tama County, Iowa",2023,test,Medium,Medium,0.42652792,0.5002078,0.0732643
+19187,"Webster County, Iowa",2023,test,Low,Low,0.672885,0.31309476,0.014020229
+19189,"Winnebago County, Iowa",2023,test,Medium,Low,0.5574145,0.41796422,0.024621336
+19193,"Woodbury County, Iowa",2023,test,Low,Low,0.60319996,0.35859963,0.038200464
+20001,"Allen County, Kansas",2023,test,Medium,Low,0.5996555,0.3011546,0.09918989
+20025,"Clark County, Kansas",2023,test,Medium,Low,0.47824252,0.37372914,0.14802837
+20029,"Cloud County, Kansas",2023,test,Medium,Low,0.6547591,0.30861583,0.036625087
+20035,"Cowley County, Kansas",2023,test,Low,Medium,0.37022656,0.5306998,0.09907362
+20039,"Decatur County, Kansas",2023,test,Low,Low,0.77931297,0.15435912,0.066327944
+20045,"Douglas County, Kansas",2023,test,Medium,High,0.022991432,0.18854159,0.78846693
+20049,"Elk County, Kansas",2023,test,Medium,Low,0.7131263,0.09279185,0.19408187
+20059,"Franklin County, Kansas",2023,test,High,Medium,0.11994145,0.4637996,0.416259
+20069,"Gray County, Kansas",2023,test,Low,High,0.18990558,0.36762208,0.44247237
+20075,"Hamilton County, Kansas",2023,test,Low,Low,0.9012222,0.05662145,0.042156313
+20091,"Johnson County, Kansas",2023,test,Medium,High,0.18797363,0.2129514,0.59907496
+20107,"Linn County, Kansas",2023,test,High,Medium,0.120124854,0.46947312,0.41040203
+20113,"McPherson County, Kansas",2023,test,Medium,High,0.10956611,0.38857195,0.50186193
+20135,"Ness County, Kansas",2023,test,Low,Low,0.9169914,0.07267284,0.010335814
+20165,"Rush County, Kansas",2023,test,Low,Low,0.9170271,0.06556055,0.0174124
+20173,"Sedgwick County, Kansas",2023,test,Low,Medium,0.33283383,0.44572723,0.22143897
+20177,"Shawnee County, Kansas",2023,test,Low,Medium,0.2440213,0.56325763,0.19272111
+20187,"Stanton County, Kansas",2023,test,Low,Low,0.93437463,0.051253658,0.014371722
+20193,"Thomas County, Kansas",2023,test,Low,Medium,0.42385635,0.5042472,0.071896486
+20197,"Wabaunsee County, Kansas",2023,test,Medium,Medium,0.20153856,0.5203668,0.27809465
+20203,"Wichita County, Kansas",2023,test,Low,Low,0.92202073,0.058386244,0.019593032
+20205,"Wilson County, Kansas",2023,test,Medium,Low,0.52240443,0.3702925,0.10730307
+21029,"Bullitt County, Kentucky",2023,test,High,High,0.035276137,0.2083017,0.7564222
+21033,"Caldwell County, Kentucky",2023,test,Medium,Medium,0.36467862,0.42821988,0.20710154
+21035,"Calloway County, Kentucky",2023,test,Medium,Medium,0.10989383,0.49281546,0.39729077
+21057,"Cumberland County, Kentucky",2023,test,High,Low,0.48450193,0.39524323,0.120254815
+21061,"Edmonson County, Kentucky",2023,test,High,High,0.14082082,0.16422608,0.6949531
+21063,"Elliott County, Kentucky",2023,test,Low,Low,0.92272955,0.038781248,0.038489252
+21085,"Grayson County, Kentucky",2023,test,Low,Medium,0.11463733,0.6669967,0.21836597
+21103,"Henry County, Kentucky",2023,test,High,High,0.05998907,0.31586963,0.6241413
+21107,"Hopkins County, Kentucky",2023,test,Low,Medium,0.36410826,0.4712896,0.1646022
+21111,"Jefferson County, Kentucky",2023,test,Low,Medium,0.348132,0.53227794,0.11959003
+21115,"Johnson County, Kentucky",2023,test,Low,Low,0.5226017,0.37897515,0.0984231
+21139,"Livingston County, Kentucky",2023,test,Medium,High,0.29060814,0.30671614,0.40267572
+21159,"Martin County, Kentucky",2023,test,Low,Low,0.92266,0.058750954,0.018588992
+21163,"Meade County, Kentucky",2023,test,High,High,0.12021302,0.33495554,0.54483145
+21173,"Montgomery County, Kentucky",2023,test,Medium,Medium,0.23249175,0.5724603,0.19504796
+21177,"Muhlenberg County, Kentucky",2023,test,Low,Medium,0.41707096,0.43535927,0.14756973
+21179,"Nelson County, Kentucky",2023,test,Medium,High,0.05498852,0.25418842,0.6908231
+21187,"Owen County, Kentucky",2023,test,Medium,High,0.07741745,0.22157085,0.7010117
+21199,"Pulaski County, Kentucky",2023,test,Low,Medium,0.33697414,0.5068806,0.15614524
+21209,"Scott County, Kentucky",2023,test,High,High,0.02912213,0.16103362,0.80984426
+21219,"Todd County, Kentucky",2023,test,Medium,High,0.09481387,0.44613442,0.45905164
+21227,"Warren County, Kentucky",2023,test,Medium,High,0.04785831,0.12599805,0.8261436
+21233,"Webster County, Kentucky",2023,test,Medium,Low,0.5053219,0.32418105,0.17049699
+22015,"Bossier Parish, Louisiana",2023,test,High,High,0.08615983,0.15292802,0.7609121
+22021,"Caldwell Parish, Louisiana",2023,test,Low,Low,0.72287065,0.19464475,0.08248457
+22033,"East Baton Rouge Parish, Louisiana",2023,test,Low,Low,0.42822534,0.27867532,0.29309934
+22043,"Grant Parish, Louisiana",2023,test,Medium,High,0.1445126,0.32806164,0.5274257
+22047,"Iberville Parish, Louisiana",2023,test,Medium,Medium,0.09525116,0.4579782,0.4467707
+22053,"Jefferson Davis Parish, Louisiana",2023,test,Medium,Medium,0.14438201,0.61602414,0.23959385
+22059,"LaSalle Parish, Louisiana",2023,test,Low,Medium,0.1618651,0.45783922,0.38029566
+22063,"Livingston Parish, Louisiana",2023,test,High,High,0.028883418,0.10527793,0.8658387
+22077,"Pointe Coupee Parish, Louisiana",2023,test,Low,High,0.08885655,0.20719075,0.7039527
+22085,"Sabine Parish, Louisiana",2023,test,Low,Medium,0.39493936,0.4268281,0.1782325
+22093,"St. James Parish, Louisiana",2023,test,Low,High,0.07024789,0.43804514,0.491707
+22097,"St. Landry Parish, Louisiana",2023,test,Medium,Medium,0.31611332,0.58877236,0.09511429
+23003,"Aroostook County, Maine",2023,test,Low,Low,0.928095,0.064568,0.007336978
+23005,"Cumberland County, Maine",2023,test,Medium,Medium,0.21122833,0.590447,0.19832464
+23029,"Washington County, Maine",2023,test,Low,Low,0.545405,0.39726758,0.057327416
+24003,"Anne Arundel County, Maryland",2023,test,High,High,0.047320887,0.036625504,0.9160536
+24009,"Calvert County, Maryland",2023,test,Medium,High,0.010590979,0.025181402,0.9642277
+24025,"Harford County, Maryland",2023,test,Medium,High,0.0678971,0.22198358,0.71011937
+24029,"Kent County, Maryland",2023,test,Medium,High,0.034831006,0.22034094,0.74482805
+25003,"Berkshire County, Massachusetts",2023,test,Low,Medium,0.27795544,0.6355683,0.08647622
+25005,"Bristol County, Massachusetts",2023,test,Low,Low,0.84086376,0.12151801,0.03761828
+25011,"Franklin County, Massachusetts",2023,test,Low,Medium,0.1995823,0.65333843,0.14707929
+25013,"Hampden County, Massachusetts",2023,test,Low,Low,0.82462174,0.14426133,0.031116942
+25015,"Hampshire County, Massachusetts",2023,test,Medium,Medium,0.18192716,0.6795645,0.1385083
+26009,"Antrim County, Michigan",2023,test,High,Medium,0.070888706,0.6302682,0.29884312
+26049,"Genesee County, Michigan",2023,test,Low,Low,0.92759335,0.053342976,0.019063616
+26051,"Gladwin County, Michigan",2023,test,High,Medium,0.3034217,0.5849488,0.11162952
+26055,"Grand Traverse County, Michigan",2023,test,Medium,Medium,0.08103605,0.55848,0.3604839
+26061,"Houghton County, Michigan",2023,test,Low,Low,0.67861176,0.29399437,0.027393889
+26069,"Iosco County, Michigan",2023,test,High,High,0.31990832,0.25932747,0.4207642
+26073,"Isabella County, Michigan",2023,test,Medium,Low,0.6221907,0.30489492,0.0729144
+26081,"Kent County, Michigan",2023,test,Low,Medium,0.43518013,0.46358758,0.10123226
+26097,"Mackinac County, Michigan",2023,test,High,High,0.16391884,0.12580606,0.7102751
+26099,"Macomb County, Michigan",2023,test,Low,Low,0.89455956,0.090092756,0.015347716
+26103,"Marquette County, Michigan",2023,test,Low,Low,0.55614877,0.31686544,0.12698573
+26113,"Missaukee County, Michigan",2023,test,Medium,Medium,0.32492733,0.5075671,0.1675056
+26117,"Montcalm County, Michigan",2023,test,Medium,Low,0.4829231,0.4316974,0.085379496
+26131,"Ontonagon County, Michigan",2023,test,Low,Low,0.51527405,0.10162165,0.38310432
+26135,"Oscoda County, Michigan",2023,test,High,High,0.2733702,0.1002151,0.6264147
+26149,"St. Joseph County, Michigan",2023,test,Low,Low,0.5796015,0.37404972,0.046348754
+26155,"Shiawassee County, Michigan",2023,test,Medium,Low,0.5566442,0.39357653,0.049779303
+26165,"Wexford County, Michigan",2023,test,Medium,Low,0.4996552,0.39647102,0.103873774
+27019,"Carver County, Minnesota",2023,test,High,High,0.03069966,0.06270765,0.9065927
+27029,"Clearwater County, Minnesota",2023,test,Medium,Low,0.54901105,0.31662306,0.13436587
+27039,"Dodge County, Minnesota",2023,test,Medium,High,0.040415954,0.20838088,0.7512031
+27053,"Hennepin County, Minnesota",2023,test,Medium,High,0.16957551,0.2622729,0.5681516
+27105,"Nobles County, Minnesota",2023,test,Low,Medium,0.3747842,0.49617052,0.12904531
+27109,"Olmsted County, Minnesota",2023,test,Medium,Medium,0.061979372,0.54323214,0.39478853
+27115,"Pine County, Minnesota",2023,test,High,Medium,0.13108432,0.71322685,0.15568879
+27123,"Ramsey County, Minnesota",2023,test,High,Medium,0.35700524,0.51348513,0.12950964
+27135,"Roseau County, Minnesota",2023,test,Low,Medium,0.25232053,0.6003455,0.147334
+27137,"St. Louis County, Minnesota",2023,test,Low,Low,0.74884254,0.16359647,0.08756102
+27139,"Scott County, Minnesota",2023,test,High,High,0.031960156,0.14092964,0.82711023
+27149,"Stevens County, Minnesota",2023,test,Medium,Medium,0.3644625,0.53547734,0.100060135
+28001,"Adams County, Mississippi",2023,test,Low,Low,0.7068858,0.2532911,0.03982311
+28011,"Bolivar County, Mississippi",2023,test,Low,Low,0.5947073,0.3755772,0.029715477
+28013,"Calhoun County, Mississippi",2023,test,Low,Low,0.4360084,0.42465305,0.13933854
+28017,"Chickasaw County, Mississippi",2023,test,Medium,Low,0.6259785,0.27784556,0.09617595
+28021,"Claiborne County, Mississippi",2023,test,Low,Low,0.7360291,0.20969406,0.054276895
+28029,"Copiah County, Mississippi",2023,test,Low,Low,0.5775341,0.36735928,0.055106647
+28035,"Forrest County, Mississippi",2023,test,High,High,0.14255069,0.36321136,0.4942379
+28037,"Franklin County, Mississippi",2023,test,Low,Medium,0.3630189,0.49253106,0.14445
+28077,"Lawrence County, Mississippi",2023,test,Low,Low,0.64969385,0.16215041,0.18815573
+28081,"Lee County, Mississippi",2023,test,Medium,Medium,0.12707298,0.43708217,0.43584487
+28089,"Madison County, Mississippi",2023,test,High,High,0.012597196,0.0652456,0.9221572
+28111,"Perry County, Mississippi",2023,test,Medium,Medium,0.12152811,0.66175777,0.21671413
+28117,"Prentiss County, Mississippi",2023,test,Medium,Medium,0.16780564,0.6780592,0.15413518
+28137,"Tate County, Mississippi",2023,test,Medium,Medium,0.090798505,0.4554504,0.4537511
+28141,"Tishomingo County, Mississippi",2023,test,Medium,Medium,0.22789635,0.46150652,0.31059712
+28143,"Tunica County, Mississippi",2023,test,High,High,0.18861161,0.21634814,0.59504026
+28145,"Union County, Mississippi",2023,test,Medium,Medium,0.074870795,0.5188491,0.4062801
+28149,"Warren County, Mississippi",2023,test,Low,Medium,0.2041316,0.4806192,0.31524923
+28163,"Yazoo County, Mississippi",2023,test,Low,Low,0.7307862,0.20196722,0.06724659
+29001,"Adair County, Missouri",2023,test,Medium,Medium,0.2944036,0.6245013,0.08109507
+29011,"Barton County, Missouri",2023,test,Medium,Medium,0.14448777,0.5637075,0.2918048
+29015,"Benton County, Missouri",2023,test,High,High,0.021190185,0.18208918,0.7967206
+29027,"Callaway County, Missouri",2023,test,High,High,0.111013696,0.4010315,0.48795477
+29029,"Camden County, Missouri",2023,test,High,High,0.011749362,0.07531174,0.91293883
+29033,"Carroll County, Missouri",2023,test,Low,Low,0.53442997,0.4272858,0.03828428
+29037,"Cass County, Missouri",2023,test,High,High,0.04689375,0.23180129,0.72130495
+29045,"Clark County, Missouri",2023,test,Low,Low,0.8574724,0.105322845,0.037204776
+29061,"Daviess County, Missouri",2023,test,High,Low,0.5726827,0.36138475,0.06593258
+29075,"Gentry County, Missouri",2023,test,Medium,Low,0.7372868,0.22470014,0.038013097
+29077,"Greene County, Missouri",2023,test,Medium,High,0.26707497,0.30772707,0.4251979
+29079,"Grundy County, Missouri",2023,test,Medium,Low,0.65923965,0.30104703,0.03971336
+29087,"Holt County, Missouri",2023,test,Low,Low,0.8985436,0.08672978,0.014726622
+29093,"Iron County, Missouri",2023,test,Medium,Low,0.47456622,0.40506697,0.120366864
+29109,"Lawrence County, Missouri",2023,test,High,Medium,0.15477315,0.66575485,0.17947204
+29121,"Macon County, Missouri",2023,test,Medium,Low,0.56005174,0.40540066,0.03454758
+29139,"Montgomery County, Missouri",2023,test,Medium,High,0.14557841,0.37300795,0.48141366
+29145,"Newton County, Missouri",2023,test,High,Medium,0.08541101,0.5246549,0.38993403
+29147,"Nodaway County, Missouri",2023,test,Low,Medium,0.4151928,0.45220625,0.13260096
+29161,"Phelps County, Missouri",2023,test,Medium,Medium,0.11862426,0.5253003,0.35607538
+29163,"Pike County, Missouri",2023,test,Low,Low,0.5636662,0.36974254,0.066591255
+29177,"Ray County, Missouri",2023,test,High,Medium,0.30689454,0.38812655,0.3049789
+29215,"Texas County, Missouri",2023,test,High,Medium,0.3823382,0.49563795,0.12202386
+30003,"Big Horn County, Montana",2023,test,Low,Low,0.7544469,0.18788582,0.057667263
+30013,"Cascade County, Montana",2023,test,High,Medium,0.2866797,0.49090785,0.22241248
+30029,"Flathead County, Montana",2023,test,High,High,0.08611066,0.3710183,0.5428711
+30049,"Lewis and Clark County, Montana",2023,test,Medium,High,0.06240971,0.36558664,0.57200366
+30077,"Powell County, Montana",2023,test,Medium,High,0.064690836,0.25642624,0.6788829
+30085,"Roosevelt County, Montana",2023,test,Low,Low,0.9085615,0.0467191,0.04471932
+30087,"Rosebud County, Montana",2023,test,Medium,Low,0.45899603,0.2774762,0.26352778
+30099,"Teton County, Montana",2023,test,High,Low,0.4223977,0.38122132,0.196381
+31013,"Box Butte County, Nebraska",2023,test,Low,Low,0.47937632,0.44723386,0.073389836
+31015,"Boyd County, Nebraska",2023,test,Low,Low,0.8503849,0.10971239,0.03990271
+31029,"Chase County, Nebraska",2023,test,Medium,Low,0.7227885,0.17139818,0.105813354
+31043,"Dakota County, Nebraska",2023,test,Medium,Low,0.5199168,0.37714988,0.10293336
+31051,"Dixon County, Nebraska",2023,test,Low,Low,0.6528125,0.3176625,0.02952495
+31053,"Dodge County, Nebraska",2023,test,Medium,Medium,0.42899132,0.49379888,0.07720978
+31061,"Franklin County, Nebraska",2023,test,Medium,Low,0.8775158,0.093037084,0.02944708
+31065,"Furnas County, Nebraska",2023,test,Medium,Low,0.8306095,0.15036225,0.019028245
+31097,"Johnson County, Nebraska",2023,test,Low,Low,0.5829669,0.36321205,0.053820997
+31125,"Nance County, Nebraska",2023,test,Low,Low,0.7126563,0.25989982,0.027443806
+31135,"Perkins County, Nebraska",2023,test,Medium,Low,0.77118075,0.18966274,0.039156545
+31139,"Pierce County, Nebraska",2023,test,Low,Medium,0.2231922,0.6831732,0.093634605
+31149,"Rock County, Nebraska",2023,test,Medium,Low,0.9140785,0.07506318,0.010858315
+31179,"Wayne County, Nebraska",2023,test,Low,Low,0.49946937,0.22744393,0.27308664
+31185,"York County, Nebraska",2023,test,Medium,Medium,0.43870598,0.45750183,0.10379214
+32023,"Nye County, Nevada",2023,test,High,High,0.16725738,0.1796433,0.6530993
+32027,"Pershing County, Nevada",2023,test,Low,Low,0.5879933,0.29219288,0.11981378
+33001,"Belknap County, New Hampshire",2023,test,High,Medium,0.08474079,0.6517681,0.26349112
+33019,"Sullivan County, New Hampshire",2023,test,Medium,Medium,0.22602175,0.5838147,0.1901636
+34011,"Cumberland County, New Jersey",2023,test,Low,Medium,0.19563171,0.42312932,0.38123897
+34013,"Essex County, New Jersey",2023,test,Low,Low,0.6541722,0.1093351,0.23649277
+34015,"Gloucester County, New Jersey",2023,test,Medium,High,0.10465502,0.31454536,0.58079964
+34017,"Hudson County, New Jersey",2023,test,High,High,0.16940397,0.22108237,0.60951364
+34021,"Mercer County, New Jersey",2023,test,Low,Medium,0.30003178,0.54923576,0.15073246
+35001,"Bernalillo County, New Mexico",2023,test,Low,Low,0.71952575,0.21363623,0.06683801
+35005,"Chaves County, New Mexico",2023,test,Low,Medium,0.22543852,0.5099113,0.2646502
+35007,"Colfax County, New Mexico",2023,test,Medium,Medium,0.27332473,0.41562635,0.31104898
+35029,"Luna County, New Mexico",2023,test,Low,Medium,0.35055286,0.5871381,0.062308982
+35039,"Rio Arriba County, New Mexico",2023,test,Low,Low,0.4158625,0.39797127,0.18616623
+36007,"Broome County, New York",2023,test,Low,Low,0.9249426,0.06882984,0.006227562
+36019,"Clinton County, New York",2023,test,Low,Low,0.70220214,0.2553419,0.042455994
+36041,"Hamilton County, New York",2023,test,Medium,High,0.29020938,0.14962417,0.5601665
+36045,"Jefferson County, New York",2023,test,High,Low,0.7853356,0.15509678,0.059567563
+36047,"Kings County, New York",2023,test,Low,Low,0.7228593,0.08055727,0.19658345
+36055,"Monroe County, New York",2023,test,Low,Low,0.7792063,0.2090431,0.011750687
+36059,"Nassau County, New York",2023,test,Low,Low,0.5416215,0.17353052,0.28484794
+36089,"St. Lawrence County, New York",2023,test,Low,Low,0.90080976,0.09326929,0.0059209997
+36093,"Schenectady County, New York",2023,test,Medium,Medium,0.26555422,0.6762568,0.058189034
+36097,"Schuyler County, New York",2023,test,Medium,Low,0.48081884,0.3809698,0.13821134
+36105,"Sullivan County, New York",2023,test,Medium,Medium,0.30056518,0.5799848,0.11945004
+36115,"Washington County, New York",2023,test,Low,Low,0.5469537,0.39172134,0.061324965
+36117,"Wayne County, New York",2023,test,Low,Low,0.6179152,0.33292377,0.04916102
+36121,"Wyoming County, New York",2023,test,Low,Low,0.5806807,0.4004086,0.018910643
+37003,"Alexander County, North Carolina",2023,test,Medium,High,0.075071074,0.3330363,0.59189266
+37007,"Anson County, North Carolina",2023,test,Medium,Low,0.3786967,0.3766595,0.24464373
+37021,"Buncombe County, North Carolina",2023,test,High,Medium,0.26286772,0.46466663,0.2724656
+37029,"Camden County, North Carolina",2023,test,High,High,0.012747313,0.040160056,0.94709265
+37037,"Chatham County, North Carolina",2023,test,High,High,0.009026638,0.07291516,0.9180582
+37041,"Chowan County, North Carolina",2023,test,Medium,High,0.0552824,0.2690209,0.6756967
+37043,"Clay County, North Carolina",2023,test,High,High,0.02033994,0.099301256,0.8803588
+37053,"Currituck County, North Carolina",2023,test,High,High,0.008248401,0.03797191,0.9537797
+37061,"Duplin County, North Carolina",2023,test,Medium,Medium,0.34916532,0.49972263,0.15111198
+37083,"Halifax County, North Carolina",2023,test,Low,Low,0.6473313,0.2919522,0.060716446
+37105,"Lee County, North Carolina",2023,test,High,High,0.050584886,0.31554502,0.63387007
+37107,"Lenoir County, North Carolina",2023,test,High,Medium,0.3840377,0.44838122,0.16758107
+37109,"Lincoln County, North Carolina",2023,test,High,High,0.017681083,0.13623033,0.8460886
+37117,"Martin County, North Carolina",2023,test,Medium,Medium,0.31041333,0.4408104,0.24877621
+37119,"Mecklenburg County, North Carolina",2023,test,High,High,0.064703204,0.16412328,0.77117354
+37145,"Person County, North Carolina",2023,test,Medium,High,0.08526185,0.3673744,0.5473637
+37155,"Robeson County, North Carolina",2023,test,Low,Low,0.6992749,0.28177658,0.018948535
+37181,"Vance County, North Carolina",2023,test,Medium,Medium,0.12649517,0.44852015,0.4249847
+37189,"Watauga County, North Carolina",2023,test,Medium,Medium,0.24615993,0.48529482,0.26854533
+37199,"Yancey County, North Carolina",2023,test,Medium,Medium,0.21154386,0.50849736,0.27995878
+38005,"Benson County, North Dakota",2023,test,Low,Low,0.88967353,0.092773765,0.01755273
+38011,"Bowman County, North Dakota",2023,test,Low,Medium,0.3813284,0.45296186,0.1657097
+38021,"Dickey County, North Dakota",2023,test,Low,Low,0.522786,0.32760304,0.14961094
+38043,"Kidder County, North Dakota",2023,test,Low,Low,0.67073834,0.28964558,0.039616108
+38045,"LaMoure County, North Dakota",2023,test,Low,Low,0.9453946,0.04022492,0.014380455
+38047,"Logan County, North Dakota",2023,test,Low,Low,0.909184,0.07267745,0.018138543
+38065,"Oliver County, North Dakota",2023,test,Low,Low,0.77334774,0.05245298,0.17419927
+38071,"Ramsey County, North Dakota",2023,test,Medium,Medium,0.38412356,0.43181124,0.18406521
+38079,"Rolette County, North Dakota",2023,test,Low,Low,0.89142513,0.08171541,0.026859444
+38095,"Towner County, North Dakota",2023,test,Low,Low,0.9264815,0.051778503,0.02174
+38097,"Traill County, North Dakota",2023,test,Medium,Medium,0.43250832,0.4891193,0.078372404
+39001,"Adams County, Ohio",2023,test,Low,Low,0.55498034,0.36129582,0.08372381
+39011,"Auglaize County, Ohio",2023,test,Medium,Medium,0.3718684,0.5671148,0.061016854
+39027,"Clinton County, Ohio",2023,test,Medium,Medium,0.39317656,0.4634717,0.1433517
+39073,"Hocking County, Ohio",2023,test,Low,Medium,0.3774838,0.54634535,0.07617092
+39083,"Knox County, Ohio",2023,test,Low,Medium,0.29153556,0.5678602,0.14060423
+39087,"Lawrence County, Ohio",2023,test,Low,Low,0.5267182,0.4128941,0.0603877
+39093,"Lorain County, Ohio",2023,test,Low,Low,0.8165034,0.15710033,0.026396303
+39129,"Pickaway County, Ohio",2023,test,High,Medium,0.1872255,0.4271077,0.3856668
+39149,"Shelby County, Ohio",2023,test,Low,Medium,0.3838012,0.56031865,0.055880174
+39159,"Union County, Ohio",2023,test,High,High,0.13811934,0.32321283,0.53866786
+40037,"Creek County, Oklahoma",2023,test,High,High,0.06733022,0.28835064,0.6443191
+40053,"Grant County, Oklahoma",2023,test,Low,Medium,0.2766259,0.4210577,0.30231634
+40061,"Haskell County, Oklahoma",2023,test,High,Medium,0.21976903,0.54277015,0.2374608
+40079,"Le Flore County, Oklahoma",2023,test,Medium,Medium,0.41180396,0.5038132,0.0843828
+40089,"McCurtain County, Oklahoma",2023,test,Low,Medium,0.2483843,0.6833114,0.06830428
+40099,"Murray County, Oklahoma",2023,test,High,Medium,0.11197818,0.4617397,0.42628205
+40103,"Noble County, Oklahoma",2023,test,High,Medium,0.1108906,0.5240203,0.3650891
+40121,"Pittsburg County, Oklahoma",2023,test,Medium,Medium,0.16484246,0.5231373,0.31202027
+40125,"Pottawatomie County, Oklahoma",2023,test,High,Medium,0.18768701,0.49621472,0.3160983
+40131,"Rogers County, Oklahoma",2023,test,High,High,0.027048416,0.07743852,0.895513
+40143,"Tulsa County, Oklahoma",2023,test,Medium,Low,0.4670207,0.21054389,0.32243544
+40149,"Washita County, Oklahoma",2023,test,High,Medium,0.17215556,0.55329174,0.27455267
+40153,"Woodward County, Oklahoma",2023,test,Medium,High,0.07161687,0.27405846,0.65432465
+41001,"Baker County, Oregon",2023,test,Medium,Medium,0.16057229,0.42510426,0.4143234
+41003,"Benton County, Oregon",2023,test,High,Medium,0.17243344,0.58404696,0.24351957
+41035,"Klamath County, Oregon",2023,test,Medium,Medium,0.22757667,0.52277106,0.24965224
+41043,"Linn County, Oregon",2023,test,High,Medium,0.24406274,0.6292776,0.12665969
+41059,"Umatilla County, Oregon",2023,test,Low,Medium,0.19289684,0.54209495,0.26500818
+42003,"Allegheny County, Pennsylvania",2023,test,Low,Low,0.78562105,0.20186801,0.012510881
+42005,"Armstrong County, Pennsylvania",2023,test,Low,Low,0.8566389,0.13294858,0.01041257
+42017,"Bucks County, Pennsylvania",2023,test,Low,Medium,0.28789368,0.5012308,0.21087556
+42021,"Cambria County, Pennsylvania",2023,test,Low,Low,0.9184315,0.0768247,0.0047438256
+42041,"Cumberland County, Pennsylvania",2023,test,High,Medium,0.21637623,0.42481893,0.35880485
+42045,"Delaware County, Pennsylvania",2023,test,Low,Low,0.6844324,0.23491156,0.08065605
+42049,"Erie County, Pennsylvania",2023,test,Low,Low,0.90813637,0.083076864,0.008786829
+42073,"Lawrence County, Pennsylvania",2023,test,Low,Low,0.8438033,0.14860673,0.0075899684
+42077,"Lehigh County, Pennsylvania",2023,test,Medium,Low,0.45422527,0.44722736,0.09854734
+42101,"Philadelphia County, Pennsylvania",2023,test,Low,High,0.36857852,0.20885217,0.42256925
+42115,"Susquehanna County, Pennsylvania",2023,test,Low,Medium,0.3554099,0.52516425,0.11942585
+42119,"Union County, Pennsylvania",2023,test,Low,Medium,0.28611752,0.5465135,0.16736896
+42121,"Venango County, Pennsylvania",2023,test,Low,Low,0.83245856,0.157914,0.009627433
+42125,"Washington County, Pennsylvania",2023,test,Low,Low,0.46540254,0.46158722,0.0730103
+45033,"Dillon County, South Carolina",2023,test,Low,Low,0.78711945,0.1731808,0.039699733
+45049,"Hampton County, South Carolina",2023,test,Low,Low,0.48103458,0.383322,0.13564338
+45051,"Horry County, South Carolina",2023,test,High,High,0.045004092,0.059282705,0.89571327
+45061,"Lee County, South Carolina",2023,test,Low,Low,0.5053386,0.34292224,0.1517391
+45063,"Lexington County, South Carolina",2023,test,High,High,0.021390054,0.053973977,0.92463595
+45065,"McCormick County, South Carolina",2023,test,High,High,0.023907274,0.16967992,0.8064128
+45067,"Marion County, South Carolina",2023,test,Medium,Medium,0.47251046,0.5012215,0.026268015
+45083,"Spartanburg County, South Carolina",2023,test,High,High,0.06503801,0.07697973,0.8579822
+46005,"Beadle County, South Dakota",2023,test,Low,Medium,0.434969,0.46064177,0.10438922
+46007,"Bennett County, South Dakota",2023,test,Low,Low,0.67500865,0.29303256,0.03195877
+46023,"Charles Mix County, South Dakota",2023,test,Low,Low,0.42891312,0.3349319,0.23615496
+46031,"Corson County, South Dakota",2023,test,Low,Low,0.9657231,0.029429376,0.004847544
+46035,"Davison County, South Dakota",2023,test,Medium,Low,0.50074285,0.39673185,0.10252529
+46051,"Grant County, South Dakota",2023,test,Low,Low,0.56721854,0.36732727,0.06545417
+46061,"Hanson County, South Dakota",2023,test,Medium,Low,0.7749986,0.10312065,0.121880725
+46067,"Hutchinson County, South Dakota",2023,test,Low,Low,0.6374331,0.3425937,0.019973135
+46083,"Lincoln County, South Dakota",2023,test,High,High,0.03399904,0.10907291,0.8569281
+46085,"Lyman County, South Dakota",2023,test,Low,Low,0.6679253,0.22616018,0.10591454
+46097,"Miner County, South Dakota",2023,test,Low,Low,0.94630265,0.04508037,0.008616907
+46125,"Turner County, South Dakota",2023,test,Medium,Low,0.67316103,0.266775,0.06006399
+46129,"Walworth County, South Dakota",2023,test,Low,Low,0.5521031,0.4046357,0.043261155
+46135,"Yankton County, South Dakota",2023,test,Medium,Low,0.64402395,0.28334245,0.07263357
+47003,"Bedford County, Tennessee",2023,test,High,High,0.031457134,0.17448156,0.7940613
+47005,"Benton County, Tennessee",2023,test,High,High,0.23108149,0.34032524,0.4285933
+47021,"Cheatham County, Tennessee",2023,test,High,High,0.011243376,0.04674908,0.94200754
+47047,"Fayette County, Tennessee",2023,test,High,High,0.015385458,0.05957948,0.925035
+47059,"Greene County, Tennessee",2023,test,High,Medium,0.21002068,0.46709493,0.32288435
+47083,"Houston County, Tennessee",2023,test,High,High,0.08277048,0.37039056,0.54683894
+47101,"Lewis County, Tennessee",2023,test,High,High,0.06359063,0.22101952,0.71538985
+47115,"Marion County, Tennessee",2023,test,High,High,0.027016139,0.14104916,0.8319347
+47117,"Marshall County, Tennessee",2023,test,High,High,0.021960754,0.1562088,0.8218305
+47129,"Morgan County, Tennessee",2023,test,High,Medium,0.20642787,0.60617495,0.18739723
+47135,"Perry County, Tennessee",2023,test,High,High,0.2929944,0.3357926,0.37121302
+47137,"Pickett County, Tennessee",2023,test,Medium,High,0.05573155,0.15929158,0.78497684
+47167,"Tipton County, Tennessee",2023,test,Medium,High,0.039525684,0.14250869,0.8179656
+47171,"Unicoi County, Tennessee",2023,test,High,Medium,0.32339793,0.43674543,0.23985659
+48001,"Anderson County, Texas",2023,test,Medium,High,0.15171213,0.3302772,0.5180107
+48005,"Angelina County, Texas",2023,test,Low,Medium,0.15905334,0.43255243,0.40839425
+48011,"Armstrong County, Texas",2023,test,High,High,0.16225912,0.06179301,0.77594787
+48013,"Atascosa County, Texas",2023,test,High,High,0.27536124,0.32779765,0.39684108
+48015,"Austin County, Texas",2023,test,High,High,0.042301923,0.19037011,0.76732796
+48035,"Bosque County, Texas",2023,test,High,High,0.037888225,0.35046056,0.61165124
+48047,"Brooks County, Texas",2023,test,Low,Low,0.6759247,0.28662872,0.03744652
+48055,"Caldwell County, Texas",2023,test,High,High,0.074332684,0.19172068,0.7339466
+48065,"Carson County, Texas",2023,test,High,High,0.07610324,0.34199166,0.58190507
+48073,"Cherokee County, Texas",2023,test,Medium,Medium,0.1392047,0.53010184,0.33069348
+48089,"Colorado County, Texas",2023,test,High,High,0.068664595,0.21939744,0.7119379
+48107,"Crosby County, Texas",2023,test,Medium,Low,0.4630494,0.4355309,0.1014197
+48109,"Culberson County, Texas",2023,test,High,Medium,0.21825135,0.51245123,0.26929742
+48131,"Duval County, Texas",2023,test,Medium,Low,0.8252483,0.1011552,0.07359652
+48139,"Ellis County, Texas",2023,test,High,High,0.010749396,0.029850734,0.9593999
+48145,"Falls County, Texas",2023,test,Medium,Medium,0.2702992,0.4125474,0.3171534
+48147,"Fannin County, Texas",2023,test,High,High,0.038745686,0.12640923,0.834845
+48157,"Fort Bend County, Texas",2023,test,High,High,0.047375448,0.16658524,0.78603935
+48167,"Galveston County, Texas",2023,test,High,High,0.1464546,0.30678973,0.5467557
+48169,"Garza County, Texas",2023,test,Low,Low,0.61418116,0.15814507,0.22767375
+48173,"Glasscock County, Texas",2023,test,Low,High,0.17153217,0.095062435,0.7334054
+48181,"Grayson County, Texas",2023,test,High,High,0.07326019,0.23271143,0.6940284
+48185,"Grimes County, Texas",2023,test,High,High,0.05142226,0.19063619,0.75794154
+48201,"Harris County, Texas",2023,test,Low,Medium,0.29157385,0.39192352,0.3165026
+48207,"Haskell County, Texas",2023,test,Medium,High,0.15044525,0.3940441,0.45551062
+48231,"Hunt County, Texas",2023,test,High,High,0.063056886,0.16102715,0.7759159
+48257,"Kaufman County, Texas",2023,test,High,High,0.01914341,0.08837085,0.89248574
+48267,"Kimble County, Texas",2023,test,Medium,High,0.14910875,0.13917285,0.71171844
+48275,"Knox County, Texas",2023,test,Medium,Low,0.4701913,0.23854034,0.2912683
+48277,"Lamar County, Texas",2023,test,Medium,Medium,0.12186672,0.58029294,0.29784033
+48289,"Leon County, Texas",2023,test,High,High,0.030564608,0.182782,0.78665346
+48293,"Limestone County, Texas",2023,test,Medium,High,0.10825478,0.41364738,0.4780979
+48299,"Llano County, Texas",2023,test,High,High,0.020045869,0.06054998,0.9194042
+48309,"McLennan County, Texas",2023,test,Medium,High,0.108723484,0.2421538,0.6491227
+48315,"Marion County, Texas",2023,test,High,High,0.088919476,0.34720296,0.5638776
+48321,"Matagorda County, Texas",2023,test,Medium,Medium,0.275507,0.415932,0.308561
+48337,"Montague County, Texas",2023,test,High,High,0.042990927,0.2442213,0.71278775
+48343,"Morris County, Texas",2023,test,High,Medium,0.100705996,0.5633828,0.3359112
+48351,"Newton County, Texas",2023,test,High,Low,0.48795557,0.085728094,0.42631635
+48353,"Nolan County, Texas",2023,test,Low,Medium,0.4149138,0.42090407,0.1641821
+48371,"Pecos County, Texas",2023,test,Low,High,0.26126778,0.33117762,0.40755463
+48377,"Presidio County, Texas",2023,test,Medium,Low,0.8759405,0.08423611,0.039823372
+48405,"San Augustine County, Texas",2023,test,Medium,Low,0.7045691,0.08251905,0.21291189
+48407,"San Jacinto County, Texas",2023,test,High,High,0.036581084,0.1821017,0.78131723
+48409,"San Patricio County, Texas",2023,test,High,Medium,0.21029158,0.50032586,0.28938258
+48413,"Schleicher County, Texas",2023,test,High,High,0.29208177,0.168814,0.5391042
+48423,"Smith County, Texas",2023,test,High,High,0.05475987,0.14196953,0.80327064
+48429,"Stephens County, Texas",2023,test,Low,Medium,0.2005511,0.4930949,0.306354
+48439,"Tarrant County, Texas",2023,test,Medium,Medium,0.16743383,0.4475695,0.38499668
+48449,"Titus County, Texas",2023,test,Medium,Medium,0.11135159,0.6479566,0.24069186
+48461,"Upton County, Texas",2023,test,Medium,Low,0.41385388,0.19473304,0.39141306
+48463,"Uvalde County, Texas",2023,test,Low,Medium,0.2738838,0.5428787,0.18323752
+48475,"Ward County, Texas",2023,test,High,High,0.11335779,0.27144822,0.61519396
+48479,"Webb County, Texas",2023,test,Low,Low,0.8464389,0.0896857,0.06387539
+48489,"Willacy County, Texas",2023,test,Low,Low,0.782439,0.15909535,0.05846565
+48505,"Zapata County, Texas",2023,test,Low,Low,0.87637085,0.103073336,0.020555826
+49007,"Carbon County, Utah",2023,test,Medium,Medium,0.25749692,0.566614,0.17588909
+49043,"Summit County, Utah",2023,test,High,High,0.025226561,0.041075848,0.9336976
+49049,"Utah County, Utah",2023,test,High,High,0.15376396,0.15699324,0.6892427
+49051,"Wasatch County, Utah",2023,test,High,High,0.061496355,0.10393565,0.834568
+50013,"Grand Isle County, Vermont",2023,test,High,High,0.1307629,0.33662438,0.53261274
+50015,"Lamoille County, Vermont",2023,test,Medium,Medium,0.116394855,0.6643247,0.21928045
+50021,"Rutland County, Vermont",2023,test,Low,Medium,0.31666997,0.5039682,0.17936186
+51045,"Craig County, Virginia",2023,test,Low,High,0.28247526,0.3473105,0.37021422
+51059,"Fairfax County, Virginia",2023,test,High,High,0.2789238,0.24697067,0.47410554
+51081,"Greensville County, Virginia",2023,test,Low,Medium,0.08567692,0.47688138,0.4374417
+51083,"Halifax County, Virginia",2023,test,Low,Medium,0.14135273,0.55318147,0.30546582
+51089,"Henry County, Virginia",2023,test,Medium,Low,0.48512658,0.3580352,0.1568382
+51095,"James City County, Virginia",2023,test,High,High,0.011560479,0.08380888,0.9046306
+51111,"Lunenburg County, Virginia",2023,test,Medium,Medium,0.11350645,0.4511087,0.4353848
+51121,"Montgomery County, Virginia",2023,test,Medium,Medium,0.07128217,0.59994185,0.32877597
+51135,"Nottoway County, Virginia",2023,test,Medium,High,0.09593098,0.34022054,0.56384844
+51143,"Pittsylvania County, Virginia",2023,test,Low,High,0.086367525,0.32543823,0.58819425
+51159,"Richmond County, Virginia",2023,test,Medium,High,0.047424983,0.15903285,0.79354215
+51165,"Rockingham County, Virginia",2023,test,High,High,0.09531755,0.38361272,0.52106977
+51177,"Spotsylvania County, Virginia",2023,test,High,High,0.039473463,0.21486132,0.7456652
+51191,"Washington County, Virginia",2023,test,Medium,High,0.13700561,0.31382906,0.5491653
+51199,"York County, Virginia",2023,test,High,High,0.01534832,0.038184885,0.9464668
+51530,"Buena Vista city, Virginia",2023,test,High,Medium,0.22780958,0.41287693,0.35931352
+51640,"Galax city, Virginia",2023,test,High,Low,0.51422083,0.4128805,0.07289867
+51800,"Suffolk city, Virginia",2023,test,High,High,0.032589488,0.14396153,0.82344896
+53001,"Adams County, Washington",2023,test,Low,High,0.136296,0.36017734,0.5035267
+53003,"Asotin County, Washington",2023,test,Medium,High,0.17198446,0.385238,0.44277757
+53005,"Benton County, Washington",2023,test,High,High,0.11121888,0.41596898,0.47281218
+53015,"Cowlitz County, Washington",2023,test,Medium,Medium,0.225917,0.6211636,0.15291944
+53017,"Douglas County, Washington",2023,test,High,High,0.038626872,0.28566787,0.67570525
+53019,"Ferry County, Washington",2023,test,High,High,0.07945949,0.21464811,0.7058924
+53035,"Kitsap County, Washington",2023,test,High,Medium,0.3477919,0.4862293,0.16597882
+53039,"Klickitat County, Washington",2023,test,High,High,0.10074501,0.17158985,0.7276651
+53041,"Lewis County, Washington",2023,test,High,Medium,0.1849821,0.59613925,0.21887867
+53043,"Lincoln County, Washington",2023,test,High,Medium,0.08565629,0.584683,0.32966068
+53049,"Pacific County, Washington",2023,test,High,High,0.08640061,0.2625135,0.6510859
+53067,"Thurston County, Washington",2023,test,High,Medium,0.40936768,0.4204269,0.1702054
+54011,"Cabell County, West Virginia",2023,test,Medium,Low,0.508444,0.39692384,0.094632186
+54019,"Fayette County, West Virginia",2023,test,Low,Low,0.81992537,0.16535912,0.014715516
+54029,"Hancock County, West Virginia",2023,test,Medium,Low,0.785573,0.1841001,0.030326886
+54035,"Jackson County, West Virginia",2023,test,Low,Medium,0.37594807,0.54999423,0.07405768
+54045,"Logan County, West Virginia",2023,test,Low,Low,0.88310546,0.07411096,0.042783566
+54061,"Monongalia County, West Virginia",2023,test,Medium,Medium,0.19077173,0.5584143,0.250814
+54067,"Nicholas County, West Virginia",2023,test,Low,Low,0.7651807,0.19488047,0.0399388
+54069,"Ohio County, West Virginia",2023,test,Low,Low,0.54373723,0.40661645,0.04964632
+54075,"Pocahontas County, West Virginia",2023,test,Low,Low,0.52855927,0.092873015,0.3785677
+54081,"Raleigh County, West Virginia",2023,test,Low,Low,0.7216936,0.2199146,0.058391873
+54093,"Tucker County, West Virginia",2023,test,Low,Low,0.62031144,0.31126913,0.06841945
+54095,"Tyler County, West Virginia",2023,test,Low,Low,0.7145596,0.24574287,0.039697573
+54097,"Upshur County, West Virginia",2023,test,Low,Medium,0.3973491,0.42807928,0.17457166
+54107,"Wood County, West Virginia",2023,test,Low,Low,0.5943598,0.36790475,0.037735403
+55023,"Crawford County, Wisconsin",2023,test,Low,Medium,0.36343387,0.44331676,0.19324942
+55053,"Jackson County, Wisconsin",2023,test,Low,Low,0.45803982,0.43037313,0.11158708
+55055,"Jefferson County, Wisconsin",2023,test,Medium,Medium,0.075005956,0.57141435,0.3535797
+55071,"Manitowoc County, Wisconsin",2023,test,Low,Low,0.7633611,0.21942788,0.017211042
+55095,"Polk County, Wisconsin",2023,test,Medium,Medium,0.13207535,0.589454,0.27847064
+55101,"Racine County, Wisconsin",2023,test,Medium,Low,0.5491988,0.3610554,0.08974573
+55107,"Rusk County, Wisconsin",2023,test,Medium,Medium,0.25053564,0.66617703,0.083287336
+55111,"Sauk County, Wisconsin",2023,test,Medium,Medium,0.19631088,0.5480147,0.2556744
+55119,"Taylor County, Wisconsin",2023,test,Low,Medium,0.26032338,0.64324325,0.09643334
+55123,"Vernon County, Wisconsin",2023,test,Low,Medium,0.3954283,0.4259067,0.17866506
+55125,"Vilas County, Wisconsin",2023,test,High,High,0.049382135,0.42656887,0.524049
+56019,"Johnson County, Wyoming",2023,test,High,High,0.055500243,0.41970956,0.52479017
+56023,"Lincoln County, Wyoming",2023,test,High,High,0.04464158,0.16646843,0.78889
+56029,"Park County, Wyoming",2023,test,High,High,0.071452744,0.21094118,0.7176061
+56039,"Teton County, Wyoming",2023,test,High,High,0.036212105,0.17743653,0.7863514

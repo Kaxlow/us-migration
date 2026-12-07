@@ -2,11 +2,11 @@
 
 This project studies how US counties' economic, demographic, housing, and environmental characteristics accompany domestic migration. Net migration, inflows, and outflows receive equal emphasis as rates per 1,000 ACS residents; counts describe movement volumes.
 
-The evidence includes longitudinal exploration, 2023 county clustering and PCA, and retrospective classification. Naive Bayes, decision trees, and logistic regression each classify inflow intensity, outflow intensity, and the direction of the net migration rate on the same held-out counties. Regression examines housing affordability across metro and nonmetro counties and relates age and education to migration classes. AdaBoost evaluates what declared disasters and annual weather contribute to those classifications. The [migration atlas and research website](https://kaxlow.github.io/us-migration/landing.html) presents published work. This checkout includes local revisions.
+The evidence includes longitudinal exploration, 2023 county clustering and PCA, and retrospective classification. Naive Bayes, decision trees, and logistic regression each classify inflow intensity, outflow intensity, and the direction of the net migration rate on the same held-out counties. Regression examines housing affordability across metro and nonmetro counties and relates age and education to migration classes. AdaBoost evaluates what declared disasters and annual weather contribute to those classifications. Gradient boosting and XGBoost extend the comparison to six classifiers on the same 610 counties, with validation curves and results for each outcome. Both methods also predict the three continuous rates and measure how test error changes when economic, housing, demographic or environmental characteristics are omitted. The [migration atlas and research website](https://kaxlow.github.io/us-migration/landing.html) presents published work. This checkout includes local revisions.
 
 ## Read the project
 
-Start with the website's Overview and Findings chapters, then follow the linked analyses and supporting detail. The [notebook index](notebooks/README.md) explains the reading order and execution dependencies. [Methodology](docs/methodology.md) defines the analytical design, and the [glossary](docs/data-glossary.md) defines variables and units.
+Start with the website’s Introduction Q&A and Conclusion, then follow the linked analyses and supporting detail. The [notebook index](notebooks/README.md) explains the reading order and execution dependencies. [Methodology](docs/methodology.md) defines the analytical design, and the [glossary](docs/data-glossary.md) defines variables and units.
 
 ## Local setup and preview
 
