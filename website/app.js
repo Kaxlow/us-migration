@@ -39,7 +39,8 @@ function buildSectionNav(chapter, headings) {
     group.hidden = true;
     const children = [];
     for (const sub of heading.parentElement.querySelectorAll('h3, h4')) {
-      if (sub.closest('figure, .chart-card, .map-card, button, [aria-live]')) continue;
+      const edaFigure = heading.id === 'section-eda-findings' && sub.matches('.visualization-title');
+      if (!edaFigure && sub.closest('figure, .chart-card, .map-card, button, [aria-live]')) continue;
       if (!sub.id) {
         const slug = sub.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
         const base = heading.id + '-' + slug;
@@ -49,7 +50,12 @@ function buildSectionNav(chapter, headings) {
       }
       // Keep detail headings addressable, with one sidebar link per results task.
       if (sub.matches('.result-task h4')) continue;
+      if (heading.id === 'section-eda-findings' && sub.matches('h4')) continue;
       const subLink = makeLink(sub);
+      if (edaFigure && sub.closest('#migration-map')) {
+        new MutationObserver(() => { subLink.textContent = sub.textContent; })
+          .observe(sub, {childList: true, characterData: true, subtree: true});
+      }
       group.append(subLink);
       children.push({heading: sub, link: subLink});
     }
